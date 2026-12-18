@@ -1,8 +1,8 @@
 {
-  "version": 1,
-  "generatedAt": null,
-  "source": "NMPA/CMDE 自动抓取 + 人工维护基线",
-  "note": "status 取值：effective=现行有效 / revoked=已废止 / revision=修订中 / draft=征求意见(草案)。本文件为基线，GitHub Action 每日尝试增量抓取 NMPA/CMDE 新发布，抓取失败时保留本文件。",
+  "version": 2,
+  "generatedAt": "2026-12-18T08:00:00+08:00",
+  "source": "人工核验基线（2026-12 版）· 线上由 .github/workflows/reg-updates.yml 每日自动刷新",
+  "note": "status: effective=生效 / revoked=作废 / revision=修订中 / draft=征求意见 / new=新发布。导入更新包（JSON/CSV/Excel）也会合并到核对列表。",
   "items": [
     {
       "id": "cn-tiaoli-739",
@@ -13,32 +13,104 @@
       "effectiveDate": "2021-06-01",
       "revokedDate": null,
       "summary": "医疗器械顶层法规，确立注册人/备案人制度（MAH），规定注册备案、生产经营、使用监督、不良事件监测与召回、法律责任等。",
-      "url": "https://www.nmpa.gov.cn/xxgk/fgwj/flxzhfg/202101/",
+      "url": "https://www.nmpa.gov.cn/xxgk/fgwj/flxzhfg/20210318151022182.html",
+      "module": "reg_registrar"
+    },
+    {
+      "id": "cn-gmp-2025-107",
+      "title": "医疗器械生产质量管理规范（国家药监局公告 2025年第107号，新版）",
+      "jurisdiction": "🇨🇳 中国NMPA",
+      "category": "规范性文件",
+      "status": "new",
+      "effectiveDate": "2026-11-01",
+      "revokedDate": null,
+      "summary": "2025-11-04 发布的新版 GMP，自 2026-11-01 起施行，同时废止 2014年第64号公告旧版规范；重构总体框架，是当前生产许可核查与上市后监督检查的判定依据。",
+      "url": "https://www.nmpa.gov.cn/xxgk/fgwj/xzhgfxwj/20251104173724174.html",
+      "module": "m11"
+    },
+    {
+      "id": "cn-gmp-check-2026-16",
+      "title": "医疗器械生产质量管理规范检查指导原则（无菌/植入/IVD/定制式义齿，国药监械管〔2026〕16号）及独立软件检查指导原则（17号）",
+      "jurisdiction": "🇨🇳 中国NMPA",
+      "category": "检查指导原则",
+      "status": "new",
+      "effectiveDate": "2026-11-01",
+      "revokedDate": null,
+      "summary": "2026-10 底发布，自 2026-11-01 起与新修订 GMP 同步施行；检查项目按关键（***）/主要（**）/一般（*）三级重构，原 2015年218号、2016年165号、2020年57号同时废止。",
+      "url": "https://www.nmpa.gov.cn/directory/web/nmpa/xxgk/fgwj/gzwj/gzwjylqx/20261028170125118.html",
+      "module": "m11"
+    },
+    {
+      "id": "cn-chukou-xiaoshou-2025",
+      "title": "医疗器械出口销售证明管理规定",
+      "jurisdiction": "🇨🇳 中国NMPA",
+      "category": "规范性文件",
+      "status": "new",
+      "effectiveDate": "2026-05-01",
+      "revokedDate": null,
+      "summary": "2025-12-25 发布，自 2026-05-01 起施行；规范出口销售证明的申请、出具与使用，服务医疗器械出口贸易。",
+      "url": "https://www.nmpa.gov.cn/xxgk/fgwj/",
       "module": "reg_registrar"
     },
     {
       "id": "cn-zhuce-47",
-      "title": "医疗器械注册与备案管理办法（国家市场监督管理总局令第47号）",
+      "title": "医疗器械注册与备案管理办法（市场监管总局令第47号）",
       "jurisdiction": "🇨🇳 中国NMPA",
       "category": "部门规章",
       "status": "effective",
       "effectiveDate": "2021-10-01",
       "revokedDate": null,
       "summary": "细化注册/备案程序、注册体系核查、变更与延续注册、临床评价要求，是注册人制度落地核心配套规章。",
-      "url": "https://www.nmpa.gov.cn/xxgk/fgwj/bmgzh/202108/",
+      "url": "https://www.nmpa.gov.cn/xxgk/fgwj/bmgzh/20210831171139189.html",
       "module": "reg_registrar"
     },
     {
       "id": "cn-shengchan-53",
-      "title": "医疗器械生产监督管理办法（国家市场监督管理总局令第53号）",
+      "title": "医疗器械生产监督管理办法（市场监管总局令第53号）",
       "jurisdiction": "🇨🇳 中国NMPA",
       "category": "部门规章",
       "status": "effective",
       "effectiveDate": "2022-05-01",
       "revokedDate": null,
       "summary": "规范生产许可/备案、委托生产（注册人委托）、生产质量管理体系及监督检查，与 MAH 制度衔接。",
-      "url": "https://www.nmpa.gov.cn/xxgk/fgwj/bmgzh/202203/",
+      "url": "https://www.nmpa.gov.cn/xxgk/fgwj/bmgzh/20220324105044127.html",
       "module": "reg_registrar"
+    },
+    {
+      "id": "cn-jingying-54",
+      "title": "医疗器械经营监督管理办法（市场监管总局令第54号）",
+      "jurisdiction": "🇨🇳 中国NMPA",
+      "category": "部门规章",
+      "status": "effective",
+      "effectiveDate": "2022-05-01",
+      "revokedDate": null,
+      "summary": "2022-03-10 公布，自 2022-05-01 起施行，同时废止 2014 年旧办法；规范经营许可/备案、网络销售、冷链与委托储运、监督检查。",
+      "url": "https://www.nmpa.gov.cn/xxgk/fgwj/bmgzh/20220324105200175.html",
+      "module": "reg_registrar"
+    },
+    {
+      "id": "cn-gbt42062",
+      "title": "GB/T 42062-2022 医疗器械 风险管理对医疗器械的应用（等同 ISO 14971:2019）",
+      "jurisdiction": "🌍 国际ISO/IEC",
+      "category": "推荐性国标",
+      "status": "effective",
+      "effectiveDate": "2023-05-01",
+      "revokedDate": null,
+      "summary": "2022-10-12 发布、2023-05-01 实施，等同采用 ISO 14971:2019，替代 YY/T 0316-2016；与注册体系核查、警戒制度高度关联。",
+      "url": "https://std.samr.gov.cn/",
+      "module": "m11"
+    },
+    {
+      "id": "cn-gb9706-1",
+      "title": "GB 9706.1-2020 医用电气设备 第1部分：基本安全和基本性能的通用要求",
+      "jurisdiction": "🇨🇳 中国NMPA",
+      "category": "强制性国标",
+      "status": "effective",
+      "effectiveDate": "2023-05-01",
+      "revokedDate": null,
+      "summary": "2020-04-09 发布，2023-05-01 实施，替代 GB 9706.1-2007；有源医疗器械（如肠内营养泵）注册检验与体系核查的核心安全标准。",
+      "url": "https://std.samr.gov.cn/",
+      "module": "m11"
     },
     {
       "id": "cn-hecha-2022",
@@ -54,7 +126,7 @@
     },
     {
       "id": "cn-buliang-1",
-      "title": "医疗器械不良事件监测和再评价管理办法（国家市场监督管理总局令第1号）",
+      "title": "医疗器械不良事件监测和再评价管理办法（市场监管总局、国家卫健委令第1号）",
       "jurisdiction": "🇨🇳 中国NMPA",
       "category": "部门规章",
       "status": "effective",
@@ -62,11 +134,11 @@
       "revokedDate": null,
       "summary": "规定注册人/备案人为监测责任主体，个例/群体不良事件报告时限、重点监测、定期风险评价与再评价。",
       "url": "https://www.nmpa.gov.cn/xxgk/fgwj/bmgzh/",
-      "module": "reg_vigilance"
+      "module": "reg_registrar"
     },
     {
       "id": "cn-zhaohui-29",
-      "title": "医疗器械召回管理办法（原国家食品药品监督管理总局令第29号）",
+      "title": "医疗器械召回管理办法（原食药监总局令第29号）",
       "jurisdiction": "🇨🇳 中国NMPA",
       "category": "部门规章",
       "status": "effective",
@@ -74,7 +146,7 @@
       "revokedDate": null,
       "summary": "一/二/三级召回的分级、报告与信息公开要求，与不良事件监测衔接。",
       "url": "https://www.nmpa.gov.cn/xxgk/fgwj/bmgzh/",
-      "module": "reg_vigilance"
+      "module": "reg_registrar"
     },
     {
       "id": "cn-guanlidaibiao-2018",
@@ -86,7 +158,7 @@
       "revokedDate": null,
       "summary": "明确管代授权、任职条件、职责、履职要求与监管，管代变更需报告。",
       "url": "https://www.nmpa.gov.cn/xxgk/fgwj/",
-      "module": "reg_rep"
+      "module": "m11"
     },
     {
       "id": "cn-zijian-2021",
@@ -101,30 +173,6 @@
       "module": "reg_review_guide"
     },
     {
-      "id": "cn-gbt42062",
-      "title": "GB/T 42062-2022 医疗器械 风险管理对医疗器械的应用（等同 ISO 14971）",
-      "jurisdiction": "🇨🇳 中国NMPA",
-      "category": "强制性国标/行标",
-      "status": "effective",
-      "effectiveDate": "2022-12-29",
-      "revokedDate": null,
-      "summary": "风险管理等同采用 ISO 14971:2019，国内强制要求；与注册体系核查、警戒制度高度关联。",
-      "url": "https://www.nmpa.gov.cn/",
-      "module": "reg_vigilance"
-    },
-    {
-      "id": "cn-mah-tuowei",
-      "title": "注册人制度下委托生产质量协议及现场审核要求（政策解读）",
-      "jurisdiction": "🇨🇳 中国NMPA",
-      "category": "政策解读",
-      "status": "effective",
-      "effectiveDate": "2021-06-01",
-      "revokedDate": null,
-      "summary": "委托生产的，注册人应对受托方现场审核、签订质量协议并监督，承担主体责任。",
-      "url": "https://www.nmpa.gov.cn/",
-      "module": "reg_registrar"
-    },
-    {
       "id": "cn-jingjie-zhongdian",
       "title": "医疗器械警戒制度试点扩围（重点监测品种目录动态调整）",
       "jurisdiction": "🇨🇳 中国NMPA",
@@ -132,21 +180,93 @@
       "status": "revision",
       "effectiveDate": null,
       "revokedDate": null,
-      "summary": "警戒制度由不良事件监测向主动警戒（pharmacovigilance 理念）升级，重点监测品种目录动态调整，相关办法在持续完善中。",
+      "summary": "警戒制度由不良事件监测向主动警戒升级，重点监测品种目录动态调整，相关办法在持续完善中。",
       "url": "https://www.nmpa.gov.cn/",
-      "module": "reg_vigilance"
+      "module": "reg_registrar"
     },
     {
-      "id": "cn-guobiao-xiugai",
-      "title": "部分医疗器械强制性国家标准（GB）整合/修订征求意见",
+      "id": "cn-cmde-draft",
+      "title": "CMDE 注册审查指导原则征求意见（滚动更新）",
       "jurisdiction": "🇨🇳 中国NMPA",
-      "category": "强制性国标/行标",
+      "category": "征求意见",
       "status": "draft",
       "effectiveDate": null,
       "revokedDate": null,
-      "summary": "标准化管理部门定期就强制性国标整合、修订公开征求意见；以正式发布稿为准。",
-      "url": "https://www.nmpa.gov.cn/",
-      "module": "reg_registrar"
+      "summary": "器审中心定期就各类产品注册审查指导原则公开征求意见（2026-10 期间如重组胶原蛋白、主动脉覆膜支架、角膜塑形镜等），以正式发布稿为准。",
+      "url": "https://www.cmde.org.cn/xwdt",
+      "module": "reg_review_guide"
+    },
+    {
+      "id": "eu-mdr-2017-745",
+      "title": "MDR (EU) 2017/745 欧盟医疗器械法规",
+      "jurisdiction": "🇪🇺 欧盟MDR/IVDR",
+      "category": "法律/法规",
+      "status": "effective",
+      "effectiveDate": "2021-05-26",
+      "revokedDate": null,
+      "summary": "欧盟医疗器械核心法规：分类规则（Annex VIII）、GSPR（Annex I）、技术文档（Annex II/III）、临床评价、PMS/PMCF、警戒、UDI/EUDAMED、公告机构管理。",
+      "url": "https://eur-lex.europa.eu/eli/reg/2017/745/oj",
+      "module": "mdr"
+    },
+    {
+      "id": "eu-ivdr-2017-746",
+      "title": "IVDR (EU) 2017/746 欧盟体外诊断医疗器械法规",
+      "jurisdiction": "🇪🇺 欧盟MDR/IVDR",
+      "category": "法律/法规",
+      "status": "effective",
+      "effectiveDate": "2022-05-26",
+      "revokedDate": null,
+      "summary": "IVD 分类（A/B/C/D）、性能评估与性能研究、警戒系统、EUDAMED 注册。",
+      "url": "https://eur-lex.europa.eu/eli/reg/2017/746/oj",
+      "module": "mdr"
+    },
+    {
+      "id": "eu-mdr-revision-2025",
+      "title": "欧盟委员会 MDR/IVDR 针对性修订提案（简化与减负）",
+      "jurisdiction": "🇪🇺 欧盟MDR/IVDR",
+      "category": "修订提案",
+      "status": "revision",
+      "effectiveDate": null,
+      "revokedDate": null,
+      "summary": "2025-12 欧盟委员会提出对 MDR/IVDR 的针对性修订（减轻行政负担、调整软件分类规则、公告机构激励等），尚待欧洲议会与理事会审议，预计 2027 年前后通过；在此之前现行 MDR 继续适用。",
+      "url": "https://health.ec.europa.eu/medical-devices-new-regulations/overview_en",
+      "module": "mdr"
+    },
+    {
+      "id": "eu-mdcg-2026-4",
+      "title": "MDCG 2026-4 rev.1：EUDAMED 中 SS(C)P 的管理（上传责任移交制造商）",
+      "jurisdiction": "🇪🇺 欧盟MDR/IVDR",
+      "category": "MDCG 指南",
+      "status": "new",
+      "effectiveDate": "2027-03-27",
+      "revokedDate": null,
+      "summary": "2026-10 发布：III 类/植入器械 SSCP 与 C/D 类 IVD SSP 上传 EUDAMED 的责任由公告机构移交制造商；EUDAMED 功能预计 2026-12 上线，强制使用日前已上市器械最迟 2027-03-27 完成上传。",
+      "url": "https://health.ec.europa.eu/document/download/a80332cf-e9f0-4d45-8863-3d96e8c2a675_en",
+      "module": "mdr"
+    },
+    {
+      "id": "eu-ppwr-2025-40",
+      "title": "PPWR (EU) 2025/40 包装和包装废弃物法规",
+      "jurisdiction": "🇪🇺 欧盟MDR/IVDR",
+      "category": "法律/法规",
+      "status": "effective",
+      "effectiveDate": "2026-08-12",
+      "revokedDate": null,
+      "summary": "欧盟包装与包装废弃物新规，2025-02-11 生效、2026-08-12 起适用；对医疗器械包装的可回收性、最小化、有害物质限值及标签提出要求。",
+      "url": "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+      "module": "ppwr"
+    },
+    {
+      "id": "uk-ce-indefinite-2026",
+      "title": "英国确认无限期认可 CE 标志医疗器械（GB 市场）",
+      "jurisdiction": "🌏 其他辖区",
+      "category": "政策公告",
+      "status": "new",
+      "effectiveDate": "2026-10-21",
+      "revokedDate": null,
+      "summary": "2026-10-21 英国政府正式确认在 GB 市场无限期认可 CE 标志医疗器械与 IVD，CE 与 UKCA 双轨并行，MHRA 同步强化上市后监测。",
+      "url": "https://www.gov.uk/government/news/government-confirms-indefinite-recognition-of-ce-marked-medical-devices",
+      "module": "mdr"
     }
   ]
 }
