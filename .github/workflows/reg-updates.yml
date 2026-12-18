@@ -1,6 +1,6 @@
 name: reg-updates
 
-# 每日自动刷新仓库根目录的 reg-updates.json / reg-check.json / reg-status.json（法规动态更新 + 法规链接检查 + 官方来源状态）
+# 每日自动刷新仓库根目录的 reg-updates.json（法规动态更新数据源）
 # 触发：每天 UTC 22:00（北京时间 06:00）+ 手动运行（Actions 页面 Run workflow）
 on:
   schedule:
@@ -70,8 +70,8 @@ jobs:
             },
             {
               name: 'EC Medical Devices News', host: 'health.ec.europa.eu', jurisdiction: '🇪🇺 欧盟MDR/IVDR', category: '政策/法规动态',
-              pages: ['https://health.ec.europa.eu/medical-devices-sector/news_en'],
-              match: (a) => /\/news_en\/|\/news\//i.test(a.href) && a.title.length > 12,
+              pages: ['https://health.ec.europa.eu/medical-devices-sector/latest-updates_en'],
+              match: (a) => /\/latest-updates\/|\/news\//i.test(a.href) && a.title.length > 12,
               clean: (a) => a.title.slice(0, 160)
             },
             {
@@ -181,10 +181,10 @@ jobs:
           'use strict';
           // GitHub Action 内联脚本源：生成 reg-check.json 与 reg-status.json
           const fs = require('fs');
-          
+
           const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
           const NOW = new Date().toISOString().replace(/\.\d+Z$/, 'Z');
-          
+
           function readJson(file, fallback) {
             try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch (e) { return fallback; }
           }
@@ -197,7 +197,7 @@ jobs:
           }
           function stripTags(s) { return dec(String(s || '').replace(/<[^>]+>/g, ' ')); }
           function hostOf(u) { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return ''; } }
-          
+
           async function fetchUrl(url, timeout, accept) {
             const ctrl = new AbortController();
             const t = setTimeout(function () { ctrl.abort(); }, timeout || 12000);
@@ -222,7 +222,7 @@ jobs:
               return { ok: false, status: 0, contentType: '', text: '', error: msg };
             } finally { clearTimeout(t); }
           }
-          
+
           async function pool(items, n, worker) {
             let idx = 0;
             const out = new Array(items.length);
@@ -239,7 +239,7 @@ jobs:
             await Promise.all(runners);
             return out;
           }
-          
+
           /* ============ 1) reg-check.json：逐条扫描台账链接 ============ */
           const RE_REVOKED = [
             /(?:本|该|此|上述)?(?:文件|法规|标准|公告|通告|办法|规定|条例|指导原则|通知|目录)[^。；;\n]{0,50}(?:废止|作废|失效|停止(?:实施|执行|施行))/i,
@@ -255,7 +255,7 @@ jobs:
             /(?:新版|新版本)[^。；;\n]{0,40}(?:替代|取代|代替)/i,
             /(?:superseded by|replaced by|amended and restated|amended by)/i
           ];
-          
+
           function cleanSnip(text, at, len) {
             const a = Math.max(0, at - 50), b = Math.min(text.length, at + len + 70);
             return text.slice(a, b).replace(/\s+/g, ' ').trim();
@@ -283,7 +283,7 @@ jobs:
             }
             return { verdict: 'ok', reasons: [], snippet: '' };
           }
-          
+
           async function runCheck() {
             let items = [];
             const custom = readJson('custom-ledger.json', null);
@@ -302,11 +302,22 @@ jobs:
               seen.add(key);
               list.push({ seq: String(it.seq || ''), code: String(it.code || ''), name: String(it.name || ''), category: String(it.category || ''), url: url });
             }
+            function failVerdict(status) {
+              status = Number(status || 0);
+              if ([202, 401, 403, 407, 412, 418, 429, 451, 503].indexOf(status) >= 0) return 'blocked';
+              if (status === 404 || status === 410) return 'broken';
+              return 'unreachable';
+            }
             const results = await pool(list, 8, async function (it) {
               const r = await fetchUrl(it.url, 12000);
-              if (!r.ok) {
+              if (!r.ok || r.status === 202) {
                 const err = r.status ? ('HTTP ' + r.status) : (r.error || '网络异常');
-                return Object.assign({}, it, { verdict: 'unreachable', httpStatus: r.status || null, error: err, reasons: ['无法访问：' + err], snippet: '', checkedAt: NOW });
+                const verdict = failVerdict(r.status);
+                let reason;
+                if (verdict === 'blocked') reason = '被目标网站反爬/访问限制拦截（' + err + '），需人工打开核对';
+                else if (verdict === 'broken') reason = '链接失效（' + err + '），请核对或更新链接';
+                else reason = '无法自动核验（' + err + '），需人工打开核对';
+                return Object.assign({}, it, { verdict: verdict, httpStatus: r.status || null, error: err, reasons: [reason], snippet: '', checkedAt: NOW });
               }
               const isDoc = /pdf|image|octet-stream|zip|word|excel|spreadsheet/.test(r.contentType);
               const d = isDoc ? { verdict: 'ok', reasons: [], snippet: '' } : detectVerdict(r.text || '');
@@ -314,21 +325,26 @@ jobs:
             });
             const anomalies = results.filter(function (x) { return x && x.verdict && x.verdict !== 'ok'; });
             const suspects = anomalies.filter(function (x) { return x.verdict === 'suspect_revoked' || x.verdict === 'suspect_replaced'; }).length;
+            const blocked = anomalies.filter(function (x) { return x.verdict === 'blocked'; }).length;
+            const broken = anomalies.filter(function (x) { return x.verdict === 'broken'; }).length;
             const unreachable = anomalies.filter(function (x) { return x.verdict === 'unreachable' || x.verdict === 'error'; }).length;
             const out = {
-              version: 1,
+              version: 2,
               generatedAt: NOW,
               checkedAt: NOW,
               total: list.length,
               suspects: suspects,
+              blocked: blocked,
+              broken: broken,
               unreachable: unreachable,
+              failed: anomalies.length,
               items: anomalies
             };
             fs.writeFileSync('reg-check.json', JSON.stringify(out, null, 2) + '\n', 'utf8');
-            console.log('[reg-check] total=' + list.length + ' suspects=' + suspects + ' unreachable=' + unreachable);
+            console.log('[reg-check] total=' + list.length + ' suspects=' + suspects + ' blocked=' + blocked + ' broken=' + broken + ' unreachable=' + unreachable);
             anomalies.slice(0, 40).forEach(function (x) { console.log('  ' + x.verdict + ' | ' + x.name + ' | ' + x.url + ' | ' + (x.error || (x.reasons || []).join(';'))); });
           }
-          
+
           /* ============ 2) reg-status.json：官方来源 + 自定义官网自动抓取 ============ */
           const BUILTIN_GROUPS = {
             cn: [
@@ -341,20 +357,20 @@ jobs:
               { name: '全国标准信息公共服务平台', url: 'https://std.samr.gov.cn/' }
             ],
             eu: [
-              { name: '欧盟委员会 医疗器械法规', url: 'https://health.ec.europa.eu/medical-devices-sector/new-regulations/overview_en' },
+              { name: '欧盟委员会 医疗器械法规', url: 'https://health.ec.europa.eu/medical-devices-new-regulations_en' },
               { name: 'MDCG 指南', url: 'https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance_en' },
-              { name: 'EC 医疗器械新闻', url: 'https://health.ec.europa.eu/medical-devices-sector/news_en' },
+              { name: 'EC 医疗器械新闻', url: 'https://health.ec.europa.eu/medical-devices-sector/latest-updates_en' },
               { name: 'EUR-Lex 欧盟法规', url: 'https://eur-lex.europa.eu/' },
               { name: 'EUDAMED', url: 'https://ec.europa.eu/tools/eudamed/' }
             ],
             other: [
               { name: 'FDA Medical Devices', url: 'https://www.fda.gov/medical-devices' },
-              { name: 'FDA 医疗器械 RSS', url: 'https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/medical-devices/rss.xml' },
+              { name: 'WHO 医疗器械', url: 'https://www.who.int/teams/health-product-policy-and-standards/assistive-and-medical-technology/medical-devices' },
               { name: 'ISO 标准', url: 'https://www.iso.org/standards.html' }
             ]
           };
           const LABELS = { cn: '🇨🇳 国内', eu: '🇪🇺 欧盟', other: '🌍 其他' };
-          
+
           function portalGroup(p) {
             const url = String((p && p.url) || '').toLowerCase();
             const name = String((p && p.name) || '');
@@ -389,9 +405,12 @@ jobs:
             }
             return out;
           }
+          const RE_LANG_TITLE = /^(?:български|español|čeština|dansk|deutsch|eesti|ελληνικά|english|français|gaeilge|hrvatski|italiano|latviešu|lietuvių|magyar|malti|nederlands|polski|português|română|slovenčina|slovenščina|suomi|svenska|中文|繁體中文)$/i;
+          const RE_NAV_TITLE = /^(?:首页|更多|返回|登录|注册|搜索|网站地图|联系我们|English|中文|Prev|Next|Home|Back|More|Skip.*|Menu|订阅|无障碍|繁体|Share|Print|Facebook|Twitter|LinkedIn|YouTube|Instagram|X)$/i;
           function parseAnchors(html, base) {
             const out = [];
             const srcRoot = rootDomain(hostOf(base));
+            const isMdcg = /guidance-mdcg/i.test(base);
             const body = String(html || '')
               .replace(/<script[\s\S]*?<\/script>/gi, ' ')
               .replace(/<style[\s\S]*?<\/style>/gi, ' ')
@@ -399,6 +418,8 @@ jobs:
             const re = /<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
             let m;
             while ((m = re.exec(body))) {
+              const tag = m[0].slice(0, m[0].indexOf('>') + 1);
+              if (/hreflang\s*=|language-link|language-item|skip-link|ecl-menu|ecl-breadcrumb|breadcrumb|site-header|global-nav|site-footer|footer__|social-media|share-button/i.test(tag)) continue;
               let href = dec(m[1]);
               if (!href || /^(javascript:|mailto:|tel:|#)/i.test(href)) continue;
               try { href = new URL(href, base).href; } catch (e) { continue; }
@@ -406,8 +427,11 @@ jobs:
               if (!host || (srcRoot && host !== srcRoot && !host.endsWith('.' + srcRoot))) continue;
               const title = stripTags(m[2]);
               if (title.length < 6 || title.length > 200) continue;
-              if (/^(首页|更多|返回|登录|注册|搜索|网站地图|联系我们|English|中文|Prev|Next|Home|Back|More|Skip|Menu|订阅|无障碍|繁体)$/i.test(title)) continue;
+              if (RE_LANG_TITLE.test(title) || RE_NAV_TITLE.test(title)) continue;
               if (/^(javascript|#)/i.test(title)) continue;
+              if (isMdcg && !/\/document\/download\//i.test(href)) continue;
+              const contentHint = /\d{4}|公告|通知|通告|指导原则|法规|标准|征求意见|news|press|release|regulation|guidance|standard|document|download|publication|article|detail|recall|MDCG/i.test(title + ' ' + href);
+              if (!contentHint) continue;
               const near = body.slice(Math.max(0, m.index - 500), m.index + 900);
               out.push({ title: title, url: href, date: normDate(near) });
             }
@@ -425,13 +449,13 @@ jobs:
             }
             return out;
           }
-          
+
           async function runStatus() {
             const customPortals = readJson('custom-portals.json', { portals: [] });
             const customs = (Array.isArray(customPortals.portals) ? customPortals.portals : [])
               .map(function (p) { return { name: String((p && p.name) || p.url || '自定义官网'), url: String((p && p.url) || '').trim(), icon: (p && p.icon) || '🔗', group: portalGroup(p), custom: true }; })
               .filter(function (p) { return /^https?:\/\//i.test(p.url); });
-          
+
             const groups = {};
             const sources = [];
             ['cn', 'eu', 'other'].forEach(function (g) {
@@ -441,7 +465,7 @@ jobs:
               });
             });
             customs.forEach(function (p) { sources.push(p); });
-          
+
             // 同一 URL 只抓一次（内置与自定义重复时复用结果）
             const uniq = [];
             const urlMap = {};
@@ -450,7 +474,7 @@ jobs:
             });
             const fetched = await pool(uniq, 6, async function (url) {
               const r = await fetchUrl(url, 15000);
-              if (!r.ok) return { ok: false, httpStatus: r.status || null, error: r.error || (r.status ? 'HTTP ' + r.status : '网络异常'), items: [] };
+              if (!r.ok || r.status === 202) return { ok: false, httpStatus: r.status || null, error: r.error || (r.status ? 'HTTP ' + r.status : '网络异常'), items: [] };
               let parsed = [];
               try {
                 if (/rss|xml/.test(url) || /xml|rss/.test(r.contentType) || /<rss\b|<feed\b/i.test(r.text.slice(0, 1500))) parsed = parseRss(r.text);
@@ -459,7 +483,7 @@ jobs:
               parsed = dedupeByUrl(parsed);
               return { ok: true, httpStatus: r.status, error: '', parsedCount: parsed.length, items: parsed.slice(0, 8) };
             });
-          
+
             sources.forEach(function (s) {
               const f = fetched[urlMap[s.url].slot] || { ok: false, error: '抓取失败', items: [] };
               const isCustom = !!s.custom;
@@ -487,7 +511,7 @@ jobs:
             ['cn', 'eu', 'other'].forEach(function (g) {
               groups[g].items = dedupeByUrl(groups[g].items).slice(0, 60);
             });
-          
+
             const out = {
               version: 1,
               generatedAt: NOW,
@@ -504,7 +528,7 @@ jobs:
             const total = groups.cn.sources.length + groups.eu.sources.length + groups.other.sources.length;
             console.log('[reg-status] sources ok=' + okCount + '/' + total + ' custom=' + customs.length + ' items=' + (groups.cn.items.length + groups.eu.items.length + groups.other.items.length));
           }
-          
+
           (async function main() {
             await runCheck();
             await runStatus();
@@ -512,7 +536,6 @@ jobs:
             console.error('refresh failed:', e);
             process.exit(1);
           });
-          
           NODE
 
       - name: Commit if changed
