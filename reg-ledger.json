@@ -1,0 +1,1609 @@
+{
+ "updatedAt": "2026-12-18T00:00:00Z",
+ "source": "外来文件清单查新-2026.12.14.xlsx · QR-QD-007 B0",
+ "items": [
+  {
+   "seq": "1",
+   "code": "中华人民共和国主席令第81号",
+   "name": "中华人民共和国广告法（2021修正）",
+   "category": "国内法律",
+   "link": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_5474cf75173c45d6a0379730fb4e8d97.html"
+  },
+  {
+   "seq": "2",
+   "code": "国发〔1987〕94号",
+   "name": "广告管理条例",
+   "category": "国内法律",
+   "link": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/ggjgs/art/2023/art_a992b08a41a74ae79e218ee47f34bc9b.html"
+  },
+  {
+   "seq": "3",
+   "code": "中华人民共和国主席令第22号",
+   "name": "中华人民共和国产品质量法(2018修正)",
+   "category": "国内法律",
+   "link": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_cc0398e33f8d4e4fb591940fde346cea.html"
+  },
+  {
+   "seq": "4",
+   "code": "中华人民共和国主席令第16号",
+   "name": "中华人民共和国计量法(2018修正)",
+   "category": "国内法律",
+   "link": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_53e03a5515914e73a65e2f370907271e.html"
+  },
+  {
+   "seq": "5",
+   "code": "国家市场监督管理总局令第21号",
+   "name": "药品、医疗器械、保健食品、特殊医学用途配方食品广告审查管理暂行办法",
+   "category": "国内法律",
+   "link": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_4ca076ac0eeb4a9e9204e0cee26e359b.html"
+  },
+  {
+   "seq": "6",
+   "code": "中华人民共和国国务院令第752号",
+   "name": "中华人民共和国计量法实施细则（2022修正）",
+   "category": "国内法律",
+   "link": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_a03fd22f461a4acca4f63a123a2d0713.html"
+  },
+  {
+   "seq": "7",
+   "code": "国发〔1987〕31号",
+   "name": "中华人民共和国强制检定的工作计量器具检定管理办法",
+   "category": "国内法律",
+   "link": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/jjjzs/art/2023/art_33012d44fe434a3ca0b0dac563604b52.html"
+  },
+  {
+   "seq": "8",
+   "code": "国发〔1984〕28号",
+   "name": "国务院关于在我国统一实行法定计量单位的命令",
+   "category": "国内法律",
+   "link": "https://www.samr.gov.cn/jls/zcfg/jlfg/art/2023/art_ae845eb2f7de414c958188ec617d7f5b.html"
+  },
+  {
+   "seq": "9",
+   "code": "中华人民共和国国务院令第651号",
+   "name": "中华人民共和国商标法实施条例(2014修订)",
+   "category": "国内法律",
+   "link": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zfjcs/art/2023/art_e2beefeebe194614ac6a1765d8e98fc8.html"
+  },
+  {
+   "seq": "10",
+   "code": "中华人民共和国主席令第88号",
+   "name": "中华人民共和国安全生产法（2021修正）",
+   "category": "国内法律",
+   "link": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/tzsbs/art/2023/art_ccdfbf1b0ad247f882cc82512e057c6d.html"
+  },
+  {
+   "seq": "1",
+   "code": "中华人民共和国国务院令第739号",
+   "name": "《医疗器械监督管理条例》",
+   "category": "医疗器械法规",
+   "link": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_70607fc4160041a383e68ff6bfb2826f.html"
+  },
+  {
+   "seq": "2",
+   "code": "国家食品药品监督管理总局令第33号",
+   "name": "医疗器械标准管理办法",
+   "category": "医疗器械法规",
+   "link": "https://www.nmpa.gov.cn/ylqx/ylqxfgwj/ylqxbmgzh/20170426165201753.html"
+  },
+  {
+   "seq": "3",
+   "code": "国家市场监督管理总局令第53号",
+   "name": "医疗器械生产监督管理办法",
+   "category": "医疗器械法规",
+   "link": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_fc2666aec99f4b5d996faa13c4aed7a3.html"
+  },
+  {
+   "seq": "4",
+   "code": "国家市场监督管理总局令第54号",
+   "name": "医疗器械经营监督管理办法",
+   "category": "医疗器械法规",
+   "link": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_51afc62ef3c84455b28b113a628f9e35.html"
+  },
+  {
+   "seq": "5",
+   "code": "国家食品药品监督管理总局令第19号",
+   "name": "医疗器械通用名称命名规则",
+   "category": "医疗器械法规",
+   "link": "https://www.cmde.org.cn/flfg/guizh/20161030170100960.html"
+  },
+  {
+   "seq": "6",
+   "code": "国家食品药品监督管理总局令第15号",
+   "name": "医疗器械分类规则",
+   "category": "医疗器械法规",
+   "link": "https://www.nmpa.gov.cn/ylqx/ylqxfgwj/ylqxbmgzh/20150714120001554.html"
+  },
+  {
+   "seq": "7",
+   "code": "国家市场监督管理总局令第47号",
+   "name": "医疗器械注册与备案管理办法",
+   "category": "医疗器械法规",
+   "link": "https://www.cmde.org.cn/flfg/guizh/20210831133600129.html"
+  },
+  {
+   "seq": "8",
+   "code": "国家食品药品监督管理总局令第6号",
+   "name": "医疗器械说明书和标签管理规定",
+   "category": "医疗器械法规",
+   "link": "https://www.nmpa.gov.cn/ylqx/ylqxfgwj/ylqxbmgzh/20140730180001248.html"
+  },
+  {
+   "seq": "9",
+   "code": "2015年第31号",
+   "name": "国家食品药品监督管理总局关于贯彻落实小微企业行政事业性收费优惠政策的通告（2015年第31号）",
+   "category": "医疗器械法规",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/zhggtg/20150714120001196.html"
+  },
+  {
+   "seq": "10",
+   "code": "国办发〔2024〕53号",
+   "name": "国务院办公厅关于全面深化药品医疗器械监管改革促进医药产业高质量发展的意见",
+   "category": "医疗器械法规",
+   "link": "https://www.gov.cn/zhengce/content/202501/content_6996115.htm"
+  },
+  {
+   "seq": "11",
+   "code": "国家食品药品监督管理总局令第32号",
+   "name": "国家食品药品监督管理总局关于调整部分医疗器械行政审批事项审批程序的决定",
+   "category": "医疗器械法规",
+   "link": "https://www.nmpa.gov.cn/ylqx/ylqxfgwj/ylqxbmgzh/20170406142201980.html"
+  },
+  {
+   "seq": "12",
+   "code": "国家食品药品监督管理总局令第18号",
+   "name": "医疗器械使用质量监督管理办法",
+   "category": "医疗器械法规",
+   "link": "https://www.nhc.gov.cn/wjw/c100221/202201/340006dbdd684049aca1d5f79f4609de.shtml"
+  },
+  {
+   "seq": "13",
+   "code": "食品药品监管总局公告2017年第156号",
+   "name": "总局关于发布医疗器械标准制修订工作管理规范的公告(2017修订)",
+   "category": "医疗器械法规",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20171225163001716.html"
+  },
+  {
+   "seq": "14",
+   "code": "国家食品药品监管总局公告2016年第168号",
+   "name": "总局关于发布医疗器械优先审批程序的公告",
+   "category": "医疗器械法规",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20161026164001187.html"
+  },
+  {
+   "seq": "15",
+   "code": "国家药品监督管理局公告2021年第157号",
+   "name": "国家药监局关于发布《医疗器械应急审批程序》的公告",
+   "category": "医疗器械法规",
+   "link": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20211230171343118.html"
+  },
+  {
+   "seq": "16-1",
+   "code": "2025年第126号",
+   "name": "国家药监局关于发布医疗器械出口销售证明管理规定的公告",
+   "category": "医疗器械法规",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/xzhgfxwj/20251225100838171.html"
+  },
+  {
+   "seq": "17",
+   "code": "国药监械管〔2020〕9号",
+   "name": "国家药监局关于印发医疗器械质量抽查检验管理办法的通知",
+   "category": "医疗器械法规",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20200313173901876.html"
+  },
+  {
+   "seq": "18",
+   "code": "国药监科外〔2019〕41号",
+   "name": "国家药监局关于印发医疗器械检验工作规范的通知",
+   "category": "医疗器械法规",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20190905160501304.html"
+  },
+  {
+   "seq": "19",
+   "code": "食药监办械监〔2016〕9号",
+   "name": "总局办公厅关于进一步加强医疗器械抽验工作的通知",
+   "category": "医疗器械法规",
+   "link": "https://www.cmde.org.cn/flfg/fgwj/qita/20220111105616411.html"
+  },
+  {
+   "seq": "20",
+   "code": "国家药品监督管理局公告2022年第91号",
+   "name": "国家药监局关于全面实施医疗器械电子注册证的公告",
+   "category": "医疗器械法规",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20221026155043182.html"
+  },
+  {
+   "seq": "21",
+   "code": "国家药品监督管理局公告2018年第83号",
+   "name": "国家药监局关于发布创新医疗器械特别审查程序的公告",
+   "category": "医疗器械法规",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20181105160001106.html"
+  },
+  {
+   "seq": "22",
+   "code": "国家药监局公告2026年第52号",
+   "name": "国家药监局关于医疗器械分类调整有关工作的公告",
+   "category": "医疗器械法规",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/xzhgfxwj/20260601172053198.html"
+  },
+  {
+   "seq": "23",
+   "code": "国务院令第818号",
+   "name": "生物医学新技术临床研究和临床转化应用管理条例",
+   "category": "医疗器械法规",
+   "link": "https://www.gov.cn/zhengce/content/202510/content_7043790.htm"
+  },
+  {
+   "seq": "1",
+   "code": "国家药品监督管理局公告2019年第66号",
+   "name": "国家药监局关于发布医疗器械唯一标识系统规则的公告",
+   "category": "UDI相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20190827092601750.html"
+  },
+  {
+   "seq": "2",
+   "code": "国家药品监督管理局国家卫生健康委员会国家医保局公告2023年第22号",
+   "name": "国家药监局 国家卫生健康委 国家医保局关于做好第三批实施医疗器械唯一标识工作的公告",
+   "category": "UDI相关",
+   "link": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20230217152350198.html"
+  },
+  {
+   "seq": "3",
+   "code": "药监综械注函〔2022〕54号",
+   "name": "国家药监局综合司关于进一步做好医疗器械唯一标识示范推广工作的通知",
+   "category": "UDI相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20220129145545121.html"
+  },
+  {
+   "seq": "4",
+   "code": "国家药品监督管理局国家卫生健康委员会国家医保局公告2021年第114号",
+   "name": "国家药监局 国家卫生健康委 国家医保局关于做好第二批实施医疗器械唯一标识工作的公告",
+   "category": "UDI相关",
+   "link": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20210917171201171.html"
+  },
+  {
+   "seq": "5",
+   "code": "国家药品监督管理局国家卫生健康委员会国家医保局公告2020年第106号",
+   "name": "国家药监局 国家卫生健康委 国家医保局关于深入推进试点做好第一批实施医疗器械唯一标识工作的公告",
+   "category": "UDI相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20200930165228171.html"
+  },
+  {
+   "seq": "6",
+   "code": "国家药品监督管理局通告2019年第72号",
+   "name": "国家药监局关于做好第一批实施医疗器械唯一标识工作有关事项的通告",
+   "category": "UDI相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20191015160401461.html"
+  },
+  {
+   "seq": "7",
+   "code": "药监综械注〔2019〕56号",
+   "name": "国家药监局综合司 国家卫生健康委办公厅关于印发医疗器械唯一标识系统试点工作方案的通知",
+   "category": "UDI相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20190703175301499.html"
+  },
+  {
+   "seq": "8",
+   "code": "国家药品监督管理局公告2026年第15号",
+   "name": "国家药监局关于特定情形实施医疗器械唯一标识有关事项的公告",
+   "category": "UDI相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20260313151505167.html"
+  },
+  {
+   "seq": "9",
+   "code": "国家药品监督管理局公告2026年第21号",
+   "name": "国家药监局 国家卫生健康委 国家医保局关于做好后续品种实施医疗器械唯一标识工作的公告",
+   "category": "UDI相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20260313152722157.html"
+  },
+  {
+   "seq": "2",
+   "code": "国家食品药品监督管理总局通告2014年第15号",
+   "name": "关于医疗器械生产质量管理规范执行有关事宜的通告",
+   "category": "质量体系相关",
+   "link": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20140905120001616.html"
+  },
+  {
+   "seq": "4",
+   "code": "2025年第107号",
+   "name": "国家药监局关于发布医疗器械生产质量管理规范的公告（2025年第107号）",
+   "category": "质量体系相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/xzhgfxwj/20251104173724174.html"
+  },
+  {
+   "seq": "8",
+   "code": "国药监械管〔2026〕14号",
+   "name": "医疗器械生产质量管理规范现场检查指导原则",
+   "category": "质量体系相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20260915163938138.html"
+  },
+  {
+   "seq": "9",
+   "code": "国家食品药品监督管理总局令第14号",
+   "name": "食品药品监管总局发布《药品医疗器械飞行检查办法》",
+   "category": "质量体系相关",
+   "link": "https://www.gov.cn/zhengce/2021-06/29/content_5723559.htm"
+  },
+  {
+   "seq": "10",
+   "code": "国家药品监督管理局通告2022年第13号",
+   "name": "关于发布医疗器械质量管理体系年度自查报告编写指南的通告",
+   "category": "质量体系相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20220324100322197.html"
+  },
+  {
+   "seq": "11",
+   "code": "国家药品监督管理局公告2022年第124号",
+   "name": "国家药监局关于发布《企业落实医疗器械质量安全主体责任监督管理规定》的公告",
+   "category": "质量体系相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20221229195418188.html"
+  },
+  {
+   "seq": "12",
+   "code": "国家药品监督管理局公告2023年第153号",
+   "name": "国家药监局关于发布医疗器械经营质量管理规范的公告",
+   "category": "质量体系相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20231207173141173.html"
+  },
+  {
+   "seq": "13",
+   "code": "国药监械管〔2024〕20号",
+   "name": "国家药监局关于印发医疗器械经营质量管理规范现场检查指导原则的通知",
+   "category": "质量体系相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20240730155754155.html"
+  },
+  {
+   "seq": "15",
+   "code": "国家食品药品监督管理总局令第29号",
+   "name": "医疗器械召回管理办法",
+   "category": "质量体系相关",
+   "link": "https://www.gov.cn/gongbao/content/2017/content_5216439.htm"
+  },
+  {
+   "seq": "16",
+   "code": "药监综械管〔2018〕39号",
+   "name": "国家药监局综合司关于贯彻落实国务院“证照分离”改革要求做好医疗器械上市后监管审批相关工作的通知",
+   "category": "质量体系相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20181109180401188.html"
+  },
+  {
+   "seq": "17",
+   "code": "食品药品监管总局公告2017年第129号",
+   "name": "总局关于医疗器械经营备案有关事宜的公告",
+   "category": "质量体系相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20171103100601229.html"
+  },
+  {
+   "seq": "18",
+   "code": "药监综械管〔2022〕57号",
+   "name": "国家药监局综合司关于全面加强医疗器械质量安全风险会商工作的通知",
+   "category": "质量体系相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20220527155248120.html"
+  },
+  {
+   "seq": "19",
+   "code": "食品药品监管总局通告2016年第173号",
+   "name": "总局关于发布医疗器械生产企业质量控制与成品放行指南的通告",
+   "category": "质量体系相关",
+   "link": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20170104173501443.html"
+  },
+  {
+   "seq": "20",
+   "code": "国家食品药品监督管理总局通告2016年第14号",
+   "name": "国家食品药品监督管理总局关于发布医疗器械工艺用水质量管理指南的通告",
+   "category": "质量体系相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20160129163601846.html"
+  },
+  {
+   "seq": "21",
+   "code": "食品药品监管总局通告2018年第96号",
+   "name": "国家药品监督管理局关于发布医疗器械生产企业管理者代表管理指南的通告",
+   "category": "质量体系相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20180930163301606.html"
+  },
+  {
+   "seq": "22",
+   "code": "食药监办械监〔2014〕7号",
+   "name": "食品药品监管总局办公厅关于印发医疗器械生产日常监督现场检查工作指南的通知",
+   "category": "质量体系相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20140113120001731.html"
+  },
+  {
+   "seq": "23",
+   "code": "药监综械管〔2021〕46号",
+   "name": "国家药监局综合司关于印发国家医疗器械质量抽查检验工作程序的通知",
+   "category": "质量体系相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20210413171301133.html"
+  },
+  {
+   "seq": "24",
+   "code": "药监综械管〔2022〕78号",
+   "name": "国家药监局综合司关于加强医疗器械生产经营分级监管工作的指导意见",
+   "category": "质量体系相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20220909171207137.html"
+  },
+  {
+   "seq": "25",
+   "code": "国家食品药品监督管理总局通告2015年第1号",
+   "name": "关于发布医疗器械生产企业供应商审核指南的通告",
+   "category": "质量体系相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20150119120001125.html"
+  },
+  {
+   "seq": "26",
+   "code": "国家药品监督管理局通告2022年第50号",
+   "name": "国家药监局关于发布医疗器械注册质量管理体系核查指南的通告",
+   "category": "质量体系相关",
+   "link": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20221010110514148.html"
+  },
+  {
+   "seq": "28",
+   "code": "国家药品监督管理局通告2025年第46号",
+   "name": "国家药监局关于发布医疗器械网络销售质量管理规范的公告",
+   "category": "质量体系相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/xzhgfxwj/20250428184452126.html"
+  },
+  {
+   "seq": "29",
+   "code": "药监综械管函〔2025〕280号",
+   "name": "国家药监局综合司关于贯彻实施《医疗器械网络销售质量管理规范》有关事项的通知",
+   "category": "质量体系相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20250526175353132.html"
+  },
+  {
+   "seq": "30",
+   "code": "国药监械管〔2025〕14号",
+   "name": "国家药监局关于印发医疗器械网络销售质量管理规范现场检查指导原则的通知",
+   "category": "质量体系相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20250926145725125.html"
+  },
+  {
+   "seq": "31",
+   "code": "国药监械管〔2026〕17号",
+   "name": "国家药监局关于印发医疗器械生产质量管理规范独立软件检查指导原则的通知",
+   "category": "质量体系相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20261030165430153.html"
+  },
+  {
+   "seq": "1",
+   "code": "广东省人民政府令第296号",
+   "name": "广东省科学技术奖励办法",
+   "category": "地方法规及文件(广东省)",
+   "link": "http://www.gd.gov.cn/zwgk/wjk/qbwj/yfl/content/post_3985694.html"
+  },
+  {
+   "seq": "2",
+   "code": "/",
+   "name": "广东省粤港澳大湾区内地九市进口港澳药品医疗器械管理条例",
+   "category": "地方法规及文件(广东省)",
+   "link": "http://www.gd.gov.cn/zwgk/wjk/qbwj/yfl/content/post_2987678.html"
+  },
+  {
+   "seq": "3",
+   "code": "粤府〔2025〕12号",
+   "name": "广东省人民政府关于印发广东省非现场执法管理办法的通知",
+   "category": "地方法规及文件(广东省)",
+   "link": "http://www.gd.gov.cn/zwgk/wjk/qbwj/yfl/content/post_2987678.html"
+  },
+  {
+   "seq": "4",
+   "code": "粤府令第272号",
+   "name": "广东省行政检查办法",
+   "category": "地方法规及文件(广东省)",
+   "link": "http://www.gd.gov.cn/zwgk/wjk/qbwj/yfl/content/post_2987678.html"
+  },
+  {
+   "seq": "5",
+   "code": "广东省人民政府令第294号",
+   "name": "广东省行政处罚听证程序实施办法",
+   "category": "地方法规及文件(广东省)",
+   "link": "http://www.gd.gov.cn/zwgk/wjk/qbwj/yfl/content/post_3921903.html"
+  },
+  {
+   "seq": "6",
+   "code": "粤府办〔2025〕15号",
+   "name": "广东省人民政府办公厅关于严格规范涉企行政检查的实施意见",
+   "category": "地方法规及文件(广东省)",
+   "link": "http://mpa.gd.gov.cn/zwgk/zcfg/dfxfg/content/post_4739556.html"
+  },
+  {
+   "seq": "7",
+   "code": "广东省药品监督管理局 通告2022年第73号",
+   "name": "广东省药品监督管理局关于实施医疗器械主文档登记事项的通告",
+   "category": "地方法规及文件(广东省)",
+   "link": "http://mpa.gd.gov.cn/xwdt/tzgg/content/post_3988904.html"
+  },
+  {
+   "seq": "8",
+   "code": "粤食药监局许〔2018〕67号",
+   "name": "关于印发广东省食品药品监督管理局第二类医疗器械优先审批程序的通知",
+   "category": "地方法规及文件(广东省)",
+   "link": "http://mpa.gd.gov.cn/zwgk/jgsz/xzxkc/xgwj/content/post_1839865.html"
+  },
+  {
+   "seq": "9",
+   "code": "粤药监办许〔2022〕133号",
+   "name": "广东省药品监督管理局办公室关于印发广东省第二类医疗器械注册质量管理体系核查工作程序并明确有关工作要求的通知",
+   "category": "地方法规及文件(广东省)",
+   "link": "http://mpa.gd.gov.cn/zwgk/jgsz/xzxkc/xgwj/content/post_3922187.html"
+  },
+  {
+   "seq": "10",
+   "code": "食药监办械注〔2015〕511号",
+   "name": "关于印发《广东省第二类创新医疗器械特别审批程序（试行）》的通知",
+   "category": "地方法规及文件(广东省)",
+   "link": "http://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2521613.html"
+  },
+  {
+   "seq": "11",
+   "code": "粤药监办许〔2024〕133号",
+   "name": "广东省药品监督管理局办公室关于进一步加强医疗器械注册人委托生产注册管理的通知",
+   "category": "地方法规及文件(广东省)",
+   "link": "https://mpa.gd.gov.cn/zwgk/jgsz/xzxkc/xgwj/content/post_4433383.html"
+  },
+  {
+   "seq": "12",
+   "code": "粤药监规〔2023〕3号",
+   "name": "广东省药品监督管理局关于印发《广东省药品监督管理局医疗器械注册人、备案人延伸检查管理规定》的通知",
+   "category": "地方法规及文件(广东省)",
+   "link": "http://mpa.gd.gov.cn/zwgk/zcfg/gfxwj/content/post_4223888.html"
+  },
+  {
+   "seq": "13",
+   "code": "/",
+   "name": "关于已上市第二类医疗器械迁入我省注册申报指引（试行）",
+   "category": "地方法规及文件(广东省)",
+   "link": "https://mpa.gd.gov.cn/zwgk/jgsz/xzxkc/xgwj/content/post_4002774.html"
+  },
+  {
+   "seq": "14",
+   "code": "粤药监办械〔2026〕4号",
+   "name": "广东省药品监督管理局办公室关于印发新修订《医疗器械生产质量管理规范》实施方案的通知",
+   "category": "地方法规及文件(广东省)",
+   "link": "https://mpa.gd.gov.cn/ztzl/wybssd/wjjs/content/post_4848130.html"
+  },
+  {
+   "seq": "15",
+   "code": "粤药监械〔2026〕21号",
+   "name": "广东省药品监督管理局关于印发广东省出具医疗器械出口销售证明操作指引的通知",
+   "category": "地方法规及文件(广东省)",
+   "link": "https://mpa.gd.gov.cn/gkmlpt/content/4/4895/post_4895969.html#3694"
+  },
+  {
+   "seq": "1",
+   "code": "药监综械管〔2021〕43号",
+   "name": "国家药监局综合司关于印发医疗器械注册人备案人开展不良事件监测工作检查要点的通知",
+   "category": "不良事件相关法规",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20210409150341111.html"
+  },
+  {
+   "seq": "3",
+   "code": "国家药品不良反应监测中心发布",
+   "name": "医疗器械注册人开展产品不良事件风险评价指导原则（2026年修订版）",
+   "category": "不良事件相关法规",
+   "link": "https://www.cdr-adr.org.cn/ylqx_1/Medical_zcfg/zcfg_zdyz_m/202604/t20260408_51475.html"
+  },
+  {
+   "seq": "4",
+   "code": "国家药品监督管理局通告2020年第25号",
+   "name": "国家药监局关于发布医疗器械注册人开展不良事件监测工作指南的通告",
+   "category": "不良事件相关法规",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20200410153001855.html"
+  },
+  {
+   "seq": "5",
+   "code": "药监综械管〔2018〕35号",
+   "name": "国家药监局综合司关于贯彻实施《医疗器械不良事件监测和再评价管理办法》有关事项的通知",
+   "category": "不良事件相关法规",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20181029144201761.html"
+  },
+  {
+   "seq": "6",
+   "code": "国家市场监督管理总局令第1号",
+   "name": "医疗器械不良事件监测和再评价管理办法",
+   "category": "不良事件相关法规",
+   "link": "https://www.cmde.org.cn/flfg/guizh/20181206101900531.html"
+  },
+  {
+   "seq": "7",
+   "code": "国家药品监督管理局通告2020年第46号",
+   "name": "国家药监局关于发布医疗器械定期风险评价报告撰写规范的通告",
+   "category": "不良事件相关法规",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20200702155401886.html"
+  },
+  {
+   "seq": "8",
+   "code": "国家药品不良反应监测中心发布",
+   "name": "医疗器械警戒质量管理规范（试行）（修订版）",
+   "category": "不良事件相关法规",
+   "link": "https://www.cdr-adr.org.cn/ylqx_1/Medical_zcfg/zcfg_zdyz_m/202604/t20260413_51486.html"
+  },
+  {
+   "seq": "9",
+   "code": "国家药品不良反应监测中心发布",
+   "name": "医疗器械定期风险评价报告审核指南（试行）",
+   "category": "不良事件相关法规",
+   "link": "https://www.cdr-adr.org.cn/ylqx_1/Medical_zcfg/zcfg_zdyz_m/202604/t20260410_51482.html"
+  },
+  {
+   "seq": "10",
+   "code": "国家药品不良反应监测中心发布",
+   "name": "医疗器械警戒检查要点（试行）",
+   "category": "不良事件相关法规",
+   "link": "https://www.cdr-adr.org.cn/ylqx_1/Medical_zcfg/zcfg_zdyz_m/202604/t20260413_51488.html"
+  },
+  {
+   "seq": "11",
+   "code": "国家药品不良反应监测中心发布",
+   "name": "医疗器械趋势报告撰写指南（试行）",
+   "category": "不良事件相关法规",
+   "link": "https://www.cdr-adr.org.cn/ylqx_1/Medical_zcfg/zcfg_zdyz_m/202604/t20260413_51489.html"
+  },
+  {
+   "seq": "12",
+   "code": "国家药品不良反应监测中心发布",
+   "name": "医疗器械定期安全更新报告撰写指南（试行）",
+   "category": "不良事件相关法规",
+   "link": "https://www.cdr-adr.org.cn/ylqx_1/Medical_zcfg/zcfg_zdyz_m/202604/t20260413_51490.html"
+  },
+  {
+   "seq": "13",
+   "code": "国家药品不良反应监测中心发布",
+   "name": "医疗器械警戒计划撰写指南（试行）",
+   "category": "不良事件相关法规",
+   "link": "https://www.cdr-adr.org.cn/ylqx_1/Medical_zcfg/zcfg_zdyz_m/202604/t20260416_51497.html"
+  },
+  {
+   "seq": "1",
+   "code": "2017/745/EU",
+   "name": "欧盟医疗器械法规（MDR）",
+   "category": "国际法规/标准",
+   "link": "https://eur-lex.europa.eu/eli/reg/2017/745/oj"
+  },
+  {
+   "seq": "2",
+   "code": "2025/40",
+   "name": "Regulation (EU) 2025/40・欧盟包装与包装废弃物法规",
+   "category": "国际法规/标准",
+   "link": "https://eur-lex.europa.eu/eli/reg/2025/40/oj"
+  },
+  {
+   "seq": "3",
+   "code": "MDCG 2019-7 Rev.1",
+   "name": "MDCG 2019-7 Rev.1 合规负责人（PRRC）指南",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/463b4f08-44a2-4018-9957-488bf386fc3a_en?filename=md_mdcg_2019_7_guidance_art15_mdr_ivdr_en.pdf"
+  },
+  {
+   "seq": "4",
+   "code": "MDCG 2021-27 Rev.1",
+   "name": "MDCG 2021-27 Rev.1 进口商/经销商义务（Article 13/14）",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/82d9adbc-dbf0-40d4-93ed-ade673c8232a_en?filename=mdcg_2021-27_en.pdf"
+  },
+  {
+   "seq": "5",
+   "code": "MDCG 2022-16",
+   "name": "MDCG 2022-16 授权代表（EU REP）指南",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/0a7613cb-6b9a-4396-a4c6-d2479e43e167_en?filename=mdcg_202216_en.pdf"
+  },
+  {
+   "seq": "6",
+   "code": "MDCG 2019-15 Rev.1",
+   "name": "MDCG 2019-15 Rev.1 Class I制造商指引",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/349a2d4c-ea2a-4279-861c-7c063bc077e4_en?filename=md_guidance-manufacturers_en.pdf"
+  },
+  {
+   "seq": "7",
+   "code": "MDCG 2021-24 Rev.1",
+   "name": "MDCG 2021-24 Rev.1 医疗器械分类指南",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/cbb19821-a517-4e13-bf87-fdc6ddd1782e_en?filename=mdcg_2021-24_en.pdf"
+  },
+  {
+   "seq": "8",
+   "code": "MDCG 2022-5 Rev.1",
+   "name": "MDCG 2022-5 Rev.1 器械-药品边界指南",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/b5a27717-229f-4d7a-97b1-e1c7d819e579_en?filename=mdcg_2022-5_en.pdf"
+  },
+  {
+   "seq": "9",
+   "code": "MDCG 2020-3 Rev.1",
+   "name": "MDCG 2020-3 Rev.1 Article 120 显著变更指南",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/800e8e87-d4eb-4cc5-b5ad-07a9146d7c90_en?filename=mdcg_2020-3_en_1.pdf"
+  },
+  {
+   "seq": "10",
+   "code": "MDCG 2019-13 Rev.1",
+   "name": "MDCG 2019-13 Rev.1 技术文档抽样评估指南",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/36268741-3591-4130-ad21-b09487ff2074_en?filename=md_mdcg_2019_13_sampling_mdr_ivdr_en.pdf"
+  },
+  {
+   "seq": "11",
+   "code": "MDCG 2018-1 Rev.4",
+   "name": "MDCG 2018-1 Rev.4 Basic UDI-DI 及变更指南",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/cb1bf6e5-3972-4b3a-82d9-c5946738b2a5_en?filename=md_mdcg_2018-1_guidance_udi-di_en.pdf"
+  },
+  {
+   "seq": "12",
+   "code": "MDCG 2023-7",
+   "name": "MDCG 2023-7 临床评价豁免与等同性指南（Article 61(4)-(6)）",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/1b5f9cc0-cea0-4459-921f-eaf4b4f80983_en?filename=mdcg_2023-7_en.pdf"
+  },
+  {
+   "seq": "13",
+   "code": "MDCG 2020-5",
+   "name": "MDCG 2020-5 临床评价-等同性指南",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/575a0f79-e3a0-4a96-9ce0-930576c12aa2_en?filename=md_mdcg_2020_5_guidance_clinical_evaluation_equivalence_en.pdf"
+  },
+  {
+   "seq": "14",
+   "code": "MDCG 2020-6",
+   "name": "MDCG 2020-6 遗留器械充分临床证据指南",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/a6d29444-b5d5-4afb-8024-10be85256aa7_en?filename=md_mdcg_2020_6_guidance_sufficient_clinical_evidence_en.pdf"
+  },
+  {
+   "seq": "15",
+   "code": "MDCG 2019-9 Rev.1",
+   "name": "MDCG 2019-9 Rev.1 安全与临床性能总结（SSCP）",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/5f082b2f-8d51-495c-9ab9-985a9f39ece4_en?filename=md_mdcg_2019_9_sscp_en.pdf"
+  },
+  {
+   "seq": "16",
+   "code": "MDCG 2020-13",
+   "name": "MDCG 2020-13 临床评价评估报告模板",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/02f50abc-91db-4ad9-b137-6ffedb690716_en?filename=md_2020-13-cea-report-template_en.pdf"
+  },
+  {
+   "seq": "17",
+   "code": "MDCG 2025-10",
+   "name": "MDCG 2025-10 上市后监督（PMS）总指南",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/a9ad86b7-1b8e-4bae-beb4-48b2b3ed2f05_en?filename=mdcg_2025-10_en.pdf"
+  },
+  {
+   "seq": "18",
+   "code": "MDCG 2022-21",
+   "name": "MDCG 2022-21 定期安全更新报告（PSUR）指南",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/a7df24c3-d4a3-4218-a8e0-726febfa01c2_en?filename=mdcg_2022-21_en.pdf"
+  },
+  {
+   "seq": "19",
+   "code": "MDCG 2020-7",
+   "name": "MDCG 2020-7 上市后临床跟踪（PMCF）计划模板",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/a5cdb303-c782-4010-8723-7d389af678f7_en?filename=md_mdcg_2020_7_guidance_pmcf_plan_template_en.pdf"
+  },
+  {
+   "seq": "20",
+   "code": "MDCG 2020-8",
+   "name": "MDCG 2020-8 PMCF 评估报告模板",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/11121036-696a-4589-a311-c5525bd84df3_en?filename=md_mdcg_2020_8_guidance_pmcf_evaluation_report_en.pdf"
+  },
+  {
+   "seq": "21",
+   "code": "MDCG 2023-3 Rev.2",
+   "name": "MDCG 2023-3 Rev.2 警戒术语与概念 Q&A",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/af1433fd-ed64-4c53-abc7-612a7f16f976_en?filename=mdcg_2023-3_en.pdf"
+  },
+  {
+   "seq": "22",
+   "code": "MDCG 2024-1",
+   "name": "MDCG 2024-1 器械专项警戒指南（DSVG）模板",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/dbd0d748-d646-4274-afaa-399952809389_en?filename=mdcg_2024-1_en.pdf"
+  },
+  {
+   "seq": "23",
+   "code": "MDCG 2021-25 Rev.1",
+   "name": "MDCG 2021-25 Rev.1 遗留器械的MDR要求应用指南",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/cbb11a6e-f0f3-4e30-af5e-990f9ef68bc1_en?filename=md_mdcg_2021_25_en.pdf"
+  },
+  {
+   "seq": "24",
+   "code": "MDCG 2021-19",
+   "name": "MDCG 2021-19 UDI集成到质量管理体系指南",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/64443e95-e1be-4ffd-80f7-9c6a1b0b99b6_en?filename=md_2021-19_en.pdf"
+  },
+  {
+   "seq": "25",
+   "code": "MDCG 2021-1 Rev.1",
+   "name": "MDCG 2021-1 Rev.1 EUDAMED未上线替代方案指南",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/ea0369a7-d86c-465e-9a54-0c0dfb01bc84_en?filename=2021-1_guidance-administrative-practices_en.pdf"
+  },
+  {
+   "seq": "26",
+   "code": "MDCG 2021-5 Rev.1",
+   "name": "MDCG 2021-5 Rev.1 标准化指南（ISO 13485等）",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/59ac4cb0-f187-4ca2-814d-82c42cde5408_en?filename=md_mdcg_2021_5_en.pdf"
+  },
+  {
+   "seq": "27",
+   "code": "Q&A (2023/607)",
+   "name": "Q&A Rev.2 EU 2023/607 过渡期延长与移除售罄期",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/592008f6-3456-4afb-a13a-733a87da1b00_en?filename=mdr_proposal_extension-q-n-a_1.pdf"
+  },
+  {
+   "seq": "28",
+   "code": "MDCG 2019-11 Rev.1",
+   "name": "MDCG 2019-11 Rev.1 软件资质与分类指南",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/b45335c5-1679-4c71-a91c-fc7a4d37f12b_en?filename=mdcg_2019_11_en.pdf"
+  },
+  {
+   "seq": "29",
+   "code": "Manual on borderline v5",
+   "name": "边界与分类手册 Manual on borderline and classification v5",
+   "category": "国际法规/标准",
+   "link": "https://health.ec.europa.eu/document/download/71a87df8-5ca1-4555-b453-b65bdf8de909_en?filename=md_borderline_manual_en.pdf"
+  },
+  {
+   "seq": "30",
+   "code": "Regulation (EU) 2023/607",
+   "name": "Regulation (EU) 2023/607 修订MDR/IVDR过渡期条款",
+   "category": "法规",
+   "link": "https://eur-lex.europa.eu/eli/reg/2023/607/oj"
+  },
+  {
+   "seq": "31",
+   "code": "Regulation (EU) 2024/1860",
+   "name": "Regulation (EU) 2024/1860 修订MDR/IVDR（Eudamed渐进实施、供应中断告知、IVDR过渡）",
+   "category": "法规",
+   "link": "https://eur-lex.europa.eu/eli/reg/2024/1860/oj"
+  },
+  {
+   "seq": "32",
+   "code": "Q&A Article 10a Rev.2",
+   "name": "Q&A on Article 10a（供应中断或终止的信息义务）Rev.2",
+   "category": "指南",
+   "link": "https://health.ec.europa.eu/document/download/b431b10f-8512-4f47-9191-e1b84b2f9a27_en?filename=mdr_qna-article10a_mdr-ivdr_en.pdf"
+  },
+  {
+   "seq": "33",
+   "code": "MDCG 2024-16",
+   "name": "MDCG 2024-16 第10a条信息义务申报表模板",
+   "category": "指南",
+   "link": "https://health.ec.europa.eu/document/download/919061d9-5dfa-4d0b-ab9b-3543eed98f76_en?filename=md_mdc-2024-16_en.pdf"
+  },
+  {
+   "seq": "34",
+   "code": "Q&A Eudamed roll-out",
+   "name": "Q&A on gradual roll-out of Eudamed（Eudamed分阶段上线）",
+   "category": "指南",
+   "link": "https://health.ec.europa.eu/document/download/0e7327c7-0e06-4fbd-90d3-8ab7bb30fe9f_en?filename=md_eudamed-qa_en.pdf"
+  },
+  {
+   "seq": "35",
+   "code": "MDCG 2021-13 Rev.1",
+   "name": "MDCG 2021-13 Rev.1 关于Eudamed经济运营商注册的Q&A",
+   "category": "指南",
+   "link": "https://health.ec.europa.eu/document/download/8e9adf30-71b5-4faf-a8fb-b35ce4804440_en?filename=md_mdcg_2021-13_q-a-actor_registr_eudamed_en.pdf"
+  },
+  {
+   "seq": "36",
+   "code": "MDCG 2022-7",
+   "name": "MDCG 2022-7 关于UDI的Q&A",
+   "category": "指南",
+   "link": "https://health.ec.europa.eu/document/download/b5429d14-25a9-4cfc-b059-355388f03e05_en?filename=mdcg_2022-7_en.pdf"
+  },
+  {
+   "seq": "37",
+   "code": "MDCG 2018-5",
+   "name": "MDCG 2018-5 UDI在医疗器械软件上的分配",
+   "category": "指南",
+   "link": "https://health.ec.europa.eu/document/download/4b5b2942-aaab-4b78-a188-df111a8d903e_en?filename=md_mdcg_2018_5_software_en.pdf"
+  },
+  {
+   "seq": "38",
+   "code": "MDCG 2022-11 Rev.1",
+   "name": "MDCG 2022-11 Rev.1 关于适时合规的立场文件",
+   "category": "指南",
+   "link": "https://health.ec.europa.eu/document/download/5ec4d600-d344-4232-9371-1d278b2abc12_en?filename=mdcg_2022-11_en.pdf"
+  },
+  {
+   "seq": "39",
+   "code": "MDCG 2019-16 Rev.1",
+   "name": "MDCG 2019-16 Rev.1 医疗器械网络安全",
+   "category": "指南",
+   "link": "https://health.ec.europa.eu/document/download/b23b362f-8a56-434c-922a-5b3ca4d0a7a1_en?filename=md_cybersecurity_en.pdf"
+  },
+  {
+   "seq": "40",
+   "code": "MDCG 2020-1",
+   "name": "MDCG 2020-1 医疗器械软件临床评价",
+   "category": "指南",
+   "link": "https://health.ec.europa.eu/document/download/19d9e24f-2808-4e00-bfeb-75892047407d_en?filename=md_mdcg_2020_1_guidance_clinic_eva_md_software_en.pdf"
+  },
+  {
+   "seq": "41",
+   "code": "MDCG 2023-4",
+   "name": "MDCG 2023-4 医疗器械软件与硬件组合",
+   "category": "指南",
+   "link": "https://health.ec.europa.eu/document/download/b2c4e715-f2b4-4d24-af60-056b5d41a72e_en?filename=md_mdcg_2023-4_software_en.pdf"
+  },
+  {
+   "seq": "42",
+   "code": "MDCG 2025-4",
+   "name": "MDCG 2025-4 关于通过在线平台分销的MDSW的Q&A",
+   "category": "指南",
+   "link": "https://health.ec.europa.eu/document/download/ec9b0f40-7f82-43a7-b833-ebd45b772eae_en?filename=mdcg_2025-4_en.pdf"
+  },
+  {
+   "seq": "43",
+   "code": "MDCG 2025-6",
+   "name": "MDCG 2025-6 MDR/IVDR与人工智能法案常见问题",
+   "category": "指南",
+   "link": "https://health.ec.europa.eu/document/download/b78a17d7-e3cd-4943-851d-e02a2f22bbb4_en?filename=mdcg_2025-6_en.pdf"
+  },
+  {
+   "seq": "44",
+   "code": "MDCG 2019-14",
+   "name": "MDCG 2019-14 MDR器械命名代码（EMDN）说明",
+   "category": "指南",
+   "link": "https://health.ec.europa.eu/document/download/6d75a830-9b9b-4e4a-a3b6-047329e9a104_en?filename=md_mdcg_2019_14_mdr_codes_en.pdf"
+  },
+  {
+   "seq": "45",
+   "code": "MDCG 2020-10/1 Rev.1",
+   "name": "MDCG 2020-10/1 Rev.1 临床试验安全性报告（安全性参考文件）",
+   "category": "指南",
+   "link": "https://health.ec.europa.eu/document/download/0537d335-7eed-4087-b65d-3c2bd8c72c1a_en?filename=md_mdcg_2020-10-1_guidance_safety_reporting_en.pdf"
+  },
+  {
+   "seq": "46",
+   "code": "MDCG 2021-6 Rev.1",
+   "name": "MDCG 2021-6 Rev.1 关于临床试验的Q&A",
+   "category": "指南",
+   "link": "https://health.ec.europa.eu/document/download/f124f630-389e-4c45-90dc-24ec0a707838_en?filename=mdcg_2021-6_en.pdf"
+  },
+  {
+   "seq": "47",
+   "code": "MDCG 2021-8",
+   "name": "MDCG 2021-8 临床试验申请/通知所需文件",
+   "category": "指南",
+   "link": "https://health.ec.europa.eu/document/download/13265ec7-1776-41af-afb6-e0a64bc407b5_en?filename=mdcg_2021-8_en.pdf"
+  },
+  {
+   "seq": "48",
+   "code": "MDCG 2021-20",
+   "name": "MDCG 2021-20 CIV-ID说明",
+   "category": "指南",
+   "link": "https://health.ec.europa.eu/document/download/54d417c4-df69-416f-a2bd-7a5de8cba611_en?filename=mdcg_2021-20_en.pdf"
+  },
+  {
+   "seq": "49",
+   "code": "MDCG 2021-28",
+   "name": "MDCG 2021-28 临床试验实质性修改",
+   "category": "指南",
+   "link": "https://health.ec.europa.eu/document/download/ba8069a1-6881-4360-b52b-6cab048aee43_en?filename=mdcg_2021-28_en.pdf"
+  },
+  {
+   "seq": "50",
+   "code": "MDCG 2024-3",
+   "name": "MDCG 2024-3 临床试验方案（CIP）内容",
+   "category": "指南",
+   "link": "https://health.ec.europa.eu/document/download/690de85a-ac17-45ea-bb32-7839540c25c4_en?filename=mdcg_2024-3_en_0.pdf"
+  },
+  {
+   "seq": "51",
+   "code": "MDCG 2024-5",
+   "name": "MDCG 2024-5 研究者手册（IB）内容",
+   "category": "指南",
+   "link": "https://health.ec.europa.eu/document/download/ee7ee8eb-841a-4085-a8dc-af6d55ebf1bd_en?filename=mdcg_2024-5_en.pdf"
+  },
+  {
+   "seq": "52",
+   "code": "MDCG 2024-15",
+   "name": "MDCG 2024-15 临床试验报告（CIR）的发布",
+   "category": "指南",
+   "link": "https://health.ec.europa.eu/document/download/0e076d19-62dc-4ff9-83f2-be6072a45993_en?filename=mdcg_2024-15_en.pdf"
+  },
+  {
+   "seq": "53",
+   "code": "MDCG 2026-7",
+   "name": "MDCG 2026-7 供Eudamed使用的技术文档评估报告模板及PSUR评估报告格式",
+   "category": "指南",
+   "link": "https://health.ec.europa.eu/document/download/311ef51e-b9bf-4cea-9f20-2c1d58cae6d9_en?filename=mdcg_2026-7_en.pdf"
+  },
+  {
+   "seq": "54",
+   "code": "MDCG 2026-5",
+   "name": "MDCG 2026-5 同一器械在不同制造商间的UDI分配",
+   "category": "指南",
+   "link": "https://health.ec.europa.eu/document/download/f34c1afd-8d01-44cc-bf94-33e4bcac0ef2_en?filename=mdcg_2026-5_en.pdf"
+  },
+  {
+   "seq": "1",
+   "code": "食药监办械管函〔2015〕804号",
+   "name": "总局办公厅关于启用医疗器械注册管理信息系统受理和制证、技术审评、行政审批子系统的通知",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20151215120001459.html"
+  },
+  {
+   "seq": "2",
+   "code": "（2021年第126号）",
+   "name": "国家药监局关于发布《医疗器械注册自检管理规定》的公告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20211022153823130.html"
+  },
+  {
+   "seq": "3",
+   "code": "国药监械注〔2021〕54号",
+   "name": "国家药监局关于印发境内第二类医疗器械注册审批操作规范的通知",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20211104142753166.html"
+  },
+  {
+   "seq": "4",
+   "code": "国药监械注〔2021〕53号",
+   "name": "国家药监局关于印发境内第三类和进口医疗器械注册审批操作规范的通知",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20211104141907123.html"
+  },
+  {
+   "seq": "5",
+   "code": "国家药品监督管理局公告2021年第121号",
+   "name": "关于公布医疗器械注册申报资料要求和批准证明文件格式的公告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20210930155134148.html"
+  },
+  {
+   "seq": "6",
+   "code": "2015年第203号",
+   "name": "国家食品药品监督管理总局关于境内医疗器械生产企业跨省新开办企业时办理产品注册及生产许可有关事宜的公告（2015年第203号）",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20151021120001901.html"
+  },
+  {
+   "seq": "7",
+   "code": "食药监械管〔2016〕35号",
+   "name": "总局关于实施《医疗器械通用名称命名规则》有关事项的通知",
+   "category": "注册相关",
+   "link": "https://www.cmde.org.cn/flfg/fgwj/qita/20220111105336141.html"
+  },
+  {
+   "seq": "8",
+   "code": "国药监械注〔2023〕16号",
+   "name": "国家药监局关于进一步加强和完善医疗器械分类管理工作的意见",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20230719162218145.html"
+  },
+  {
+   "seq": "9",
+   "code": "药监综械注〔2023〕23号",
+   "name": "国家药监局综合司关于印发国家药品监督管理局医疗器械分类技术委员会工作规则的通知",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20230314143514189.html"
+  },
+  {
+   "seq": "10",
+   "code": "国家食品药品监督管理总局公告2017年第104号",
+   "name": "总局关于发布医疗器械分类目录的公告(2017修订)",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20170904150301406.html"
+  },
+  {
+   "seq": "11",
+   "code": "国家食品药品监督管理总局通告2017年第143号",
+   "name": "总局关于实施《医疗器械分类目录》有关事项的通告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20170904143301807.html"
+  },
+  {
+   "seq": "12",
+   "code": "国家药品监督管理局公告2020年第147号",
+   "name": "国家药监局关于调整《医疗器械分类目录》部分内容的公告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20201231154216161.html"
+  },
+  {
+   "seq": "14",
+   "code": "国家药品监督管理局公告2021年第158号",
+   "name": "国家药监局关于发布第一类医疗器械产品目录的公告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20211231171223126.html"
+  },
+  {
+   "seq": "15",
+   "code": "国家药品监督管理局公告2022年第25号",
+   "name": "国家药监局关于调整《医疗器械分类目录》部分内容的公告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20220324153614110.html"
+  },
+  {
+   "seq": "16",
+   "code": "国家药品监督管理局公告2022年第30号",
+   "name": "国家药监局关于调整《医疗器械分类目录》部分内容的公告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20220330144627167.html"
+  },
+  {
+   "seq": "17",
+   "code": "国家药品监督管理局公告2023年第101号",
+   "name": "国家药监局关于调整《医疗器械分类目录》部分内容的公告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20230817153633135.html"
+  },
+  {
+   "seq": "18",
+   "code": "国家药品监督管理局公告2025年第132号",
+   "name": "国家药监局关于调整《医疗器械分类目录》部分内容的公告（2025年第132号）",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20260104173409116.html"
+  },
+  {
+   "seq": "19",
+   "code": "国家药品监督管理局公告2026年第53号",
+   "name": "国家药监局关于发布医疗器械分类目录动态调整工作程序的公告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20260601173941178.html"
+  },
+  {
+   "seq": "21",
+   "code": "药监综械注〔2022〕13号",
+   "name": "国家药监局综合司关于印发境内第三类医疗器械注册质量管理体系核查工作程序的通知",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20220211164807187.html"
+  },
+  {
+   "seq": "22",
+   "code": "药监办〔2018〕13号",
+   "name": "国家药品监督管理局办公室关于印发医疗器械注册技术审查指导原则制修订工作管理规范的通知",
+   "category": "注册相关",
+   "link": "https://www.cmde.org.cn/flfg/fgwj/qita/20220111100900516.html"
+  },
+  {
+   "seq": "23",
+   "code": "国家食品药品监管总局公告2017年第36号",
+   "name": "总局关于发布医疗器械技术审评专家咨询委员会管理办法的公告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20170328165501926.html"
+  },
+  {
+   "seq": "24",
+   "code": "国家食品药品监管通告2017年第19号",
+   "name": "总局关于发布医疗器械审评沟通交流管理办法（试行）的通告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20170207155201541.html"
+  },
+  {
+   "seq": "25",
+   "code": "国家食品药品监督管理总局通告2015年第91号",
+   "name": "国家食品药品监督管理总局关于发布医疗器械注册证补办程序等5个相关工作程序的通告(2015修订)",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20151123120001180.html"
+  },
+  {
+   "seq": "26",
+   "code": "国家食品药品监督管理总局公告2015年第53号",
+   "name": "关于发布药品、医疗器械产品注册收费标准的公告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20150527192201270.html"
+  },
+  {
+   "seq": "27",
+   "code": "药监综械注〔2020〕72号",
+   "name": "国家药监局综合司关于进一步加强医疗器械强制性行业标准管理有关事项的通知",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20200709151201952.html"
+  },
+  {
+   "seq": "28",
+   "code": "国家药品监督管理局公告2024年第68号",
+   "name": "国家药监局关于实施医疗器械注册有关事项行政文书电子化的公告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20240531161900167.html"
+  },
+  {
+   "seq": "29",
+   "code": "国家药品监督管理局通告2019年第41号",
+   "name": "国家药监局关于医疗器械电子申报有关资料要求的通告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20190710174701394.html"
+  },
+  {
+   "seq": "30",
+   "code": "国家药品监督管理局公告2019年第46号",
+   "name": "国家药监局关于实施医疗器械注册电子申报的公告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20190531174601656.html"
+  },
+  {
+   "seq": "31",
+   "code": "国家药品监督管理局通告2019年第29号",
+   "name": "关于发布医疗器械注册申请电子提交技术指南的通告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20190531174901613.html"
+  },
+  {
+   "seq": "32",
+   "code": "食品药品监管总局公告2017年第131号",
+   "name": "总局关于进口医疗器械注册申请人和备案人名称使用中文的公告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20171102103501609.html"
+  },
+  {
+   "seq": "33",
+   "code": "国家药品监督管理局公告2022年第62号",
+   "name": "国家药监局关于第一类医疗器械备案有关事项的公告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20220811172649189.html"
+  },
+  {
+   "seq": "34",
+   "code": "国家药品监督管理局公告2021年第86号",
+   "name": "国家药监局关于公布《免于经营备案的第二类医疗器械产品目录》的公告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20210630150227194.html"
+  },
+  {
+   "seq": "36",
+   "code": "国家药品监督管理局通告2022年第8号",
+   "name": "国家药监局关于发布医疗器械产品技术要求编写指导原则的通告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20220209152322130.html"
+  },
+  {
+   "seq": "37",
+   "code": "食药监办械管〔2016〕22号",
+   "name": "总局办公厅关于医疗器械产品技术要求有关问题的通知",
+   "category": "注册相关",
+   "link": "https://www.cmde.org.cn/flfg/fgwj/qita/20220111105400978.html"
+  },
+  {
+   "seq": "38",
+   "code": "国家药品监督管理局公告2024年第59号",
+   "name": "国家药监局关于规范医疗器械产品分类界定工作的公告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20240511175941109.html"
+  },
+  {
+   "seq": "39",
+   "code": "国家药品监督管理局通告2022年第37号",
+   "name": "国家药监局关于启用药品、医疗器械产品注册费电子缴款书的通告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20220902155820104.html"
+  },
+  {
+   "seq": "40",
+   "code": "粤药监办许〔2022〕151号",
+   "name": "广东省药品监督管理局办公室关于印发广东省药品监督管理局关于优化第二类医疗器械注册审评审批的若干措施的通知",
+   "category": "注册相关",
+   "link": "http://mpa.gd.gov.cn/zwgk/jgsz/xzxkc/xgwj/content/post_3935732.html"
+  },
+  {
+   "seq": "41",
+   "code": "国家药品监督管理局通告2021年第52号",
+   "name": "国家药监局关于药械组合产品注册有关事宜的通告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/xzhgfxwj/20210727154135199.html"
+  },
+  {
+   "seq": "42",
+   "code": "国家药品监督管理局公告2021年第36号",
+   "name": "国家药监局关于医疗器械主文档登记事项的公告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20210312150925118.html"
+  },
+  {
+   "seq": "43",
+   "code": "国家药品监督管理局通告2022年第26号",
+   "name": "注输、护理和防护器械通用名称命名指导原则",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20220602162446132.html"
+  },
+  {
+   "seq": "44",
+   "code": "国家药品监督管理局通告2020年第79号",
+   "name": "输血、透析和体外循环器械通用名称命名指导原则",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20201207092731197.html"
+  },
+  {
+   "seq": "45",
+   "code": "国家药品监督管理局通告2019年第99号",
+   "name": "国家药监局关于发布医疗器械通用名称命名指导原则的通告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20191225112001240.html"
+  },
+  {
+   "seq": "46",
+   "code": "国家药品监督管理局通告2021年第73号",
+   "name": "列入免于临床评价医疗器械目录产品对比说明技术指导原则",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20210928170338138.html"
+  },
+  {
+   "seq": "47",
+   "code": "国家药品监督管理局通告2022年第40号",
+   "name": "国家药监局关于发布《医疗器械产品注册项目立卷审查要求》等文件的通告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20220831164520126.html"
+  },
+  {
+   "seq": "48",
+   "code": "国家药监局通告2018年第127号",
+   "name": "关于发布创新医疗器械特别审查申报资料编写指南的通告",
+   "category": "注册相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20181218092701757.html"
+  },
+  {
+   "seq": "1",
+   "code": "国家药品监督管理局通告2025年第19号",
+   "name": "国家药监局关于发布免于进行临床评价医疗器械目录的通告",
+   "category": "临床相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20250513095643145.html"
+  },
+  {
+   "seq": "2",
+   "code": "国家药品监督管理局国家卫生健康委员会公告2022年第28号",
+   "name": "国家药监局 国家卫生健康委关于发布《医疗器械临床试验质量管理规范》的公告",
+   "category": "临床相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20220331144903101.html"
+  },
+  {
+   "seq": "3",
+   "code": "国家药品监督管理局通告2022年第21号",
+   "name": "国家药监局关于实施《医疗器械临床试验质量管理规范》有关事项的通告",
+   "category": "临床相关",
+   "link": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20220331161452151.html"
+  },
+  {
+   "seq": "4",
+   "code": "国家药品监督管理局通告2021年第73号",
+   "name": "医疗器械临床评价技术指导原则",
+   "category": "临床相关",
+   "link": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20210928170338138.html"
+  },
+  {
+   "seq": "5",
+   "code": "2015年第87号",
+   "name": "国家食品药品监督管理总局关于医疗器械临床试验备案有关事宜的公告",
+   "category": "临床相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20150703120001106.html"
+  },
+  {
+   "seq": "6",
+   "code": "国家药品监督管理局通告2021年第73号",
+   "name": "国家药监局关于发布医疗器械临床评价技术指导原则等5项技术指导原则的通告",
+   "category": "临床相关",
+   "link": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20210928170338138.html"
+  },
+  {
+   "seq": "7",
+   "code": "国家药品监督管理局通告2021年第91号",
+   "name": "国家药监局关于发布医疗器械临床试验数据递交要求等2项注册审查指导原则的通告",
+   "category": "临床相关",
+   "link": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20211125173931195.html"
+  },
+  {
+   "seq": "8",
+   "code": "国家药品监督管理局通告2021年第73号",
+   "name": "医疗器械注册申报临床评价报告技术指导原则",
+   "category": "临床相关",
+   "link": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20210928170338138.html"
+  },
+  {
+   "seq": "9",
+   "code": "2025年第22号",
+   "name": "国家药监局关于发布医疗器械临床试验项目检查要点及判定原则的公告",
+   "category": "临床相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/xzhgfxwj/20250312095404175.html"
+  },
+  {
+   "seq": "10",
+   "code": "国家药品监督管理局通告2021年第73号",
+   "name": "决策是否开展医疗器械临床试验技术指导原则",
+   "category": "临床相关",
+   "link": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20210928170338138.html"
+  },
+  {
+   "seq": "11",
+   "code": "国食药监械〔2007〕345号",
+   "name": "关于印发医疗器械生物学评价和审查指南的通知",
+   "category": "临床相关",
+   "link": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20070615010101796.html"
+  },
+  {
+   "seq": "12",
+   "code": "国家药品监督管理局通告2021年第73号",
+   "name": "医疗器械临床评价等同性论证技术指导原则",
+   "category": "临床相关",
+   "link": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20210928170338138.html"
+  },
+  {
+   "seq": "1",
+   "code": "国家药品监督管理局通告2020年第18号",
+   "name": "国家药监局关于发布医疗器械安全和性能基本原则的通告",
+   "category": "产品标准",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20200310172701477.html"
+  },
+  {
+   "seq": "2",
+   "code": "国家药品监督管理局通告2023年第14号",
+   "name": "国家药品监督管理局关于GB 9706.1-2020及配套并列标准、专用标准实施有关工作的通告（2023年第14号）",
+   "category": "产品标准",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20230314143850152.html"
+  },
+  {
+   "seq": "6",
+   "code": "GB/T 5465.2—2023",
+   "name": "电气设备用图形符号 第2部分：图形符号",
+   "category": "产品标准",
+   "link": "http://yr-med.com/upfile/2025/09/20250925151434_218.pdf"
+  },
+  {
+   "seq": "7",
+   "code": "GB/T 9969-2008",
+   "name": "工业产品使用说明书 总则",
+   "category": "产品标准",
+   "link": "http://c.gb688.cn/bzgk/gb/showGb?type=online&hcno=A948ABC041945DF531BADF590044C971"
+  },
+  {
+   "seq": "8",
+   "code": "GB/T 14710-2009",
+   "name": "医用电器环境要求及试验方法",
+   "category": "产品标准",
+   "link": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=BF91A41AEF986570078D6EC6C5C05634&refer=outter"
+  },
+  {
+   "seq": "12",
+   "code": "YY/T 0664-2020",
+   "name": "医疗器械软件 软件生存周期过程",
+   "category": "产品标准",
+   "link": "https://www.doc88.com/p-57980454919204.html"
+  },
+  {
+   "seq": "13",
+   "code": "YY/T 0466.1-2023",
+   "name": "医疗器械 用于制造商提供信息的符号 第1部分：通用要求",
+   "category": "产品标准",
+   "link": "https://www.doc88.com/p-27847908372078.html"
+  },
+  {
+   "seq": "14",
+   "code": "YY/T 1474-2016",
+   "name": "医疗器械 可用性工程对医疗器械的应用",
+   "category": "产品标准",
+   "link": "https://www.doc88.com/p-99329383161655.html"
+  },
+  {
+   "seq": "15",
+   "code": "YY/T 9706.106-2021",
+   "name": "医用电气设备 第1-6部分：基本安全和基本性能的通用要求 并列标准：可用性",
+   "category": "产品标准",
+   "link": "https://www.doc88.com/p-11871803569732.html"
+  },
+  {
+   "seq": "16",
+   "code": "GB 9706.290-2022",
+   "name": "医用电气设备 第2-90部分：高流量呼吸治疗设备的基本安全和基本性能专用要求",
+   "category": "产品标准",
+   "link": "https://std.samr.gov.cn/gb/search/gbDetailed?id=F113142E3FCB4B65E05397BE0A0A5AB9"
+  },
+  {
+   "seq": "18",
+   "code": "YY 9706.261-2023",
+   "name": "医用电气设备 第2-61部分：脉搏血氧设备的基本安全和基本性能专用要求",
+   "category": "产品标准",
+   "link": "https://hbba.sacinfo.org.cn/stdDetail/aa6cc7b733a69bcfdd13c8e7dc1754ff6a0f3269978da7066aaa49116dc68cde"
+  },
+  {
+   "seq": "19",
+   "code": "GB 9706.255-2022",
+   "name": "医用电气设备 第2-55部分：呼吸气体监护仪的基本安全和基本性能专用要求",
+   "category": "产品标准",
+   "link": "https://std.samr.gov.cn/gb/search/gbDetailed?id=F113142E3FDD4B65E05397BE0A0A5AB9"
+  },
+  {
+   "seq": "21",
+   "code": "YY/T 1843—2022",
+   "name": "医用电气设备网络安全基本要求",
+   "category": "产品标准",
+   "link": "https://www.doc88.com/p-66719760036618.html"
+  },
+  {
+   "seq": "22",
+   "code": "GB/T 25000.51—2016",
+   "name": "软件工程 软件产品质量要求与评价（SQuaRE）商业现货（COTS）软件产品的质量要求和测试细则",
+   "category": "产品标准",
+   "link": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4D62FDB5C72083A33B532CFBB08BB197"
+  },
+  {
+   "seq": "25",
+   "code": "2023年第26号",
+   "name": "高流量呼吸治疗设备注册审查指导原则（2023年第26号）",
+   "category": "产品标准",
+   "link": "https://www.cmde.org.cn/flfg/zdyz/zdyzwbk/20230720100222117.html"
+  },
+  {
+   "seq": "26",
+   "code": "2025年第27号",
+   "name": "中央监护软件注册审查指导原则（2025年修订版）",
+   "category": "产品标准",
+   "link": "https://www.cmde.org.cn//flfg/zdyz/zdyzwbk/20251215152438125.html"
+  },
+  {
+   "seq": "27",
+   "code": "2022年第9号",
+   "name": "医疗器械软件注册审查指导原则（2022年修订版）（2022年第9号）",
+   "category": "产品标准",
+   "link": "https://www.cmde.org.cn/flfg/zdyz/zdyzwbk/20220309091706965.html"
+  },
+  {
+   "seq": "28",
+   "code": "2024年第5号",
+   "name": "远程监测系统注册审查指导原则（2024年第5号）",
+   "category": "产品标准",
+   "link": "https://www.cmde.org.cn/flfg/zdyz/zdyzwbk/20240130090859163.html"
+  },
+  {
+   "seq": "29",
+   "code": "2017年第177号",
+   "name": "医用控温毯注册技术审查指导原则（2017年修订版）（2017年第177号）",
+   "category": "产品标准",
+   "link": "https://www.cmde.org.cn/flfg/zdyz/zdyzwbk/20180705104829669.html"
+  },
+  {
+   "seq": "30",
+   "code": "2019年第79号",
+   "name": "肠内营养泵注册技术审查指导原则(2019年第79号)",
+   "category": "产品标准",
+   "link": "https://www.cmde.org.cn/flfg/zdyz/zdyzwbk/20191118135958382.html"
+  },
+  {
+   "seq": "31",
+   "code": "2022年第4号",
+   "name": "一次性使用高压造影注射器及附件产品注册审查指导原则（2022年第4号）",
+   "category": "产品标准",
+   "link": "https://www.cmde.org.cn/flfg/zdyz/zdyzwbk/20220118085324884.html"
+  },
+  {
+   "seq": "32",
+   "code": "国家食品药品监督管理总局通告2017年第41号",
+   "name": "注射泵注册技术审查指导原则（2017年修订版）（2017年第41号）",
+   "category": "产品标准",
+   "link": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20170316170601163.html"
+  },
+  {
+   "seq": "33",
+   "code": "2025年第27号",
+   "name": "输液泵注册审查指导原则（2025年修订版）",
+   "category": "产品标准",
+   "link": "https://www.cmde.org.cn/flfg/zdyz/zdyzwbk/20251215152213109.html"
+  },
+  {
+   "seq": "34",
+   "code": "GB/T 42062 应用于医疗器械软件的指南",
+   "name": "GB/T 42062 应用于医疗器械软件的指南",
+   "category": "产品标准",
+   "link": "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=4F9E8148B9991F53E06397BE0A0A184B"
+  },
+  {
+   "seq": "35",
+   "code": "GB/Z 130-2025",
+   "name": "GB/Z 130-2025 制造商对医疗器械的上市后监测",
+   "category": "产品标准",
+   "link": "https://std.samr.gov.cn/gb/search/gbDetailed?id=457AEDAD75511B2DE06397BE0A0A6FCF"
+  }
+ ]
+}

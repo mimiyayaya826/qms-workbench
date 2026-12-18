@@ -1,0 +1,161 @@
+{
+ "version": 1,
+ "generatedAt": "",
+ "checkedAt": "",
+ "note": "等待 GitHub Action 首次运行生成",
+ "groups": {
+  "cn": {
+   "label": "🇨🇳 国内",
+   "sources": [
+    {
+     "name": "国家药监局 NMPA",
+     "url": "https://www.nmpa.gov.cn/",
+     "group": "cn",
+     "ok": null,
+     "pending": true,
+     "itemsCount": null,
+     "custom": false
+    },
+    {
+     "name": "NMPA 规章文件",
+     "url": "https://www.nmpa.gov.cn/xxgk/fgwj/",
+     "group": "cn",
+     "ok": null,
+     "pending": true,
+     "itemsCount": null,
+     "custom": false
+    },
+    {
+     "name": "NMPA 医疗器械",
+     "url": "https://www.nmpa.gov.cn/ylqx/",
+     "group": "cn",
+     "ok": null,
+     "pending": true,
+     "itemsCount": null,
+     "custom": false
+    },
+    {
+     "name": "国家器审中心 CMDE",
+     "url": "https://www.cmde.org.cn/",
+     "group": "cn",
+     "ok": null,
+     "pending": true,
+     "itemsCount": null,
+     "custom": false
+    },
+    {
+     "name": "CMDE 新闻动态",
+     "url": "https://www.cmde.org.cn/xwdt",
+     "group": "cn",
+     "ok": null,
+     "pending": true,
+     "itemsCount": null,
+     "custom": false
+    },
+    {
+     "name": "国家标准全文公开系统",
+     "url": "https://openstd.samr.gov.cn/",
+     "group": "cn",
+     "ok": null,
+     "pending": true,
+     "itemsCount": null,
+     "custom": false
+    },
+    {
+     "name": "全国标准信息公共服务平台",
+     "url": "https://std.samr.gov.cn/",
+     "group": "cn",
+     "ok": null,
+     "pending": true,
+     "itemsCount": null,
+     "custom": false
+    }
+   ],
+   "items": []
+  },
+  "eu": {
+   "label": "🇪🇺 欧盟",
+   "sources": [
+    {
+     "name": "欧盟委员会 医疗器械法规",
+     "url": "https://health.ec.europa.eu/medical-devices-sector/new-regulations/overview_en",
+     "group": "eu",
+     "ok": null,
+     "pending": true,
+     "itemsCount": null,
+     "custom": false
+    },
+    {
+     "name": "MDCG 指南",
+     "url": "https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance_en",
+     "group": "eu",
+     "ok": null,
+     "pending": true,
+     "itemsCount": null,
+     "custom": false
+    },
+    {
+     "name": "EC 医疗器械新闻",
+     "url": "https://health.ec.europa.eu/medical-devices-sector/news_en",
+     "group": "eu",
+     "ok": null,
+     "pending": true,
+     "itemsCount": null,
+     "custom": false
+    },
+    {
+     "name": "EUR-Lex 欧盟法规",
+     "url": "https://eur-lex.europa.eu/",
+     "group": "eu",
+     "ok": null,
+     "pending": true,
+     "itemsCount": null,
+     "custom": false
+    },
+    {
+     "name": "EUDAMED",
+     "url": "https://ec.europa.eu/tools/eudamed/",
+     "group": "eu",
+     "ok": null,
+     "pending": true,
+     "itemsCount": null,
+     "custom": false
+    }
+   ],
+   "items": []
+  },
+  "other": {
+   "label": "🌍 其他",
+   "sources": [
+    {
+     "name": "FDA Medical Devices",
+     "url": "https://www.fda.gov/medical-devices",
+     "group": "other",
+     "ok": null,
+     "pending": true,
+     "itemsCount": null,
+     "custom": false
+    },
+    {
+     "name": "FDA 医疗器械 RSS",
+     "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/medical-devices/rss.xml",
+     "group": "other",
+     "ok": null,
+     "pending": true,
+     "itemsCount": null,
+     "custom": false
+    },
+    {
+     "name": "ISO 标准",
+     "url": "https://www.iso.org/standards.html",
+     "group": "other",
+     "ok": null,
+     "pending": true,
+     "itemsCount": null,
+     "custom": false
+    }
+   ],
+   "items": []
+  }
+ }
+}
