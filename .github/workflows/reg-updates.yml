@@ -1,6 +1,6 @@
 name: reg-updates
 
-# 每日自动刷新仓库根目录的 reg-updates.json（法规动态更新数据源）
+# 每日自动刷新仓库根目录的 reg-updates.json / reg-check.json / reg-status.json（法规动态更新 + 法规链接检查 + 官方来源状态）
 # 触发：每天 UTC 22:00（北京时间 06:00）+ 手动运行（Actions 页面 Run workflow）
 on:
   schedule:
@@ -174,16 +174,356 @@ jobs:
           })();
           NODE
 
+      - name: Refresh reg-check.json and reg-status.json
+        shell: bash
+        run: |
+          node <<'NODE'
+          'use strict';
+          // GitHub Action 内联脚本源：生成 reg-check.json 与 reg-status.json
+          const fs = require('fs');
+          
+          const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
+          const NOW = new Date().toISOString().replace(/\.\d+Z$/, 'Z');
+          
+          function readJson(file, fallback) {
+            try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch (e) { return fallback; }
+          }
+          function dec(s) {
+            return String(s || '')
+              .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+              .replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&apos;/g, "'")
+              .replace(/&nbsp;/g, ' ').replace(/&#(\d+);/g, function (_, n) { try { return String.fromCharCode(parseInt(n, 10)); } catch (e) { return ''; } })
+              .replace(/\s+/g, ' ').trim();
+          }
+          function stripTags(s) { return dec(String(s || '').replace(/<[^>]+>/g, ' ')); }
+          function hostOf(u) { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return ''; } }
+          
+          async function fetchUrl(url, timeout, accept) {
+            const ctrl = new AbortController();
+            const t = setTimeout(function () { ctrl.abort(); }, timeout || 12000);
+            try {
+              const r = await fetch(url, {
+                redirect: 'follow',
+                headers: {
+                  'User-Agent': UA,
+                  'Accept': accept || 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+                  'Accept-Language': 'zh-CN,zh;q=0.9,en;q=0.8'
+                },
+                signal: ctrl.signal
+              });
+              const ct = String(r.headers.get('content-type') || '').toLowerCase();
+              let text = '';
+              if (r.ok && /html|xml|text\/plain|json/.test(ct)) {
+                try { text = (await r.text()).slice(0, 600000); } catch (e) { text = ''; }
+              }
+              return { ok: r.ok, status: r.status, contentType: ct, text: text, error: r.ok ? '' : ('HTTP ' + r.status) };
+            } catch (e) {
+              const msg = (e && e.name === 'AbortError') ? '请求超时' : String((e && e.message) || e || '网络异常').slice(0, 120);
+              return { ok: false, status: 0, contentType: '', text: '', error: msg };
+            } finally { clearTimeout(t); }
+          }
+          
+          async function pool(items, n, worker) {
+            let idx = 0;
+            const out = new Array(items.length);
+            const runners = [];
+            for (let k = 0; k < Math.min(n, items.length); k++) {
+              runners.push((async function () {
+                while (true) {
+                  const i = idx++;
+                  if (i >= items.length) return;
+                  try { out[i] = await worker(items[i], i); } catch (e) { out[i] = { error: String((e && e.message) || e) }; }
+                }
+              })());
+            }
+            await Promise.all(runners);
+            return out;
+          }
+          
+          /* ============ 1) reg-check.json：逐条扫描台账链接 ============ */
+          const RE_REVOKED = [
+            /(?:本|该|此|上述)?(?:文件|法规|标准|公告|通告|办法|规定|条例|指导原则|通知|目录)[^。；;\n]{0,50}(?:废止|作废|失效|停止(?:实施|执行|施行))/i,
+            /(?:现已|已经|已|予以|宣布|决定)?(?:废止|作废)本?(?:文件|法规|标准|公告|通告|办法|规定|条例|通知)/i,
+            /自[^。；;\n]{0,30}起(?:废止|失效|停止(?:实施|执行|施行))/i,
+            /(?:已|予以|宣布|决定)废止[^。；;\n]{0,40}(?:公告|通知|决定|办法|规定)/i,
+            /(?:repealed|revoked|no longer in force|invalidated)/i
+          ];
+          const RE_REPLACED = [
+            /已被[^。；;\n]{0,40}(?:替代|取代|代替|修订)/i,
+            /(?:已由|被)[^。；;\n]{0,60}(?:替代|取代|代替)/i,
+            /本(?:文件|标准|法规|公告|指南|规定)[^。；;\n]{0,30}(?:已被修订|修订版|新版本)/i,
+            /(?:新版|新版本)[^。；;\n]{0,40}(?:替代|取代|代替)/i,
+            /(?:superseded by|replaced by|amended and restated|amended by)/i
+          ];
+          
+          function cleanSnip(text, at, len) {
+            const a = Math.max(0, at - 50), b = Math.min(text.length, at + len + 70);
+            return text.slice(a, b).replace(/\s+/g, ' ').trim();
+          }
+          function detectVerdict(html) {
+            const title = stripTags((String(html || '').match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '');
+            let text = String(html || '')
+              .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+              .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+              .replace(/<noscript[\s\S]*?<\/noscript>/gi, ' ')
+              .replace(/<[^>]+>/g, ' ')
+              .replace(/&nbsp;/g, ' ');
+            text = dec(text).slice(0, 120000);
+            for (const re of RE_REVOKED) {
+              const m = text.match(re);
+              if (m) return { verdict: 'suspect_revoked', reasons: ['正文命中“' + m[0].slice(0, 40) + '”'], snippet: cleanSnip(text, m.index || 0, m[0].length) };
+              const mt = title.match(re);
+              if (mt) return { verdict: 'suspect_revoked', reasons: ['标题命中“' + mt[0].slice(0, 40) + '”'], snippet: title.slice(0, 200) };
+            }
+            for (const re of RE_REPLACED) {
+              const m = text.match(re);
+              if (m) return { verdict: 'suspect_replaced', reasons: ['正文命中“' + m[0].slice(0, 40) + '”'], snippet: cleanSnip(text, m.index || 0, m[0].length) };
+              const mt = title.match(re);
+              if (mt) return { verdict: 'suspect_replaced', reasons: ['标题命中“' + mt[0].slice(0, 40) + '”'], snippet: title.slice(0, 200) };
+            }
+            return { verdict: 'ok', reasons: [], snippet: '' };
+          }
+          
+          async function runCheck() {
+            let items = [];
+            const custom = readJson('custom-ledger.json', null);
+            if (custom && Array.isArray(custom.items) && custom.items.length) items = custom.items;
+            else {
+              const base = readJson('reg-ledger.json', { items: [] });
+              items = Array.isArray(base.items) ? base.items : [];
+            }
+            const seen = new Set();
+            const list = [];
+            for (const it of items) {
+              const url = String((it && (it.link || it.url)) || '').trim();
+              if (!/^https?:\/\//i.test(url)) continue;
+              const key = url + '|' + String(it.code || '') + '|' + String(it.name || '');
+              if (seen.has(key)) continue;
+              seen.add(key);
+              list.push({ seq: String(it.seq || ''), code: String(it.code || ''), name: String(it.name || ''), category: String(it.category || ''), url: url });
+            }
+            const results = await pool(list, 8, async function (it) {
+              const r = await fetchUrl(it.url, 12000);
+              if (!r.ok) {
+                const err = r.status ? ('HTTP ' + r.status) : (r.error || '网络异常');
+                return Object.assign({}, it, { verdict: 'unreachable', httpStatus: r.status || null, error: err, reasons: ['无法访问：' + err], snippet: '', checkedAt: NOW });
+              }
+              const isDoc = /pdf|image|octet-stream|zip|word|excel|spreadsheet/.test(r.contentType);
+              const d = isDoc ? { verdict: 'ok', reasons: [], snippet: '' } : detectVerdict(r.text || '');
+              return Object.assign({}, it, { verdict: d.verdict, httpStatus: r.status, error: '', reasons: d.reasons, snippet: d.snippet, checkedAt: NOW });
+            });
+            const anomalies = results.filter(function (x) { return x && x.verdict && x.verdict !== 'ok'; });
+            const suspects = anomalies.filter(function (x) { return x.verdict === 'suspect_revoked' || x.verdict === 'suspect_replaced'; }).length;
+            const unreachable = anomalies.filter(function (x) { return x.verdict === 'unreachable' || x.verdict === 'error'; }).length;
+            const out = {
+              version: 1,
+              generatedAt: NOW,
+              checkedAt: NOW,
+              total: list.length,
+              suspects: suspects,
+              unreachable: unreachable,
+              items: anomalies
+            };
+            fs.writeFileSync('reg-check.json', JSON.stringify(out, null, 2) + '\n', 'utf8');
+            console.log('[reg-check] total=' + list.length + ' suspects=' + suspects + ' unreachable=' + unreachable);
+            anomalies.slice(0, 40).forEach(function (x) { console.log('  ' + x.verdict + ' | ' + x.name + ' | ' + x.url + ' | ' + (x.error || (x.reasons || []).join(';'))); });
+          }
+          
+          /* ============ 2) reg-status.json：官方来源 + 自定义官网自动抓取 ============ */
+          const BUILTIN_GROUPS = {
+            cn: [
+              { name: '国家药监局 NMPA', url: 'https://www.nmpa.gov.cn/' },
+              { name: 'NMPA 规章文件', url: 'https://www.nmpa.gov.cn/xxgk/fgwj/' },
+              { name: 'NMPA 医疗器械', url: 'https://www.nmpa.gov.cn/ylqx/' },
+              { name: '国家器审中心 CMDE', url: 'https://www.cmde.org.cn/' },
+              { name: 'CMDE 新闻动态', url: 'https://www.cmde.org.cn/xwdt' },
+              { name: '国家标准全文公开系统', url: 'https://openstd.samr.gov.cn/' },
+              { name: '全国标准信息公共服务平台', url: 'https://std.samr.gov.cn/' }
+            ],
+            eu: [
+              { name: '欧盟委员会 医疗器械法规', url: 'https://health.ec.europa.eu/medical-devices-sector/new-regulations/overview_en' },
+              { name: 'MDCG 指南', url: 'https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance_en' },
+              { name: 'EC 医疗器械新闻', url: 'https://health.ec.europa.eu/medical-devices-sector/news_en' },
+              { name: 'EUR-Lex 欧盟法规', url: 'https://eur-lex.europa.eu/' },
+              { name: 'EUDAMED', url: 'https://ec.europa.eu/tools/eudamed/' }
+            ],
+            other: [
+              { name: 'FDA Medical Devices', url: 'https://www.fda.gov/medical-devices' },
+              { name: 'FDA 医疗器械 RSS', url: 'https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/medical-devices/rss.xml' },
+              { name: 'ISO 标准', url: 'https://www.iso.org/standards.html' }
+            ]
+          };
+          const LABELS = { cn: '🇨🇳 国内', eu: '🇪🇺 欧盟', other: '🌍 其他' };
+          
+          function portalGroup(p) {
+            const url = String((p && p.url) || '').toLowerCase();
+            const name = String((p && p.name) || '');
+            const icon = String((p && p.icon) || '');
+            if (p && (p.group === 'cn' || p.group === 'eu' || p.group === 'other')) return p.group;
+            if (icon === '🇨🇳' || /nmpa|cmde|samr|ancc|zwfw|gov\.cn|\.cn(\/|$)|中国|广东/.test(name + ' ' + url)) return 'cn';
+            if (icon === '🇪🇺' || /europa\.eu|eur-lex|eudamed|european|欧盟|mdcg/.test(name + ' ' + url)) return 'eu';
+            return 'other';
+          }
+          function rootDomain(host) {
+            const parts = String(host || '').split('.');
+            return parts.length > 2 ? parts.slice(-2).join('.') : String(host || '');
+          }
+          function normDate(s) {
+            const m = String(s || '').match(/(20\d{2})[-/.年](\d{1,2})[-/.月](\d{1,2})/);
+            if (!m) return '';
+            return m[1] + '-' + String(m[2]).padStart(2, '0') + '-' + String(m[3]).padStart(2, '0');
+          }
+          function parseRss(xml) {
+            const out = [];
+            const re = /<(item|entry)\b[^>]*>([\s\S]*?)<\/\1>/gi;
+            let m;
+            while ((m = re.exec(xml))) {
+              const body = m[2];
+              const t = (body.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '';
+              let l = (body.match(/<link[^>]*>([\s\S]*?)<\/link>/i) || [])[1] || '';
+              if (!l) l = (body.match(/<link[^>]*href=["']([^"']+)["']/i) || [])[1] || '';
+              const d = (body.match(/<(pubDate|updated|published|dc:date)[^>]*>([\s\S]*?)<\/\1>/i) || [])[2] || '';
+              const title = stripTags(String(t).replace(/<!\[CDATA\[|\]\]>/g, ''));
+              const href = stripTags(String(l).replace(/<!\[CDATA\[|\]\]>/g, ''));
+              if (title && /^https?:\/\//i.test(href)) out.push({ title: title.slice(0, 180), url: href, date: normDate(d) });
+            }
+            return out;
+          }
+          function parseAnchors(html, base) {
+            const out = [];
+            const srcRoot = rootDomain(hostOf(base));
+            const body = String(html || '')
+              .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+              .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+              .replace(/<noscript[\s\S]*?<\/noscript>/gi, ' ');
+            const re = /<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
+            let m;
+            while ((m = re.exec(body))) {
+              let href = dec(m[1]);
+              if (!href || /^(javascript:|mailto:|tel:|#)/i.test(href)) continue;
+              try { href = new URL(href, base).href; } catch (e) { continue; }
+              const host = hostOf(href);
+              if (!host || (srcRoot && host !== srcRoot && !host.endsWith('.' + srcRoot))) continue;
+              const title = stripTags(m[2]);
+              if (title.length < 6 || title.length > 200) continue;
+              if (/^(首页|更多|返回|登录|注册|搜索|网站地图|联系我们|English|中文|Prev|Next|Home|Back|More|Skip|Menu|订阅|无障碍|繁体)$/i.test(title)) continue;
+              if (/^(javascript|#)/i.test(title)) continue;
+              const near = body.slice(Math.max(0, m.index - 500), m.index + 900);
+              out.push({ title: title, url: href, date: normDate(near) });
+            }
+            return out;
+          }
+          function dedupeByUrl(list) {
+            const seen = new Set();
+            const out = [];
+            for (const it of list) {
+              if (!it || !it.url) continue;
+              const k = it.url.replace(/#.*$/, '');
+              if (seen.has(k)) continue;
+              seen.add(k);
+              out.push(it);
+            }
+            return out;
+          }
+          
+          async function runStatus() {
+            const customPortals = readJson('custom-portals.json', { portals: [] });
+            const customs = (Array.isArray(customPortals.portals) ? customPortals.portals : [])
+              .map(function (p) { return { name: String((p && p.name) || p.url || '自定义官网'), url: String((p && p.url) || '').trim(), icon: (p && p.icon) || '🔗', group: portalGroup(p), custom: true }; })
+              .filter(function (p) { return /^https?:\/\//i.test(p.url); });
+          
+            const groups = {};
+            const sources = [];
+            ['cn', 'eu', 'other'].forEach(function (g) {
+              groups[g] = { label: LABELS[g], sources: [], items: [] };
+              BUILTIN_GROUPS[g].forEach(function (s) {
+                sources.push({ name: s.name, url: s.url, group: g, custom: false });
+              });
+            });
+            customs.forEach(function (p) { sources.push(p); });
+          
+            // 同一 URL 只抓一次（内置与自定义重复时复用结果）
+            const uniq = [];
+            const urlMap = {};
+            sources.forEach(function (s) {
+              if (!urlMap[s.url]) { urlMap[s.url] = { url: s.url, slot: uniq.length }; uniq.push(s.url); }
+            });
+            const fetched = await pool(uniq, 6, async function (url) {
+              const r = await fetchUrl(url, 15000);
+              if (!r.ok) return { ok: false, httpStatus: r.status || null, error: r.error || (r.status ? 'HTTP ' + r.status : '网络异常'), items: [] };
+              let parsed = [];
+              try {
+                if (/rss|xml/.test(url) || /xml|rss/.test(r.contentType) || /<rss\b|<feed\b/i.test(r.text.slice(0, 1500))) parsed = parseRss(r.text);
+                else parsed = parseAnchors(r.text, url);
+              } catch (e) { parsed = []; }
+              parsed = dedupeByUrl(parsed);
+              return { ok: true, httpStatus: r.status, error: '', parsedCount: parsed.length, items: parsed.slice(0, 8) };
+            });
+          
+            sources.forEach(function (s) {
+              const f = fetched[urlMap[s.url].slot] || { ok: false, error: '抓取失败', items: [] };
+              const isCustom = !!s.custom;
+              const entry = {
+                name: s.name,
+                url: s.url,
+                group: s.group,
+                ok: !!f.ok,
+                httpStatus: f.httpStatus || null,
+                error: f.error || '',
+                itemsCount: f.ok ? (f.parsedCount || 0) : 0,
+                custom: isCustom,
+                pending: false,
+                checkedAt: NOW
+              };
+              if (s.icon) entry.icon = s.icon;
+              groups[s.group].sources.push(entry);
+              if (f.ok && f.items && f.items.length) {
+                f.items.forEach(function (it) {
+                  if (groups[s.group].items.length >= 60) return;
+                  groups[s.group].items.push({ title: it.title, url: it.url, source: s.name, date: it.date || '' });
+                });
+              }
+            });
+            ['cn', 'eu', 'other'].forEach(function (g) {
+              groups[g].items = dedupeByUrl(groups[g].items).slice(0, 60);
+            });
+          
+            const out = {
+              version: 1,
+              generatedAt: NOW,
+              checkedAt: NOW,
+              note: customs.length ? ('含自定义官网 ' + customs.length + ' 个') : '',
+              groups: {
+                cn: { label: groups.cn.label, sources: groups.cn.sources, items: groups.cn.items },
+                eu: { label: groups.eu.label, sources: groups.eu.sources, items: groups.eu.items },
+                other: { label: groups.other.label, sources: groups.other.sources, items: groups.other.items }
+              }
+            };
+            fs.writeFileSync('reg-status.json', JSON.stringify(out, null, 2) + '\n', 'utf8');
+            const okCount = groups.cn.sources.concat(groups.eu.sources, groups.other.sources).filter(function (s) { return s.ok; }).length;
+            const total = groups.cn.sources.length + groups.eu.sources.length + groups.other.sources.length;
+            console.log('[reg-status] sources ok=' + okCount + '/' + total + ' custom=' + customs.length + ' items=' + (groups.cn.items.length + groups.eu.items.length + groups.other.items.length));
+          }
+          
+          (async function main() {
+            await runCheck();
+            await runStatus();
+          })().catch(function (e) {
+            console.error('refresh failed:', e);
+            process.exit(1);
+          });
+          
+          NODE
+
       - name: Commit if changed
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add reg-updates.json
+          git add reg-updates.json reg-check.json reg-status.json
           if git diff --cached --quiet; then
             echo "no change"
           else
             git commit -m "chore(reg-updates): daily refresh $(date -u +%FT%TZ)"
             git push
           fi
-
