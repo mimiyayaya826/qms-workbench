@@ -1,5 +1,5 @@
 // Service Worker - 体系工程师工作台 PWA
-const CACHE_NAME = 'qms-workbench-v92';
+const CACHE_NAME = 'qms-workbench-v93';
 const CACHE_FILES = [
   './',
   './index.html',

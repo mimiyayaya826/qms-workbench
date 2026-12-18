@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T08:35:47Z",
-  "checkedAt": "2026-12-18T08:35:47Z",
-  "note": "",
+  "generatedAt": "",
+  "checkedAt": "",
+  "note": "等待 GitHub Action 首次运行生成（v93：区分反爬拦截/链接失效/动态加载）",
   "groups": {
     "cn": {
       "label": "🇨🇳 国内",
@@ -11,336 +11,118 @@
           "name": "国家药监局 NMPA",
           "url": "https://www.nmpa.gov.cn/",
           "group": "cn",
-          "ok": false,
-          "httpStatus": 412,
-          "error": "HTTP 412",
-          "itemsCount": 0,
-          "custom": false,
-          "pending": false,
-          "checkedAt": "2026-12-18T08:35:47Z"
+          "ok": null,
+          "pending": true,
+          "itemsCount": null,
+          "custom": false
         },
         {
           "name": "NMPA 规章文件",
           "url": "https://www.nmpa.gov.cn/xxgk/fgwj/",
           "group": "cn",
-          "ok": false,
-          "httpStatus": 412,
-          "error": "HTTP 412",
-          "itemsCount": 0,
-          "custom": false,
-          "pending": false,
-          "checkedAt": "2026-12-18T08:35:47Z"
+          "ok": null,
+          "pending": true,
+          "itemsCount": null,
+          "custom": false
         },
         {
           "name": "NMPA 医疗器械",
           "url": "https://www.nmpa.gov.cn/ylqx/",
           "group": "cn",
-          "ok": false,
-          "httpStatus": 412,
-          "error": "HTTP 412",
-          "itemsCount": 0,
-          "custom": false,
-          "pending": false,
-          "checkedAt": "2026-12-18T08:35:47Z"
+          "ok": null,
+          "pending": true,
+          "itemsCount": null,
+          "custom": false
         },
         {
           "name": "国家器审中心 CMDE",
           "url": "https://www.cmde.org.cn/",
           "group": "cn",
-          "ok": false,
-          "httpStatus": 202,
-          "error": "HTTP 202",
-          "itemsCount": 0,
-          "custom": false,
-          "pending": false,
-          "checkedAt": "2026-12-18T08:35:47Z"
+          "ok": null,
+          "pending": true,
+          "itemsCount": null,
+          "custom": false
         },
         {
           "name": "CMDE 新闻动态",
           "url": "https://www.cmde.org.cn/xwdt",
           "group": "cn",
-          "ok": false,
-          "httpStatus": 202,
-          "error": "HTTP 202",
-          "itemsCount": 0,
-          "custom": false,
-          "pending": false,
-          "checkedAt": "2026-12-18T08:35:47Z"
+          "ok": null,
+          "pending": true,
+          "itemsCount": null,
+          "custom": false
         },
         {
           "name": "国家标准全文公开系统",
           "url": "https://openstd.samr.gov.cn/",
           "group": "cn",
-          "ok": true,
-          "httpStatus": 200,
-          "error": "",
-          "itemsCount": 0,
-          "custom": false,
-          "pending": false,
-          "checkedAt": "2026-12-18T08:35:47Z"
+          "ok": null,
+          "pending": true,
+          "itemsCount": null,
+          "custom": false
         },
         {
           "name": "全国标准信息公共服务平台",
           "url": "https://std.samr.gov.cn/",
           "group": "cn",
-          "ok": true,
-          "httpStatus": 200,
-          "error": "",
-          "itemsCount": 26,
-          "custom": false,
-          "pending": false,
-          "checkedAt": "2026-12-18T08:35:47Z"
+          "ok": null,
+          "pending": true,
+          "itemsCount": null,
+          "custom": false
         }
       ],
-      "items": [
-        {
-          "title": "全国标准信息公共服务平台",
-          "url": "https://std.samr.gov.cn/",
-          "source": "全国标准信息公共服务平台",
-          "date": ""
-        },
-        {
-          "title": "生态环境国家标准",
-          "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/",
-          "source": "全国标准信息公共服务平台",
-          "date": ""
-        },
-        {
-          "title": "国家标准实施信息反馈",
-          "url": "https://std.samr.gov.cn/gb/gbOpinion",
-          "source": "全国标准信息公共服务平台",
-          "date": ""
-        },
-        {
-          "title": "国家标准复审结论公示 征",
-          "url": "https://std.samr.gov.cn/gb/withdrawnReview",
-          "source": "全国标准信息公共服务平台",
-          "date": ""
-        },
-        {
-          "title": "拟立项标准公示 征",
-          "url": "https://std.samr.gov.cn/gb/gbSuggestionPlan",
-          "source": "全国标准信息公共服务平台",
-          "date": ""
-        },
-        {
-          "title": "拟立项标准样品公示 征",
-          "url": "https://std.samr.gov.cn/gsm/gsmPlanPublic",
-          "source": "全国标准信息公共服务平台",
-          "date": ""
-        },
-        {
-          "title": "强标草案征求意见 征",
-          "url": "https://std.samr.gov.cn/gb/gbqSuggestion",
-          "source": "全国标准信息公共服务平台",
-          "date": ""
-        },
-        {
-          "title": "推标草案征求意见 征",
-          "url": "https://std.samr.gov.cn/gb/gbPlanDraft",
-          "source": "全国标准信息公共服务平台",
-          "date": ""
-        }
-      ]
+      "items": []
     },
     "eu": {
       "label": "🇪🇺 欧盟",
       "sources": [
         {
           "name": "欧盟委员会 医疗器械法规",
-          "url": "https://health.ec.europa.eu/medical-devices-new-regulations_en",
+          "url": "https://health.ec.europa.eu/medical-devices-sector/new-regulations/overview_en",
           "group": "eu",
-          "ok": true,
-          "httpStatus": 200,
-          "error": "",
-          "itemsCount": 19,
-          "custom": false,
-          "pending": false,
-          "checkedAt": "2026-12-18T08:35:47Z"
+          "ok": null,
+          "pending": true,
+          "itemsCount": null,
+          "custom": false
         },
         {
           "name": "MDCG 指南",
           "url": "https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance_en",
           "group": "eu",
-          "ok": true,
-          "httpStatus": 200,
-          "error": "",
-          "itemsCount": 172,
-          "custom": false,
-          "pending": false,
-          "checkedAt": "2026-12-18T08:35:47Z"
+          "ok": null,
+          "pending": true,
+          "itemsCount": null,
+          "custom": false
         },
         {
           "name": "EC 医疗器械新闻",
-          "url": "https://health.ec.europa.eu/medical-devices-sector/latest-updates_en",
+          "url": "https://health.ec.europa.eu/medical-devices-sector/news_en",
           "group": "eu",
-          "ok": true,
-          "httpStatus": 200,
-          "error": "",
-          "itemsCount": 14,
-          "custom": false,
-          "pending": false,
-          "checkedAt": "2026-12-18T08:35:47Z"
+          "ok": null,
+          "pending": true,
+          "itemsCount": null,
+          "custom": false
         },
         {
           "name": "EUR-Lex 欧盟法规",
           "url": "https://eur-lex.europa.eu/",
           "group": "eu",
-          "ok": false,
-          "httpStatus": 202,
-          "error": "HTTP 202",
-          "itemsCount": 0,
-          "custom": false,
-          "pending": false,
-          "checkedAt": "2026-12-18T08:35:47Z"
+          "ok": null,
+          "pending": true,
+          "itemsCount": null,
+          "custom": false
         },
         {
           "name": "EUDAMED",
           "url": "https://ec.europa.eu/tools/eudamed/",
           "group": "eu",
-          "ok": true,
-          "httpStatus": 200,
-          "error": "",
-          "itemsCount": 0,
-          "custom": false,
-          "pending": false,
-          "checkedAt": "2026-12-18T08:35:47Z"
+          "ok": null,
+          "pending": true,
+          "itemsCount": null,
+          "custom": false
         }
       ],
-      "items": [
-        {
-          "title": "Overview",
-          "url": "https://health.ec.europa.eu/medical-devices-new-regulations/overview_en",
-          "source": "欧盟委员会 医疗器械法规",
-          "date": ""
-        },
-        {
-          "title": "Getting ready",
-          "url": "https://health.ec.europa.eu/medical-devices-new-regulations/getting-ready-new-regulations_en",
-          "source": "欧盟委员会 医疗器械法规",
-          "date": ""
-        },
-        {
-          "title": "Guidance",
-          "url": "https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance_en",
-          "source": "欧盟委员会 医疗器械法规",
-          "date": ""
-        },
-        {
-          "title": "Watch it back! Webinar on pilot coordinated assessment for medical devices",
-          "url": "https://ec.europa.eu/newsroom/sante/newsletter-archives/81425",
-          "source": "欧盟委员会 医疗器械法规",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "New Implementing Regulation sets out uniform requirements for conformity assessment and notified bodies",
-          "url": "https://ec.europa.eu/newsroom/sante/newsletter-archives/75370",
-          "source": "欧盟委员会 医疗器械法规",
-          "date": "2026-05-18"
-        },
-        {
-          "title": "Implementing Regulation (EU) 2026/977 – uniform requirements for conformity assessment and notified bodies (Annex VII)",
-          "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/977/oj",
-          "source": "欧盟委员会 医疗器械法规",
-          "date": "2026-05-05"
-        },
-        {
-          "title": "Recording available - Commissioner Várhelyi to open high-level event on medical devices",
-          "url": "https://health.ec.europa.eu/events/medical-devices-innovation-and-patient-safety-2026-03-16_en",
-          "source": "欧盟委员会 医疗器械法规",
-          "date": "2026-03-18"
-        },
-        {
-          "title": "See all",
-          "url": "https://ec.europa.eu/health/medical-devices-new-regulations/latest-updates_en",
-          "source": "欧盟委员会 医疗器械法规",
-          "date": ""
-        },
-        {
-          "title": "Ongoing development/revision of guidance.",
-          "url": "https://health.ec.europa.eu/document/download/f588a5c8-57af-48aa-808f-1d9c02f4925a_en?filename=mdcg_ongoing-guidance.pdf",
-          "source": "MDCG 指南",
-          "date": ""
-        },
-        {
-          "title": "MDCG 2023-6",
-          "url": "https://health.ec.europa.eu/document/download/15a33521-87f1-4939-92a1-ef23f2b09c6c_en?filename=mdcg_2023-6_en.pdf",
-          "source": "MDCG 指南",
-          "date": ""
-        },
-        {
-          "title": "MDCG 2023-5",
-          "url": "https://health.ec.europa.eu/document/download/ea4acf26-979a-4dbb-92ff-8d1d804da51a_en?filename=mdcg_2023-5_en.pdf",
-          "source": "MDCG 指南",
-          "date": ""
-        },
-        {
-          "title": "Q&A on transitional provisions for products without an intended medical purpose covered by annex XVI of the MDR",
-          "url": "https://health.ec.europa.eu/document/download/a396270b-926d-46b5-b15b-a930171f2f86_en?filename=md_new-reg_annex-xvi_q-n-a_transition-prov.pdf",
-          "source": "MDCG 指南",
-          "date": ""
-        },
-        {
-          "title": "Manual on borderline and classification under Regulations (EU) 2017/745 and 2017/746 v5",
-          "url": "https://health.ec.europa.eu/document/download/71a87df8-5ca1-4555-b453-b65bdf8de909_en?filename=md_borderline_manual_en.pdf",
-          "source": "MDCG 指南",
-          "date": ""
-        },
-        {
-          "title": "Background note",
-          "url": "https://health.ec.europa.eu/document/download/ff2dba3f-a592-4070-8c1d-68ed9246d534_en?filename=md_borderline_bckgr-note-manual-bc-dir_en_1.pdf",
-          "source": "MDCG 指南",
-          "date": ""
-        },
-        {
-          "title": "MDCG 2024-13",
-          "url": "https://health.ec.europa.eu/document/download/3fa74c6b-953a-41f5-b024-8889ac8b5ddf_en?filename=mdcg_2024-13_en.pdf",
-          "source": "MDCG 指南",
-          "date": ""
-        },
-        {
-          "title": "MDCG 2022-5 rev.1",
-          "url": "https://health.ec.europa.eu/document/download/b5a27717-229f-4d7a-97b1-e1c7d819e579_en?filename=mdcg_2022-5_en.pdf",
-          "source": "MDCG 指南",
-          "date": ""
-        },
-        {
-          "title": "New Field Safety Corrective Action form – FSCA 4.0 PDF mandatory from 1st April 2027",
-          "url": "https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance/pmsv-reporting-forms_en#fsca-pdf-40",
-          "source": "EC 医疗器械新闻",
-          "date": "2026-12-07"
-        },
-        {
-          "title": "New guidance document MDCG 2026-7 on Technical Documentation Assessment Report and PSUR evaluation for Eudamed (MDR)",
-          "url": "https://health.ec.europa.eu/latest-updates/new-guidance-document-mdcg-2026-7-technical-documentation-assessment-report-and-psur-evaluation-2026-11-26_en",
-          "source": "EC 医疗器械新闻",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "EU-Singapore: Working arrangement signed for greater collaboration on public health",
-          "url": "https://ec.europa.eu/newsroom/sante/newsletter-archives/81351",
-          "source": "EC 医疗器械新闻",
-          "date": "2026-11-11"
-        },
-        {
-          "title": "New guidance document MDCG 2026-6 on Guidance on clinical evidence for orphan IVDs",
-          "url": "https://health.ec.europa.eu/latest-updates/new-guidance-document-mdcg-2026-6-guidance-clinical-evidence-orphan-ivds-2026-11-03_en",
-          "source": "EC 医疗器械新闻",
-          "date": "2026-11-03"
-        },
-        {
-          "title": "New revision of the MDCG Position Paper on the management of SS(C)P in Eudamed after mandatory use",
-          "url": "https://health.ec.europa.eu/latest-updates/new-revision-mdcg-position-paper-management-sscp-eudamed-after-mandatory-use-2026-10-30_en",
-          "source": "EC 医疗器械新闻",
-          "date": "2026-10-30"
-        },
-        {
-          "title": "MDCG 2020-16 rev.5 - Guidance on Classification Rules for in vitro Diagnostic Medical Devices under Regulation (EU) 2017/746 (September 2026)",
-          "url": "https://health.ec.europa.eu/latest-updates/mdcg-2020-16-rev5-guidance-classification-rules-vitro-diagnostic-medical-devices-under-regulation-eu-2026-09-09_en",
-          "source": "EC 医疗器械新闻",
-          "date": "2026-09-09"
-        }
-      ]
+      "items": []
     },
     "other": {
       "label": "🌍 其他",
@@ -349,89 +131,31 @@
           "name": "FDA Medical Devices",
           "url": "https://www.fda.gov/medical-devices",
           "group": "other",
-          "ok": false,
-          "httpStatus": 404,
-          "error": "HTTP 404",
-          "itemsCount": 0,
-          "custom": false,
-          "pending": false,
-          "checkedAt": "2026-12-18T08:35:47Z"
+          "ok": null,
+          "pending": true,
+          "itemsCount": null,
+          "custom": false
         },
         {
           "name": "WHO 医疗器械",
           "url": "https://www.who.int/teams/health-product-policy-and-standards/assistive-and-medical-technology/medical-devices",
           "group": "other",
-          "ok": true,
-          "httpStatus": 200,
-          "error": "",
-          "itemsCount": 53,
-          "custom": false,
-          "pending": false,
-          "checkedAt": "2026-12-18T08:35:47Z"
+          "ok": null,
+          "pending": true,
+          "itemsCount": null,
+          "custom": false
         },
         {
           "name": "ISO 标准",
           "url": "https://www.iso.org/standards.html",
           "group": "other",
-          "ok": false,
-          "httpStatus": 403,
-          "error": "HTTP 403",
-          "itemsCount": 0,
-          "custom": false,
-          "pending": false,
-          "checkedAt": "2026-12-18T08:35:47Z"
+          "ok": null,
+          "pending": true,
+          "itemsCount": null,
+          "custom": false
         }
       ],
-      "items": [
-        {
-          "title": "Fact sheets",
-          "url": "https://www.who.int/news-room/fact-sheets",
-          "source": "WHO 医疗器械",
-          "date": ""
-        },
-        {
-          "title": "Questions and answers",
-          "url": "https://www.who.int/news-room/questions-and-answers",
-          "source": "WHO 医疗器械",
-          "date": ""
-        },
-        {
-          "title": "Publications",
-          "url": "https://www.who.int/publications",
-          "source": "WHO 医疗器械",
-          "date": ""
-        },
-        {
-          "title": "Country office profiles",
-          "url": "https://www.who.int/countries/country-presence/reports/2025/country-offices",
-          "source": "WHO 医疗器械",
-          "date": ""
-        },
-        {
-          "title": "All news",
-          "url": "https://www.who.int/news-room",
-          "source": "WHO 医疗器械",
-          "date": ""
-        },
-        {
-          "title": "News releases",
-          "url": "https://www.who.int/news",
-          "source": "WHO 医疗器械",
-          "date": ""
-        },
-        {
-          "title": "Statements",
-          "url": "https://www.who.int/news-room/statements",
-          "source": "WHO 医疗器械",
-          "date": ""
-        },
-        {
-          "title": "Events",
-          "url": "https://www.who.int/news-room/events",
-          "source": "WHO 医疗器械",
-          "date": ""
-        }
-      ]
+      "items": []
     }
   }
 }
