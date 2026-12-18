@@ -1,1 +1,189 @@
-upload-v91\.github\workflows\reg-updates.yml
+name: reg-updates
+
+# 每日自动刷新仓库根目录的 reg-updates.json（法规动态更新数据源）
+# 触发：每天 UTC 22:00（北京时间 06:00）+ 手动运行（Actions 页面 Run workflow）
+on:
+  schedule:
+    - cron: '0 22 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch regulation updates (best effort)
+        shell: bash
+        run: |
+          node <<'NODE'
+          const fs = require('fs');
+          const crypto = require('crypto');
+          const FILE = 'reg-updates.json';
+          const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
+
+          async function getText(url, timeout = 20000) {
+            const ctrl = new AbortController();
+            const t = setTimeout(() => ctrl.abort(), timeout);
+            try {
+              const r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'zh-CN,zh;q=0.9,en;q=0.8' }, signal: ctrl.signal });
+              if (!r.ok) return '';
+              return await r.text();
+            } catch (e) { return ''; } finally { clearTimeout(t); }
+          }
+          function norm(s) { return String(s || '').replace(/\s+/g, '').toLowerCase(); }
+          function dec(s) {
+            return String(s || '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+          }
+          function host(href) { try { return new URL(href).hostname.replace(/^www\./, ''); } catch (e) { return ''; } }
+
+          // ---- 解析页面里的 <a href>，抽出标题与链接 ----
+          function parseAnchors(html, base) {
+            const out = [];
+            const re = /<a\b[^>]*href=["']([^"'#]+)["'][^>]*>([\s\S]*?)<\/a>/gi;
+            let m;
+            while ((m = re.exec(html))) {
+              let href = m[1];
+              try { href = new URL(href, base).href; } catch (e) { continue; }
+              const title = dec(m[2].replace(/<[^>]+>/g, ' '));
+              out.push({ href, title });
+            }
+            return out;
+          }
+
+          // ---- 各来源规则：命中则生成候选条目 ----
+          const SOURCES = [
+            {
+              name: 'EU MDCG', host: 'health.ec.europa.eu', jurisdiction: '🇪🇺 欧盟MDR/IVDR', category: 'MDCG 指南',
+              pages: ['https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance_en'],
+              match: (a) => /MDCG\s*20\d{2}-\d+/i.test(a.title) && /document\/download|publications|news/i.test(a.href),
+              clean: (a) => a.title.replace(/^.*?(MDCG\s*20\d{2}-\d+(?:\s*rev\.?\s*\d+)?)/i, '$1').slice(0, 160)
+            },
+            {
+              name: 'EC Medical Devices News', host: 'health.ec.europa.eu', jurisdiction: '🇪🇺 欧盟MDR/IVDR', category: '政策/法规动态',
+              pages: ['https://health.ec.europa.eu/medical-devices-sector/news_en'],
+              match: (a) => /\/news_en\/|\/news\//i.test(a.href) && a.title.length > 12,
+              clean: (a) => a.title.slice(0, 160)
+            },
+            {
+              name: 'NMPA', host: 'nmpa.gov.cn', jurisdiction: '🇨🇳 中国NMPA', category: '法规文件',
+              pages: [
+                'https://www.nmpa.gov.cn/xxgk/fgwj/xzhgfxwj/',
+                'https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/',
+                'https://www.nmpa.gov.cn/xxgk/fgwj/bmgzh/'
+              ],
+              match: (a) => /nmpa\.gov\.cn\//.test(a.href) && /医疗器械|药品监督|公告|通知|办法|规定/.test(a.title) && a.title.length > 8 && !/^[\s（(]*(201\d|202\d)年?第\d+号/.test(a.title),
+              clean: (a) => a.title.slice(0, 160)
+            },
+            {
+              name: 'CMDE', host: 'cmde.org.cn', jurisdiction: '🇨🇳 中国NMPA', category: '技术指导原则',
+              pages: ['https://www.cmde.org.cn/xwdt/shpgzgg/gztg/', 'https://www.cmde.org.cn/xwdt/shpgzgg/qtg/'],
+              match: (a) => /cmde\.org\.cn\//.test(a.href) && /指导原则|审评|通告|征求意见/.test(a.title) && a.title.length > 10,
+              clean: (a) => a.title.slice(0, 160)
+            },
+            {
+              name: 'FDA Medical Devices', host: 'fda.gov', jurisdiction: '🇺🇸 美国FDA', category: '政策/法规动态',
+              pages: ['https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/medical-devices/rss.xml'],
+              rss: true,
+              match: (a) => /fda\.gov\//.test(a.href) && a.title.length > 10,
+              clean: (a) => a.title.slice(0, 160)
+            }
+          ];
+
+          function parseRss(xml) {
+            const out = [];
+            const re = /<item>([\s\S]*?)<\/item>/g;
+            let m;
+            while ((m = re.exec(xml))) {
+              const t = (m[1].match(/<title>([\s\S]*?)<\/title>/) || [])[1] || '';
+              const l = (m[1].match(/<link>([\s\S]*?)<\/link>/) || [])[1] || '';
+              const title = dec(String(t).replace(/<!\[CDATA\[|\]\]>/g, ''));
+              const href = dec(String(l).replace(/<!\[CDATA\[|\]\]>/g, ''));
+              if (title && href) out.push({ title, href });
+            }
+            return out;
+          }
+
+          function makeId(seed) { return 'auto-' + crypto.createHash('sha1').update(seed).digest('hex').slice(0, 10); }
+
+          (async function main() {
+            let data;
+            try { data = JSON.parse(fs.readFileSync(FILE, 'utf8')); } catch (e) { data = { version: 1, generatedAt: null, items: [] }; }
+            const items = Array.isArray(data.items) ? data.items.slice() : [];
+            const known = new Set(items.map(x => norm(x.title) + '|' + norm(x.url)));
+            const knownTitle = new Set(items.map(x => norm(x.title)));
+            const added = [];
+            const now = new Date().toISOString().replace(/\.\d+Z$/, 'Z');
+            const report = [];
+            for (const src of SOURCES) {
+              let found = 0, addedHere = 0;
+              for (const page of src.pages) {
+                const body = await getText(page);
+                if (!body) { report.push(src.name + ' ✗ ' + page); continue; }
+                const anchors = src.rss ? parseRss(body) : parseAnchors(body, page);
+                for (const a of anchors) {
+                  if (!src.match(a)) continue;
+                  if (host(a.href) && !host(a.href).endsWith(src.host)) continue;
+                  const title = src.clean(a);
+                  if (!title || title.length < 6) continue;
+                  const k = norm(title) + '|' + norm(a.href);
+                  if (known.has(k) || knownTitle.has(norm(title))) continue;
+                  known.add(k); knownTitle.add(norm(title));
+                  found++;
+                  if (addedHere >= 6) continue; // 每次每来源最多新增 6 条，避免页面改版时刷屏
+                  addedHere++;
+                  added.push({
+                    id: makeId(a.href + '|' + title),
+                    title,
+                    jurisdiction: src.jurisdiction,
+                    category: src.category,
+                    status: 'new',
+                    effectiveDate: '',
+                    revokedDate: null,
+                    summary: '由 GitHub Action 自动抓取（' + src.name + '），请点击官方来源人工核实标题、日期与状态。',
+                    url: a.href,
+                    module: '',
+                    source: '自动抓取'
+                  });
+                }
+                report.push(src.name + ' ✓ ' + page + '（候选 ' + anchors.length + '）');
+              }
+              report.push('  → ' + src.name + ' 本次新增 ' + addedHere + ' 条');
+            }
+            data.items = added.concat(items);
+            data.checkedAt = now;
+            if (added.length) {
+              data.version = (parseInt(data.version, 10) || 1) + 1;
+              data.generatedAt = now;
+              data.source = '人工核验基线 + GitHub Action 自动抓取';
+            }
+            data.autoReport = report.slice(0, 20);
+            fs.writeFileSync(FILE, JSON.stringify(data, null, 2) + '\n', 'utf8');
+            console.log('added=' + added.length + ' total=' + data.items.length);
+            console.log(report.join('\n'));
+            if (added.length) console.log(added.map(x => ' + ' + x.title + ' <' + x.url + '>').join('\n'));
+          })();
+          NODE
+
+      - name: Commit if changed
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reg-updates.json
+          if git diff --cached --quiet; then
+            echo "no change"
+          else
+            git commit -m "chore(reg-updates): daily refresh $(date -u +%FT%TZ)"
+            git push
+          fi
+
