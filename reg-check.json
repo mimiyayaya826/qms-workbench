@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-19T01:04:09Z",
-  "checkedAt": "2026-12-19T01:04:09Z",
+  "generatedAt": "2026-12-20T00:35:11Z",
+  "checkedAt": "2026-12-20T00:35:11Z",
   "total": 229,
-  "suspects": 14,
-  "blocked": 120,
-  "broken": 1,
-  "unreachable": 12,
-  "failed": 147,
+  "suspects": 17,
+  "blocked": 118,
+  "broken": 0,
+  "unreachable": 19,
+  "failed": 154,
   "items": [
     {
       "seq": "2",
@@ -22,7 +22,7 @@
         "正文命中“条例》同时废止”"
       ],
       "snippet": "定。 第二十二条 本条例自 1987年12月1日起施行。1982年2月6日国务院发布的《广告管理暂行条例》同时废止。",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "5",
@@ -37,7 +37,7 @@
         "正文命中“标准》同时废止”"
       ],
       "snippet": "8日原国家工商行政管理总局、原卫生部、原国家食品药品监督管理局令第40号公布的《医疗器械广告审查发布标准》同时废止。 国家市场监督管理总局发布 打印本页 关闭本页",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "6",
@@ -52,22 +52,7 @@
         "正文命中“法规的决定》第一次修订 根据2017年3月1日《国务院关于修改和废止”"
       ],
       "snippet": "月19日国务院批准 1987年2月1日国家计量局发布 根据2016年2月6日《国务院关于修改部分行政法规的决定》第一次修订 根据2017年3月1日《国务院关于修改和废止部分行政法规的决定》第二次修订 根据2018年3月19日《国务院关于修改和废止部分行政法规的决定》第三次修订 根据2022年3月29日《国务",
-      "checkedAt": "2026-12-19T01:04:09Z"
-    },
-    {
-      "seq": "7",
-      "code": "国发〔1987〕31号",
-      "name": "中华人民共和国强制检定的工作计量器具检定管理办法",
-      "category": "国内法律",
-      "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/jjjzs/art/2023/art_33012d44fe434a3ca0b0dac563604b52.html",
-      "verdict": "unreachable",
-      "httpStatus": null,
-      "error": "fetch failed",
-      "reasons": [
-        "无法自动核验（fetch failed），需人工打开核对"
-      ],
-      "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "9",
@@ -75,14 +60,14 @@
       "name": "中华人民共和国商标法实施条例(2014修订)",
       "category": "国内法律",
       "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zfjcs/art/2023/art_e2beefeebe194614ac6a1765d8e98fc8.html",
-      "verdict": "unreachable",
-      "httpStatus": null,
-      "error": "fetch failed",
+      "verdict": "suspect_revoked",
+      "httpStatus": 200,
+      "error": "",
       "reasons": [
-        "无法自动核验（fetch failed），需人工打开核对"
+        "正文命中“本条例第七十三条的规定被注销的，原《商标注册证》作废”"
       ],
-      "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "snippet": "专用权在该部分指定商品上的效力自商标局收到其注销申请之日起终止。 第七十四条 注册商标被撤销或者依照本条例第七十三条的规定被注销的，原《商标注册证》作废，并予以公告；撤销该商标在部分指定商品上的注册的，或者商标注册人申请注销其商标在部分指定商品上的注册的，重新核发《商标注册证》，并予以公告。",
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "1",
@@ -97,7 +82,7 @@
         "正文命中“文件以及过期、失效”"
       ],
       "snippet": "为进行监督管理。 第五十五条 医疗器械经营企业、使用单位不得经营、使用未依法注册或者备案、无合格证明文件以及过期、失效、淘汰的医疗器械。 第五十六条 医疗器械使用单位之间转让在用医疗器械，转让方应当确保所转让的医疗器械安全、有效，不得转让过期、失效、淘汰以及",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "2",
@@ -112,7 +97,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "3",
@@ -127,7 +112,7 @@
         "正文命中“办法》同时废止”"
       ],
       "snippet": "年5月1日起施行。2014年7月30日原国家食品药品监督管理总局令第7号公布的《医疗器械生产监督管理办法》同时废止。 国家市场监督管理总局发布 打印本页 关闭本页",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "4",
@@ -142,7 +127,7 @@
         "正文命中“文件以及过期、失效”"
       ],
       "snippet": "提交上一年度的自查报告。 第四十五条 从事医疗器械经营活动的，不得经营未依法注册或者备案，无合格证明文件以及过期、失效、淘汰的医疗器械。 禁止进口、销售过期、失效、淘汰等已使用过的医疗器械。 第四章 监督检查 第四十六条 省、自治区、直辖市药品监督管理部门组",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "5",
@@ -157,7 +142,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "6",
@@ -172,7 +157,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "7",
@@ -187,7 +172,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "8",
@@ -202,7 +187,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "9",
@@ -217,7 +202,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "11",
@@ -232,7 +217,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "12",
@@ -247,7 +232,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "13",
@@ -262,7 +247,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "14",
@@ -277,7 +262,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "15",
@@ -292,7 +277,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "16-1",
@@ -307,7 +292,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "17",
@@ -322,7 +307,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "18",
@@ -337,7 +322,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "19",
@@ -352,7 +337,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "20",
@@ -367,7 +352,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "21",
@@ -382,7 +367,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "22",
@@ -397,7 +382,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "1",
@@ -412,7 +397,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "2",
@@ -427,7 +412,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "3",
@@ -442,7 +427,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "4",
@@ -457,7 +442,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "5",
@@ -472,7 +457,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "6",
@@ -487,7 +472,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "7",
@@ -502,7 +487,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "8",
@@ -517,7 +502,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "9",
@@ -532,7 +517,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "2",
@@ -547,7 +532,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "4",
@@ -562,7 +547,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "8",
@@ -577,7 +562,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "10",
@@ -592,7 +577,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "11",
@@ -607,7 +592,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "12",
@@ -622,7 +607,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "13",
@@ -637,7 +622,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "15",
@@ -652,7 +637,7 @@
         "正文命中“办法（试行）》（中华人民共和国卫生部令第82号）同时废止”"
       ],
       "snippet": "业追偿。 第三十七条 本办法自2017年5月1日起施行。2011年7月1日起施行的《医疗器械召回管理办法（试行）》（中华人民共和国卫生部令第82号）同时废止。 相关稿件 链接： 全国人大 | 全国政协 | 国家监察委员会 | 最高人民法院 | 最高人民检察院 国务院部门网站 | 地方政府网站 |",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "16",
@@ -667,7 +652,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "17",
@@ -682,7 +667,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "18",
@@ -697,7 +682,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "19",
@@ -712,7 +697,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "20",
@@ -727,7 +712,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "21",
@@ -742,7 +727,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "22",
@@ -757,7 +742,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "23",
@@ -772,7 +757,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "24",
@@ -787,7 +772,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "25",
@@ -802,7 +787,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "26",
@@ -817,7 +802,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "28",
@@ -832,7 +817,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "29",
@@ -847,7 +832,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "30",
@@ -862,7 +847,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "31",
@@ -877,7 +862,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "1",
@@ -885,14 +870,29 @@
       "name": "广东省科学技术奖励办法",
       "category": "地方法规及文件(广东省)",
       "url": "http://www.gd.gov.cn/zwgk/wjk/qbwj/yfl/content/post_3985694.html",
-      "verdict": "suspect_revoked",
-      "httpStatus": 200,
-      "error": "",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "正文命中“办法》（广东省人民政府令第61号）同时废止”"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
-      "snippet": "六条 本办法自2022年9月1日起施行。广东省人民政府2000年9月21日公布的《广东省科学技术奖励办法》（广东省人民政府令第61号）同时废止。 图解 一图读懂广东省科学技术奖励办法 部门解读 《广东省科学技术奖励办法》解读 媒体解读 广东省科学技术奖新设两大奖项 分别为青年科技创",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "snippet": "",
+      "checkedAt": "2026-12-20T00:35:11Z"
+    },
+    {
+      "seq": "2",
+      "code": "/",
+      "name": "广东省粤港澳大湾区内地九市进口港澳药品医疗器械管理条例",
+      "category": "地方法规及文件(广东省)",
+      "url": "http://www.gd.gov.cn/zwgk/wjk/qbwj/yfl/content/post_2987678.html",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
+      "reasons": [
+        "无法自动核验（fetch failed），需人工打开核对"
+      ],
+      "snippet": "",
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "3",
@@ -902,12 +902,42 @@
       "url": "http://www.gd.gov.cn/zwgk/wjk/qbwj/yfl/content/post_2987678.html",
       "verdict": "unreachable",
       "httpStatus": null,
-      "error": "请求超时",
+      "error": "fetch failed",
       "reasons": [
-        "无法自动核验（请求超时），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
+    },
+    {
+      "seq": "4",
+      "code": "粤府令第272号",
+      "name": "广东省行政检查办法",
+      "category": "地方法规及文件(广东省)",
+      "url": "http://www.gd.gov.cn/zwgk/wjk/qbwj/yfl/content/post_2987678.html",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
+      "reasons": [
+        "无法自动核验（fetch failed），需人工打开核对"
+      ],
+      "snippet": "",
+      "checkedAt": "2026-12-20T00:35:11Z"
+    },
+    {
+      "seq": "5",
+      "code": "广东省人民政府令第294号",
+      "name": "广东省行政处罚听证程序实施办法",
+      "category": "地方法规及文件(广东省)",
+      "url": "http://www.gd.gov.cn/zwgk/wjk/qbwj/yfl/content/post_3921903.html",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
+      "reasons": [
+        "无法自动核验（fetch failed），需人工打开核对"
+      ],
+      "snippet": "",
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "6",
@@ -917,12 +947,12 @@
       "url": "http://mpa.gd.gov.cn/zwgk/zcfg/dfxfg/content/post_4739556.html",
       "verdict": "unreachable",
       "httpStatus": null,
-      "error": "请求超时",
+      "error": "fetch failed",
       "reasons": [
-        "无法自动核验（请求超时），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "7",
@@ -932,12 +962,12 @@
       "url": "http://mpa.gd.gov.cn/xwdt/tzgg/content/post_3988904.html",
       "verdict": "unreachable",
       "httpStatus": null,
-      "error": "请求超时",
+      "error": "fetch failed",
       "reasons": [
-        "无法自动核验（请求超时），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "8",
@@ -945,14 +975,14 @@
       "name": "关于印发广东省食品药品监督管理局第二类医疗器械优先审批程序的通知",
       "category": "地方法规及文件(广东省)",
       "url": "http://mpa.gd.gov.cn/zwgk/jgsz/xzxkc/xgwj/content/post_1839865.html",
-      "verdict": "broken",
-      "httpStatus": 404,
-      "error": "HTTP 404",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "链接失效（HTTP 404），请核对或更新链接"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "9",
@@ -962,12 +992,42 @@
       "url": "http://mpa.gd.gov.cn/zwgk/jgsz/xzxkc/xgwj/content/post_3922187.html",
       "verdict": "unreachable",
       "httpStatus": null,
-      "error": "请求超时",
+      "error": "fetch failed",
       "reasons": [
-        "无法自动核验（请求超时），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
+    },
+    {
+      "seq": "10",
+      "code": "食药监办械注〔2015〕511号",
+      "name": "关于印发《广东省第二类创新医疗器械特别审批程序（试行）》的通知",
+      "category": "地方法规及文件(广东省)",
+      "url": "http://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2521613.html",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
+      "reasons": [
+        "无法自动核验（fetch failed），需人工打开核对"
+      ],
+      "snippet": "",
+      "checkedAt": "2026-12-20T00:35:11Z"
+    },
+    {
+      "seq": "11",
+      "code": "粤药监办许〔2024〕133号",
+      "name": "广东省药品监督管理局办公室关于进一步加强医疗器械注册人委托生产注册管理的通知",
+      "category": "地方法规及文件(广东省)",
+      "url": "https://mpa.gd.gov.cn/zwgk/jgsz/xzxkc/xgwj/content/post_4433383.html",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
+      "reasons": [
+        "无法自动核验（fetch failed），需人工打开核对"
+      ],
+      "snippet": "",
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "12",
@@ -977,12 +1037,42 @@
       "url": "http://mpa.gd.gov.cn/zwgk/zcfg/gfxwj/content/post_4223888.html",
       "verdict": "unreachable",
       "httpStatus": null,
-      "error": "请求超时",
+      "error": "fetch failed",
       "reasons": [
-        "无法自动核验（请求超时），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
+    },
+    {
+      "seq": "13",
+      "code": "/",
+      "name": "关于已上市第二类医疗器械迁入我省注册申报指引（试行）",
+      "category": "地方法规及文件(广东省)",
+      "url": "https://mpa.gd.gov.cn/zwgk/jgsz/xzxkc/xgwj/content/post_4002774.html",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
+      "reasons": [
+        "无法自动核验（fetch failed），需人工打开核对"
+      ],
+      "snippet": "",
+      "checkedAt": "2026-12-20T00:35:11Z"
+    },
+    {
+      "seq": "14",
+      "code": "粤药监办械〔2026〕4号",
+      "name": "广东省药品监督管理局办公室关于印发新修订《医疗器械生产质量管理规范》实施方案的通知",
+      "category": "地方法规及文件(广东省)",
+      "url": "https://mpa.gd.gov.cn/ztzl/wybssd/wjjs/content/post_4848130.html",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
+      "reasons": [
+        "无法自动核验（fetch failed），需人工打开核对"
+      ],
+      "snippet": "",
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "15",
@@ -990,14 +1080,14 @@
       "name": "广东省药品监督管理局关于印发广东省出具医疗器械出口销售证明操作指引的通知",
       "category": "地方法规及文件(广东省)",
       "url": "https://mpa.gd.gov.cn/gkmlpt/content/4/4895/post_4895969.html#3694",
-      "verdict": "suspect_revoked",
-      "httpStatus": 200,
-      "error": "",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "正文命中“文件状态 不限 现行有效 已失效”"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
-      "snippet": "高级搜索 搜索位置 标题 全文 排序方式 按时间 按相关度 已废止 --> 搜索位置 标题 全文 文件状态 不限 现行有效 已失效 高级搜索 收起 搜索以下关键词 搜索位置 标题 全文 排序方式 按时间 按相关度 文件状态 不限 现行有效 已失效 已废止 --> 搜索",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "snippet": "",
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "1",
@@ -1012,7 +1102,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "4",
@@ -1027,7 +1117,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "5",
@@ -1042,7 +1132,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "6",
@@ -1057,7 +1147,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "7",
@@ -1072,7 +1162,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "1",
@@ -1080,14 +1170,14 @@
       "name": "欧盟医疗器械法规（MDR）",
       "category": "国际法规/标准",
       "url": "https://eur-lex.europa.eu/eli/reg/2017/745/oj",
-      "verdict": "blocked",
-      "httpStatus": 202,
-      "error": "HTTP 202",
+      "verdict": "suspect_revoked",
+      "httpStatus": 200,
+      "error": "",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
+        "正文命中“repealed”"
       ],
-      "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "snippet": "98) Directives 90/385/EEC and 93/42/EEC should be repealed to ensure that only one set of rules applies to the placing of medica",
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "2",
@@ -1095,14 +1185,14 @@
       "name": "Regulation (EU) 2025/40・欧盟包装与包装废弃物法规",
       "category": "国际法规/标准",
       "url": "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
-      "verdict": "blocked",
-      "httpStatus": 202,
-      "error": "HTTP 202",
+      "verdict": "suspect_revoked",
+      "httpStatus": 200,
+      "error": "",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
+        "正文命中“repealed”"
       ],
-      "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "snippet": "m, Commission Decision 97/129/EC ( 34 ) should be repealed from 12 August 2028 and its content incorporated into the implementin",
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "30",
@@ -1110,14 +1200,14 @@
       "name": "Regulation (EU) 2023/607 修订MDR/IVDR过渡期条款",
       "category": "法规",
       "url": "https://eur-lex.europa.eu/eli/reg/2023/607/oj",
-      "verdict": "blocked",
-      "httpStatus": 202,
-      "error": "HTTP 202",
+      "verdict": "suspect_revoked",
+      "httpStatus": 200,
+      "error": "",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
+        "正文命中“repealed”"
       ],
-      "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "snippet": "es 90/385/EEC and 93/42/EEC, those Directives are repealed with effect from 26 May 2021, with the exception of:’; (b) the second",
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "31",
@@ -1125,14 +1215,14 @@
       "name": "Regulation (EU) 2024/1860 修订MDR/IVDR（Eudamed渐进实施、供应中断告知、IVDR过渡）",
       "category": "法规",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/1860/oj",
-      "verdict": "blocked",
-      "httpStatus": 202,
-      "error": "HTTP 202",
+      "verdict": "suspect_revoked",
+      "httpStatus": 200,
+      "error": "",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
+        "正文命中“repealed”"
       ],
-      "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "snippet": "responding Annexes to those Directives, which are repealed, as applicable, with effect from the date referred to in Article 123(",
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "1",
@@ -1147,7 +1237,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "2",
@@ -1162,7 +1252,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "3",
@@ -1177,7 +1267,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "4",
@@ -1192,7 +1282,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "5",
@@ -1207,7 +1297,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "6",
@@ -1215,14 +1305,14 @@
       "name": "国家食品药品监督管理总局关于境内医疗器械生产企业跨省新开办企业时办理产品注册及生产许可有关事宜的公告（2015年第203号）",
       "category": "注册相关",
       "url": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20151021120001901.html",
-      "verdict": "unreachable",
-      "httpStatus": null,
-      "error": "fetch failed",
+      "verdict": "blocked",
+      "httpStatus": 412,
+      "error": "HTTP 412",
       "reasons": [
-        "无法自动核验（fetch failed），需人工打开核对"
+        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "7",
@@ -1237,7 +1327,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "8",
@@ -1252,7 +1342,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "9",
@@ -1260,14 +1350,14 @@
       "name": "国家药监局综合司关于印发国家药品监督管理局医疗器械分类技术委员会工作规则的通知",
       "category": "注册相关",
       "url": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20230314143514189.html",
-      "verdict": "unreachable",
-      "httpStatus": null,
-      "error": "fetch failed",
+      "verdict": "blocked",
+      "httpStatus": 412,
+      "error": "HTTP 412",
       "reasons": [
-        "无法自动核验（fetch failed），需人工打开核对"
+        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "10",
@@ -1282,7 +1372,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "11",
@@ -1297,7 +1387,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "12",
@@ -1312,7 +1402,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "14",
@@ -1327,7 +1417,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "15",
@@ -1342,7 +1432,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "16",
@@ -1357,7 +1447,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "17",
@@ -1372,7 +1462,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "18",
@@ -1387,7 +1477,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "19",
@@ -1402,7 +1492,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "21",
@@ -1417,7 +1507,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "22",
@@ -1432,7 +1522,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "23",
@@ -1447,7 +1537,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "24",
@@ -1462,7 +1552,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "25",
@@ -1477,7 +1567,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "26",
@@ -1492,7 +1582,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "27",
@@ -1507,7 +1597,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "28",
@@ -1522,7 +1612,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "29",
@@ -1537,7 +1627,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "30",
@@ -1552,7 +1642,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "31",
@@ -1567,7 +1657,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "32",
@@ -1582,7 +1672,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "33",
@@ -1597,7 +1687,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "34",
@@ -1612,7 +1702,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "36",
@@ -1627,7 +1717,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "37",
@@ -1642,7 +1732,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "38",
@@ -1657,7 +1747,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "39",
@@ -1672,7 +1762,22 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
+    },
+    {
+      "seq": "40",
+      "code": "粤药监办许〔2022〕151号",
+      "name": "广东省药品监督管理局办公室关于印发广东省药品监督管理局关于优化第二类医疗器械注册审评审批的若干措施的通知",
+      "category": "注册相关",
+      "url": "http://mpa.gd.gov.cn/zwgk/jgsz/xzxkc/xgwj/content/post_3935732.html",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
+      "reasons": [
+        "无法自动核验（fetch failed），需人工打开核对"
+      ],
+      "snippet": "",
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "41",
@@ -1687,7 +1792,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "42",
@@ -1702,7 +1807,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "43",
@@ -1717,7 +1822,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "44",
@@ -1732,7 +1837,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "45",
@@ -1747,7 +1852,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "46",
@@ -1762,7 +1867,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "47",
@@ -1777,7 +1882,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "48",
@@ -1792,7 +1897,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "1",
@@ -1807,7 +1912,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "2",
@@ -1822,7 +1927,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "3",
@@ -1837,7 +1942,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "4",
@@ -1852,7 +1957,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "5",
@@ -1867,7 +1972,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "6",
@@ -1882,7 +1987,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "7",
@@ -1897,7 +2002,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "8",
@@ -1912,7 +2017,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "9",
@@ -1927,7 +2032,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "10",
@@ -1942,7 +2047,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "11",
@@ -1957,7 +2062,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "12",
@@ -1972,7 +2077,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "1",
@@ -1987,7 +2092,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "2",
@@ -2002,7 +2107,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "16",
@@ -2017,7 +2122,7 @@
         "正文命中“目录 标准状态 发布 于 2022-12-29 实施 于 2026-01-01 ”"
       ],
       "snippet": "伟 、 徐明洲 、 钟佑锦 、 王青松 、 郁红漪 、 包艳春 、 冯元元 、 焦彤 、 王雷 。 目录 标准状态 发布 于 2022-12-29 实施 于 2026-01-01 上次复审 废止 当前标准 GB 9706.290-2022 现行 医用电气设备 第2-90部分：高流量呼吸治疗设备的基本安全和基本性能专用要求 标准解读视",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "18",
@@ -2032,7 +2137,7 @@
         "正文命中“目录 标准状态 发布 于 2023-01-13 即将实施 实施 于 2026-0”"
       ],
       "snippet": "-61部分:脉搏血氧设备的基本安全和基本性能专用要求 YY 9706.261-2023 医药 现行 目录 标准状态 发布 于 2023-01-13 即将实施 实施 于 2026-01-15 废止 基础信息 标准号 YY 9706.261-2023 发布日期 2023-01-13 实施日期 2026-01-15 制修订 修订 代替标准",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "19",
@@ -2047,7 +2152,7 @@
         "正文命中“目录 标准状态 发布 于 2022-12-29 实施 于 2026-01-01 ”"
       ],
       "snippet": "公司 。 主要起草人 马小建 、 张芷菁 、 王炜 、 李新胜 、 钱心依 、 张巍 、 王伟 。 目录 标准状态 发布 于 2022-12-29 实施 于 2026-01-01 上次复审 废止 当前标准 GB 9706.255-2022 现行 医用电气设备 第2-55部分：呼吸气体监护仪的基本安全和基本性能专用要求 标准解读视频课",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "25",
@@ -2055,14 +2160,14 @@
       "name": "高流量呼吸治疗设备注册审查指导原则（2023年第26号）",
       "category": "产品标准",
       "url": "https://www.cmde.org.cn/flfg/zdyz/zdyzwbk/20230720100222117.html",
-      "verdict": "unreachable",
-      "httpStatus": null,
-      "error": "fetch failed",
+      "verdict": "blocked",
+      "httpStatus": 202,
+      "error": "HTTP 202",
       "reasons": [
-        "无法自动核验（fetch failed），需人工打开核对"
+        "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "26",
@@ -2070,14 +2175,14 @@
       "name": "中央监护软件注册审查指导原则（2025年修订版）",
       "category": "产品标准",
       "url": "https://www.cmde.org.cn//flfg/zdyz/zdyzwbk/20251215152438125.html",
-      "verdict": "blocked",
-      "httpStatus": 202,
-      "error": "HTTP 202",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "27",
@@ -2085,14 +2190,14 @@
       "name": "医疗器械软件注册审查指导原则（2022年修订版）（2022年第9号）",
       "category": "产品标准",
       "url": "https://www.cmde.org.cn/flfg/zdyz/zdyzwbk/20220309091706965.html",
-      "verdict": "blocked",
-      "httpStatus": 202,
-      "error": "HTTP 202",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "28",
@@ -2107,7 +2212,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "29",
@@ -2122,7 +2227,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "30",
@@ -2137,7 +2242,7 @@
         "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "31",
@@ -2152,7 +2257,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "32",
@@ -2167,7 +2272,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "33",
@@ -2175,14 +2280,14 @@
       "name": "输液泵注册审查指导原则（2025年修订版）",
       "category": "产品标准",
       "url": "https://www.cmde.org.cn/flfg/zdyz/zdyzwbk/20251215152213109.html",
-      "verdict": "unreachable",
-      "httpStatus": null,
-      "error": "fetch failed",
+      "verdict": "blocked",
+      "httpStatus": 202,
+      "error": "HTTP 202",
       "reasons": [
-        "无法自动核验（fetch failed），需人工打开核对"
+        "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "34",
@@ -2197,7 +2302,7 @@
         "正文命中“目录 标准状态 发布 于 2026-03-09 实施 于 2027-03-01 ”"
       ],
       "snippet": "行业标准《医疗器械软件 GB/T 42062应用于医疗器械软件的指南》，主管部门为 国家药监局 。 目录 标准状态 发布 于 2026-03-09 实施 于 2027-03-01 废止 基础信息 标准号 YY/T 1406-2026 发布日期 2026-03-09 实施日期 2027-03-01 全部代替标准 YY/T 1",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     },
     {
       "seq": "35",
@@ -2212,7 +2317,7 @@
         "正文命中“目录 标准状态 发布 于 2025-12-03 实施 上次复审 废止”"
       ],
       "snippet": "韶华 、 李学勇 、 葛阳 、 胡裕龙 、 韩强 、 张菁 、 刘荣敏 、 王婷婷 、 黄曙明 。 目录 标准状态 发布 于 2025-12-03 实施 上次复审 废止 当前标准 GB/Z 130-2025 现行 制造商对医疗器械的上市后监测 基础信息 标准号 GB/Z 130-2025 发布日期 2025",
-      "checkedAt": "2026-12-19T01:04:09Z"
+      "checkedAt": "2026-12-20T00:35:11Z"
     }
   ]
 }
