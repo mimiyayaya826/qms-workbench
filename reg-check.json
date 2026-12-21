@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-20T00:35:11Z",
-  "checkedAt": "2026-12-20T00:35:11Z",
+  "generatedAt": "2026-12-21T00:58:59Z",
+  "checkedAt": "2026-12-21T00:58:59Z",
   "total": 229,
-  "suspects": 17,
-  "blocked": 118,
+  "suspects": 11,
+  "blocked": 50,
   "broken": 0,
-  "unreachable": 19,
-  "failed": 154,
+  "unreachable": 96,
+  "failed": 157,
   "items": [
     {
       "seq": "2",
@@ -15,14 +15,29 @@
       "name": "广告管理条例",
       "category": "国内法律",
       "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/ggjgs/art/2023/art_a992b08a41a74ae79e218ee47f34bc9b.html",
-      "verdict": "suspect_revoked",
-      "httpStatus": 200,
-      "error": "",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "正文命中“条例》同时废止”"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
-      "snippet": "定。 第二十二条 本条例自 1987年12月1日起施行。1982年2月6日国务院发布的《广告管理暂行条例》同时废止。",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "snippet": "",
+      "checkedAt": "2026-12-21T00:58:59Z"
+    },
+    {
+      "seq": "4",
+      "code": "中华人民共和国主席令第16号",
+      "name": "中华人民共和国计量法(2018修正)",
+      "category": "国内法律",
+      "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_53e03a5515914e73a65e2f370907271e.html",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
+      "reasons": [
+        "无法自动核验（fetch failed），需人工打开核对"
+      ],
+      "snippet": "",
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "5",
@@ -37,7 +52,7 @@
         "正文命中“标准》同时废止”"
       ],
       "snippet": "8日原国家工商行政管理总局、原卫生部、原国家食品药品监督管理局令第40号公布的《医疗器械广告审查发布标准》同时废止。 国家市场监督管理总局发布 打印本页 关闭本页",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "6",
@@ -52,7 +67,22 @@
         "正文命中“法规的决定》第一次修订 根据2017年3月1日《国务院关于修改和废止”"
       ],
       "snippet": "月19日国务院批准 1987年2月1日国家计量局发布 根据2016年2月6日《国务院关于修改部分行政法规的决定》第一次修订 根据2017年3月1日《国务院关于修改和废止部分行政法规的决定》第二次修订 根据2018年3月19日《国务院关于修改和废止部分行政法规的决定》第三次修订 根据2022年3月29日《国务",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
+    },
+    {
+      "seq": "7",
+      "code": "国发〔1987〕31号",
+      "name": "中华人民共和国强制检定的工作计量器具检定管理办法",
+      "category": "国内法律",
+      "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/jjjzs/art/2023/art_33012d44fe434a3ca0b0dac563604b52.html",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
+      "reasons": [
+        "无法自动核验（fetch failed），需人工打开核对"
+      ],
+      "snippet": "",
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "9",
@@ -67,7 +97,22 @@
         "正文命中“本条例第七十三条的规定被注销的，原《商标注册证》作废”"
       ],
       "snippet": "专用权在该部分指定商品上的效力自商标局收到其注销申请之日起终止。 第七十四条 注册商标被撤销或者依照本条例第七十三条的规定被注销的，原《商标注册证》作废，并予以公告；撤销该商标在部分指定商品上的注册的，或者商标注册人申请注销其商标在部分指定商品上的注册的，重新核发《商标注册证》，并予以公告。",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
+    },
+    {
+      "seq": "10",
+      "code": "中华人民共和国主席令第88号",
+      "name": "中华人民共和国安全生产法（2021修正）",
+      "category": "国内法律",
+      "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/tzsbs/art/2023/art_ccdfbf1b0ad247f882cc82512e057c6d.html",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
+      "reasons": [
+        "无法自动核验（fetch failed），需人工打开核对"
+      ],
+      "snippet": "",
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "1",
@@ -75,14 +120,14 @@
       "name": "《医疗器械监督管理条例》",
       "category": "医疗器械法规",
       "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_70607fc4160041a383e68ff6bfb2826f.html",
-      "verdict": "suspect_revoked",
-      "httpStatus": 200,
-      "error": "",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "正文命中“文件以及过期、失效”"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
-      "snippet": "为进行监督管理。 第五十五条 医疗器械经营企业、使用单位不得经营、使用未依法注册或者备案、无合格证明文件以及过期、失效、淘汰的医疗器械。 第五十六条 医疗器械使用单位之间转让在用医疗器械，转让方应当确保所转让的医疗器械安全、有效，不得转让过期、失效、淘汰以及",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "snippet": "",
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "2",
@@ -90,14 +135,14 @@
       "name": "医疗器械标准管理办法",
       "category": "医疗器械法规",
       "url": "https://www.nmpa.gov.cn/ylqx/ylqxfgwj/ylqxbmgzh/20170426165201753.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "3",
@@ -112,7 +157,7 @@
         "正文命中“办法》同时废止”"
       ],
       "snippet": "年5月1日起施行。2014年7月30日原国家食品药品监督管理总局令第7号公布的《医疗器械生产监督管理办法》同时废止。 国家市场监督管理总局发布 打印本页 关闭本页",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "4",
@@ -127,7 +172,7 @@
         "正文命中“文件以及过期、失效”"
       ],
       "snippet": "提交上一年度的自查报告。 第四十五条 从事医疗器械经营活动的，不得经营未依法注册或者备案，无合格证明文件以及过期、失效、淘汰的医疗器械。 禁止进口、销售过期、失效、淘汰等已使用过的医疗器械。 第四章 监督检查 第四十六条 省、自治区、直辖市药品监督管理部门组",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "5",
@@ -142,7 +187,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "6",
@@ -150,14 +195,14 @@
       "name": "医疗器械分类规则",
       "category": "医疗器械法规",
       "url": "https://www.nmpa.gov.cn/ylqx/ylqxfgwj/ylqxbmgzh/20150714120001554.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "7",
@@ -172,7 +217,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "8",
@@ -180,14 +225,14 @@
       "name": "医疗器械说明书和标签管理规定",
       "category": "医疗器械法规",
       "url": "https://www.nmpa.gov.cn/ylqx/ylqxfgwj/ylqxbmgzh/20140730180001248.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "9",
@@ -195,14 +240,14 @@
       "name": "国家食品药品监督管理总局关于贯彻落实小微企业行政事业性收费优惠政策的通告（2015年第31号）",
       "category": "医疗器械法规",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/zhggtg/20150714120001196.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "11",
@@ -210,14 +255,14 @@
       "name": "国家食品药品监督管理总局关于调整部分医疗器械行政审批事项审批程序的决定",
       "category": "医疗器械法规",
       "url": "https://www.nmpa.gov.cn/ylqx/ylqxfgwj/ylqxbmgzh/20170406142201980.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "12",
@@ -232,7 +277,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "13",
@@ -240,14 +285,14 @@
       "name": "总局关于发布医疗器械标准制修订工作管理规范的公告(2017修订)",
       "category": "医疗器械法规",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20171225163001716.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "14",
@@ -255,14 +300,14 @@
       "name": "总局关于发布医疗器械优先审批程序的公告",
       "category": "医疗器械法规",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20161026164001187.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "15",
@@ -270,14 +315,14 @@
       "name": "国家药监局关于发布《医疗器械应急审批程序》的公告",
       "category": "医疗器械法规",
       "url": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20211230171343118.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "16-1",
@@ -285,14 +330,14 @@
       "name": "国家药监局关于发布医疗器械出口销售证明管理规定的公告",
       "category": "医疗器械法规",
       "url": "https://www.nmpa.gov.cn/xxgk/fgwj/xzhgfxwj/20251225100838171.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "17",
@@ -300,14 +345,14 @@
       "name": "国家药监局关于印发医疗器械质量抽查检验管理办法的通知",
       "category": "医疗器械法规",
       "url": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20200313173901876.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "18",
@@ -315,14 +360,14 @@
       "name": "国家药监局关于印发医疗器械检验工作规范的通知",
       "category": "医疗器械法规",
       "url": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20190905160501304.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "19",
@@ -337,7 +382,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "20",
@@ -345,14 +390,14 @@
       "name": "国家药监局关于全面实施医疗器械电子注册证的公告",
       "category": "医疗器械法规",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20221026155043182.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "21",
@@ -360,14 +405,14 @@
       "name": "国家药监局关于发布创新医疗器械特别审查程序的公告",
       "category": "医疗器械法规",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20181105160001106.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "22",
@@ -375,14 +420,14 @@
       "name": "国家药监局关于医疗器械分类调整有关工作的公告",
       "category": "医疗器械法规",
       "url": "https://www.nmpa.gov.cn/xxgk/fgwj/xzhgfxwj/20260601172053198.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "1",
@@ -390,14 +435,14 @@
       "name": "国家药监局关于发布医疗器械唯一标识系统规则的公告",
       "category": "UDI相关",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20190827092601750.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "2",
@@ -405,14 +450,14 @@
       "name": "国家药监局 国家卫生健康委 国家医保局关于做好第三批实施医疗器械唯一标识工作的公告",
       "category": "UDI相关",
       "url": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20230217152350198.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "3",
@@ -420,14 +465,14 @@
       "name": "国家药监局综合司关于进一步做好医疗器械唯一标识示范推广工作的通知",
       "category": "UDI相关",
       "url": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20220129145545121.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "4",
@@ -435,14 +480,14 @@
       "name": "国家药监局 国家卫生健康委 国家医保局关于做好第二批实施医疗器械唯一标识工作的公告",
       "category": "UDI相关",
       "url": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20210917171201171.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "5",
@@ -450,14 +495,14 @@
       "name": "国家药监局 国家卫生健康委 国家医保局关于深入推进试点做好第一批实施医疗器械唯一标识工作的公告",
       "category": "UDI相关",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20200930165228171.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "6",
@@ -465,14 +510,14 @@
       "name": "国家药监局关于做好第一批实施医疗器械唯一标识工作有关事项的通告",
       "category": "UDI相关",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20191015160401461.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "7",
@@ -480,14 +525,14 @@
       "name": "国家药监局综合司 国家卫生健康委办公厅关于印发医疗器械唯一标识系统试点工作方案的通知",
       "category": "UDI相关",
       "url": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20190703175301499.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "8",
@@ -495,14 +540,14 @@
       "name": "国家药监局关于特定情形实施医疗器械唯一标识有关事项的公告",
       "category": "UDI相关",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20260313151505167.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "9",
@@ -510,14 +555,14 @@
       "name": "国家药监局 国家卫生健康委 国家医保局关于做好后续品种实施医疗器械唯一标识工作的公告",
       "category": "UDI相关",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20260313152722157.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "2",
@@ -525,14 +570,14 @@
       "name": "关于医疗器械生产质量管理规范执行有关事宜的通告",
       "category": "质量体系相关",
       "url": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20140905120001616.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "4",
@@ -540,14 +585,14 @@
       "name": "国家药监局关于发布医疗器械生产质量管理规范的公告（2025年第107号）",
       "category": "质量体系相关",
       "url": "https://www.nmpa.gov.cn/xxgk/fgwj/xzhgfxwj/20251104173724174.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "8",
@@ -555,14 +600,14 @@
       "name": "医疗器械生产质量管理规范现场检查指导原则",
       "category": "质量体系相关",
       "url": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20260915163938138.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "10",
@@ -570,14 +615,14 @@
       "name": "关于发布医疗器械质量管理体系年度自查报告编写指南的通告",
       "category": "质量体系相关",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20220324100322197.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "11",
@@ -585,14 +630,14 @@
       "name": "国家药监局关于发布《企业落实医疗器械质量安全主体责任监督管理规定》的公告",
       "category": "质量体系相关",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20221229195418188.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "12",
@@ -607,7 +652,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "13",
@@ -615,14 +660,14 @@
       "name": "国家药监局关于印发医疗器械经营质量管理规范现场检查指导原则的通知",
       "category": "质量体系相关",
       "url": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20240730155754155.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "15",
@@ -637,7 +682,7 @@
         "正文命中“办法（试行）》（中华人民共和国卫生部令第82号）同时废止”"
       ],
       "snippet": "业追偿。 第三十七条 本办法自2017年5月1日起施行。2011年7月1日起施行的《医疗器械召回管理办法（试行）》（中华人民共和国卫生部令第82号）同时废止。 相关稿件 链接： 全国人大 | 全国政协 | 国家监察委员会 | 最高人民法院 | 最高人民检察院 国务院部门网站 | 地方政府网站 |",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "16",
@@ -645,14 +690,14 @@
       "name": "国家药监局综合司关于贯彻落实国务院“证照分离”改革要求做好医疗器械上市后监管审批相关工作的通知",
       "category": "质量体系相关",
       "url": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20181109180401188.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "17",
@@ -660,14 +705,14 @@
       "name": "总局关于医疗器械经营备案有关事宜的公告",
       "category": "质量体系相关",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20171103100601229.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "18",
@@ -675,14 +720,14 @@
       "name": "国家药监局综合司关于全面加强医疗器械质量安全风险会商工作的通知",
       "category": "质量体系相关",
       "url": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20220527155248120.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "19",
@@ -690,14 +735,14 @@
       "name": "总局关于发布医疗器械生产企业质量控制与成品放行指南的通告",
       "category": "质量体系相关",
       "url": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20170104173501443.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "20",
@@ -705,14 +750,14 @@
       "name": "国家食品药品监督管理总局关于发布医疗器械工艺用水质量管理指南的通告",
       "category": "质量体系相关",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20160129163601846.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "21",
@@ -727,7 +772,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "22",
@@ -735,14 +780,14 @@
       "name": "食品药品监管总局办公厅关于印发医疗器械生产日常监督现场检查工作指南的通知",
       "category": "质量体系相关",
       "url": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20140113120001731.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "23",
@@ -750,14 +795,14 @@
       "name": "国家药监局综合司关于印发国家医疗器械质量抽查检验工作程序的通知",
       "category": "质量体系相关",
       "url": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20210413171301133.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "24",
@@ -772,7 +817,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "25",
@@ -780,14 +825,14 @@
       "name": "关于发布医疗器械生产企业供应商审核指南的通告",
       "category": "质量体系相关",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20150119120001125.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "26",
@@ -795,14 +840,14 @@
       "name": "国家药监局关于发布医疗器械注册质量管理体系核查指南的通告",
       "category": "质量体系相关",
       "url": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20221010110514148.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "28",
@@ -810,14 +855,14 @@
       "name": "国家药监局关于发布医疗器械网络销售质量管理规范的公告",
       "category": "质量体系相关",
       "url": "https://www.nmpa.gov.cn/xxgk/fgwj/xzhgfxwj/20250428184452126.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "29",
@@ -825,14 +870,14 @@
       "name": "国家药监局综合司关于贯彻实施《医疗器械网络销售质量管理规范》有关事项的通知",
       "category": "质量体系相关",
       "url": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20250526175353132.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "30",
@@ -840,14 +885,14 @@
       "name": "国家药监局关于印发医疗器械网络销售质量管理规范现场检查指导原则的通知",
       "category": "质量体系相关",
       "url": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20250926145725125.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "31",
@@ -855,14 +900,14 @@
       "name": "国家药监局关于印发医疗器械生产质量管理规范独立软件检查指导原则的通知",
       "category": "质量体系相关",
       "url": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20261030165430153.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "1",
@@ -877,7 +922,7 @@
         "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "2",
@@ -892,7 +937,7 @@
         "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "3",
@@ -907,7 +952,7 @@
         "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "4",
@@ -922,7 +967,7 @@
         "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "5",
@@ -937,7 +982,7 @@
         "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "6",
@@ -952,7 +997,7 @@
         "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "7",
@@ -967,7 +1012,7 @@
         "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "8",
@@ -982,7 +1027,7 @@
         "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "9",
@@ -997,7 +1042,7 @@
         "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "10",
@@ -1012,7 +1057,7 @@
         "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "11",
@@ -1027,7 +1072,7 @@
         "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "12",
@@ -1042,7 +1087,7 @@
         "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "13",
@@ -1057,7 +1102,7 @@
         "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "14",
@@ -1072,7 +1117,7 @@
         "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "15",
@@ -1087,7 +1132,7 @@
         "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "1",
@@ -1102,7 +1147,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "4",
@@ -1117,7 +1162,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "5",
@@ -1132,7 +1177,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "6",
@@ -1147,7 +1192,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "7",
@@ -1155,14 +1200,14 @@
       "name": "国家药监局关于发布医疗器械定期风险评价报告撰写规范的通告",
       "category": "不良事件相关法规",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20200702155401886.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "1",
@@ -1170,14 +1215,14 @@
       "name": "欧盟医疗器械法规（MDR）",
       "category": "国际法规/标准",
       "url": "https://eur-lex.europa.eu/eli/reg/2017/745/oj",
-      "verdict": "suspect_revoked",
-      "httpStatus": 200,
-      "error": "",
+      "verdict": "blocked",
+      "httpStatus": 202,
+      "error": "HTTP 202",
       "reasons": [
-        "正文命中“repealed”"
+        "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
-      "snippet": "98) Directives 90/385/EEC and 93/42/EEC should be repealed to ensure that only one set of rules applies to the placing of medica",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "snippet": "",
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "2",
@@ -1185,14 +1230,14 @@
       "name": "Regulation (EU) 2025/40・欧盟包装与包装废弃物法规",
       "category": "国际法规/标准",
       "url": "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
-      "verdict": "suspect_revoked",
-      "httpStatus": 200,
-      "error": "",
+      "verdict": "blocked",
+      "httpStatus": 202,
+      "error": "HTTP 202",
       "reasons": [
-        "正文命中“repealed”"
+        "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
-      "snippet": "m, Commission Decision 97/129/EC ( 34 ) should be repealed from 12 August 2028 and its content incorporated into the implementin",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "snippet": "",
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "30",
@@ -1200,14 +1245,14 @@
       "name": "Regulation (EU) 2023/607 修订MDR/IVDR过渡期条款",
       "category": "法规",
       "url": "https://eur-lex.europa.eu/eli/reg/2023/607/oj",
-      "verdict": "suspect_revoked",
-      "httpStatus": 200,
-      "error": "",
+      "verdict": "blocked",
+      "httpStatus": 202,
+      "error": "HTTP 202",
       "reasons": [
-        "正文命中“repealed”"
+        "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
-      "snippet": "es 90/385/EEC and 93/42/EEC, those Directives are repealed with effect from 26 May 2021, with the exception of:’; (b) the second",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "snippet": "",
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "31",
@@ -1215,14 +1260,14 @@
       "name": "Regulation (EU) 2024/1860 修订MDR/IVDR（Eudamed渐进实施、供应中断告知、IVDR过渡）",
       "category": "法规",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/1860/oj",
-      "verdict": "suspect_revoked",
-      "httpStatus": 200,
-      "error": "",
+      "verdict": "blocked",
+      "httpStatus": 202,
+      "error": "HTTP 202",
       "reasons": [
-        "正文命中“repealed”"
+        "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
-      "snippet": "responding Annexes to those Directives, which are repealed, as applicable, with effect from the date referred to in Article 123(",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "snippet": "",
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "1",
@@ -1237,7 +1282,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "2",
@@ -1252,7 +1297,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "3",
@@ -1267,7 +1312,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "4",
@@ -1275,14 +1320,14 @@
       "name": "国家药监局关于印发境内第三类和进口医疗器械注册审批操作规范的通知",
       "category": "注册相关",
       "url": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20211104141907123.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "5",
@@ -1290,14 +1335,14 @@
       "name": "关于公布医疗器械注册申报资料要求和批准证明文件格式的公告",
       "category": "注册相关",
       "url": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20210930155134148.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "6",
@@ -1312,7 +1357,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "7",
@@ -1327,7 +1372,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "8",
@@ -1335,14 +1380,14 @@
       "name": "国家药监局关于进一步加强和完善医疗器械分类管理工作的意见",
       "category": "注册相关",
       "url": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20230719162218145.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "9",
@@ -1350,14 +1395,14 @@
       "name": "国家药监局综合司关于印发国家药品监督管理局医疗器械分类技术委员会工作规则的通知",
       "category": "注册相关",
       "url": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20230314143514189.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "10",
@@ -1372,7 +1417,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "11",
@@ -1387,7 +1432,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "12",
@@ -1402,7 +1447,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "14",
@@ -1410,14 +1455,14 @@
       "name": "国家药监局关于发布第一类医疗器械产品目录的公告",
       "category": "注册相关",
       "url": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20211231171223126.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "15",
@@ -1425,14 +1470,14 @@
       "name": "国家药监局关于调整《医疗器械分类目录》部分内容的公告",
       "category": "注册相关",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20220324153614110.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "16",
@@ -1440,14 +1485,14 @@
       "name": "国家药监局关于调整《医疗器械分类目录》部分内容的公告",
       "category": "注册相关",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20220330144627167.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "17",
@@ -1455,14 +1500,14 @@
       "name": "国家药监局关于调整《医疗器械分类目录》部分内容的公告",
       "category": "注册相关",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20230817153633135.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "18",
@@ -1470,14 +1515,14 @@
       "name": "国家药监局关于调整《医疗器械分类目录》部分内容的公告（2025年第132号）",
       "category": "注册相关",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20260104173409116.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "19",
@@ -1492,7 +1537,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "21",
@@ -1507,7 +1552,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "22",
@@ -1522,7 +1567,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "23",
@@ -1537,7 +1582,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "24",
@@ -1545,14 +1590,14 @@
       "name": "总局关于发布医疗器械审评沟通交流管理办法（试行）的通告",
       "category": "注册相关",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20170207155201541.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "25",
@@ -1560,14 +1605,14 @@
       "name": "国家食品药品监督管理总局关于发布医疗器械注册证补办程序等5个相关工作程序的通告(2015修订)",
       "category": "注册相关",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20151123120001180.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "26",
@@ -1575,14 +1620,14 @@
       "name": "关于发布药品、医疗器械产品注册收费标准的公告",
       "category": "注册相关",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20150527192201270.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "27",
@@ -1590,14 +1635,14 @@
       "name": "国家药监局综合司关于进一步加强医疗器械强制性行业标准管理有关事项的通知",
       "category": "注册相关",
       "url": "https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjylqx/20200709151201952.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "28",
@@ -1612,7 +1657,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "29",
@@ -1620,14 +1665,14 @@
       "name": "国家药监局关于医疗器械电子申报有关资料要求的通告",
       "category": "注册相关",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20190710174701394.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "30",
@@ -1642,7 +1687,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "31",
@@ -1657,7 +1702,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "32",
@@ -1665,14 +1710,14 @@
       "name": "总局关于进口医疗器械注册申请人和备案人名称使用中文的公告",
       "category": "注册相关",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20171102103501609.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "33",
@@ -1680,14 +1725,14 @@
       "name": "国家药监局关于第一类医疗器械备案有关事项的公告",
       "category": "注册相关",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20220811172649189.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "34",
@@ -1695,14 +1740,14 @@
       "name": "国家药监局关于公布《免于经营备案的第二类医疗器械产品目录》的公告",
       "category": "注册相关",
       "url": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20210630150227194.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "36",
@@ -1710,14 +1755,14 @@
       "name": "国家药监局关于发布医疗器械产品技术要求编写指导原则的通告",
       "category": "注册相关",
       "url": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20220209152322130.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "37",
@@ -1732,7 +1777,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "38",
@@ -1747,7 +1792,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "39",
@@ -1762,7 +1807,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "40",
@@ -1777,7 +1822,7 @@
         "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "41",
@@ -1792,7 +1837,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "42",
@@ -1807,7 +1852,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "43",
@@ -1815,14 +1860,14 @@
       "name": "注输、护理和防护器械通用名称命名指导原则",
       "category": "注册相关",
       "url": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20220602162446132.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "44",
@@ -1830,14 +1875,14 @@
       "name": "输血、透析和体外循环器械通用名称命名指导原则",
       "category": "注册相关",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20201207092731197.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "45",
@@ -1845,14 +1890,14 @@
       "name": "国家药监局关于发布医疗器械通用名称命名指导原则的通告",
       "category": "注册相关",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20191225112001240.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "46",
@@ -1860,14 +1905,14 @@
       "name": "列入免于临床评价医疗器械目录产品对比说明技术指导原则",
       "category": "注册相关",
       "url": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20210928170338138.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "47",
@@ -1882,7 +1927,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "48",
@@ -1897,7 +1942,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "1",
@@ -1905,14 +1950,14 @@
       "name": "国家药监局关于发布免于进行临床评价医疗器械目录的通告",
       "category": "临床相关",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20250513095643145.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "2",
@@ -1927,7 +1972,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "3",
@@ -1942,7 +1987,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "4",
@@ -1950,14 +1995,14 @@
       "name": "医疗器械临床评价技术指导原则",
       "category": "临床相关",
       "url": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20210928170338138.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "5",
@@ -1965,14 +2010,14 @@
       "name": "国家食品药品监督管理总局关于医疗器械临床试验备案有关事宜的公告",
       "category": "临床相关",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20150703120001106.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "6",
@@ -1980,14 +2025,14 @@
       "name": "国家药监局关于发布医疗器械临床评价技术指导原则等5项技术指导原则的通告",
       "category": "临床相关",
       "url": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20210928170338138.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "7",
@@ -1995,14 +2040,14 @@
       "name": "国家药监局关于发布医疗器械临床试验数据递交要求等2项注册审查指导原则的通告",
       "category": "临床相关",
       "url": "https://www.nmpa.gov.cn/ylqx/ylqxggtg/20211125173931195.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "8",
@@ -2017,7 +2062,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "9",
@@ -2032,7 +2077,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "10",
@@ -2047,7 +2092,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "11",
@@ -2062,7 +2107,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "12",
@@ -2077,7 +2122,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "1",
@@ -2085,14 +2130,14 @@
       "name": "国家药监局关于发布医疗器械安全和性能基本原则的通告",
       "category": "产品标准",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20200310172701477.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "2",
@@ -2100,14 +2145,14 @@
       "name": "国家药品监督管理局关于GB 9706.1-2020及配套并列标准、专用标准实施有关工作的通告（2023年第14号）",
       "category": "产品标准",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20230314143850152.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "16",
@@ -2122,7 +2167,7 @@
         "正文命中“目录 标准状态 发布 于 2022-12-29 实施 于 2026-01-01 ”"
       ],
       "snippet": "伟 、 徐明洲 、 钟佑锦 、 王青松 、 郁红漪 、 包艳春 、 冯元元 、 焦彤 、 王雷 。 目录 标准状态 发布 于 2022-12-29 实施 于 2026-01-01 上次复审 废止 当前标准 GB 9706.290-2022 现行 医用电气设备 第2-90部分：高流量呼吸治疗设备的基本安全和基本性能专用要求 标准解读视",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "18",
@@ -2137,7 +2182,7 @@
         "正文命中“目录 标准状态 发布 于 2023-01-13 即将实施 实施 于 2026-0”"
       ],
       "snippet": "-61部分:脉搏血氧设备的基本安全和基本性能专用要求 YY 9706.261-2023 医药 现行 目录 标准状态 发布 于 2023-01-13 即将实施 实施 于 2026-01-15 废止 基础信息 标准号 YY 9706.261-2023 发布日期 2023-01-13 实施日期 2026-01-15 制修订 修订 代替标准",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "19",
@@ -2152,7 +2197,7 @@
         "正文命中“目录 标准状态 发布 于 2022-12-29 实施 于 2026-01-01 ”"
       ],
       "snippet": "公司 。 主要起草人 马小建 、 张芷菁 、 王炜 、 李新胜 、 钱心依 、 张巍 、 王伟 。 目录 标准状态 发布 于 2022-12-29 实施 于 2026-01-01 上次复审 废止 当前标准 GB 9706.255-2022 现行 医用电气设备 第2-55部分：呼吸气体监护仪的基本安全和基本性能专用要求 标准解读视频课",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "25",
@@ -2167,7 +2212,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "26",
@@ -2182,7 +2227,7 @@
         "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "27",
@@ -2190,14 +2235,14 @@
       "name": "医疗器械软件注册审查指导原则（2022年修订版）（2022年第9号）",
       "category": "产品标准",
       "url": "https://www.cmde.org.cn/flfg/zdyz/zdyzwbk/20220309091706965.html",
-      "verdict": "unreachable",
-      "httpStatus": null,
-      "error": "fetch failed",
+      "verdict": "blocked",
+      "httpStatus": 202,
+      "error": "HTTP 202",
       "reasons": [
-        "无法自动核验（fetch failed），需人工打开核对"
+        "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "28",
@@ -2212,7 +2257,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "29",
@@ -2227,7 +2272,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "30",
@@ -2235,21 +2280,6 @@
       "name": "肠内营养泵注册技术审查指导原则(2019年第79号)",
       "category": "产品标准",
       "url": "https://www.cmde.org.cn/flfg/zdyz/zdyzwbk/20191118135958382.html",
-      "verdict": "unreachable",
-      "httpStatus": null,
-      "error": "fetch failed",
-      "reasons": [
-        "无法自动核验（fetch failed），需人工打开核对"
-      ],
-      "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
-    },
-    {
-      "seq": "31",
-      "code": "2022年第4号",
-      "name": "一次性使用高压造影注射器及附件产品注册审查指导原则（2022年第4号）",
-      "category": "产品标准",
-      "url": "https://www.cmde.org.cn/flfg/zdyz/zdyzwbk/20220118085324884.html",
       "verdict": "blocked",
       "httpStatus": 202,
       "error": "HTTP 202",
@@ -2257,7 +2287,22 @@
         "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
+    },
+    {
+      "seq": "31",
+      "code": "2022年第4号",
+      "name": "一次性使用高压造影注射器及附件产品注册审查指导原则（2022年第4号）",
+      "category": "产品标准",
+      "url": "https://www.cmde.org.cn/flfg/zdyz/zdyzwbk/20220118085324884.html",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
+      "reasons": [
+        "无法自动核验（fetch failed），需人工打开核对"
+      ],
+      "snippet": "",
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "32",
@@ -2265,14 +2310,14 @@
       "name": "注射泵注册技术审查指导原则（2017年修订版）（2017年第41号）",
       "category": "产品标准",
       "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ylqxggtg/ylqxqtggtg/20170316170601163.html",
-      "verdict": "blocked",
-      "httpStatus": 412,
-      "error": "HTTP 412",
+      "verdict": "unreachable",
+      "httpStatus": null,
+      "error": "fetch failed",
       "reasons": [
-        "被目标网站反爬/访问限制拦截（HTTP 412），需人工打开核对"
+        "无法自动核验（fetch failed），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "33",
@@ -2287,7 +2332,7 @@
         "被目标网站反爬/访问限制拦截（HTTP 202），需人工打开核对"
       ],
       "snippet": "",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "34",
@@ -2302,7 +2347,7 @@
         "正文命中“目录 标准状态 发布 于 2026-03-09 实施 于 2027-03-01 ”"
       ],
       "snippet": "行业标准《医疗器械软件 GB/T 42062应用于医疗器械软件的指南》，主管部门为 国家药监局 。 目录 标准状态 发布 于 2026-03-09 实施 于 2027-03-01 废止 基础信息 标准号 YY/T 1406-2026 发布日期 2026-03-09 实施日期 2027-03-01 全部代替标准 YY/T 1",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     },
     {
       "seq": "35",
@@ -2317,7 +2362,7 @@
         "正文命中“目录 标准状态 发布 于 2025-12-03 实施 上次复审 废止”"
       ],
       "snippet": "韶华 、 李学勇 、 葛阳 、 胡裕龙 、 韩强 、 张菁 、 刘荣敏 、 王婷婷 、 黄曙明 。 目录 标准状态 发布 于 2025-12-03 实施 上次复审 废止 当前标准 GB/Z 130-2025 现行 制造商对医疗器械的上市后监测 基础信息 标准号 GB/Z 130-2025 发布日期 2025",
-      "checkedAt": "2026-12-20T00:35:11Z"
+      "checkedAt": "2026-12-21T00:58:59Z"
     }
   ]
 }
