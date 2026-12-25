@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T02:18:48Z",
-  "checkedAt": "2026-12-24T02:18:48Z",
+  "generatedAt": "2026-12-25T02:14:52Z",
+  "checkedAt": "2026-12-25T02:14:52Z",
   "note": "",
   "groups": {
     "cn": {
@@ -17,7 +17,7 @@
           "itemsCount": 0,
           "custom": false,
           "pending": false,
-          "checkedAt": "2026-12-24T02:18:48Z"
+          "checkedAt": "2026-12-25T02:14:52Z"
         },
         {
           "name": "NMPA 规章文件",
@@ -29,7 +29,7 @@
           "itemsCount": 0,
           "custom": false,
           "pending": false,
-          "checkedAt": "2026-12-24T02:18:48Z"
+          "checkedAt": "2026-12-25T02:14:52Z"
         },
         {
           "name": "NMPA 医疗器械",
@@ -41,7 +41,7 @@
           "itemsCount": 0,
           "custom": false,
           "pending": false,
-          "checkedAt": "2026-12-24T02:18:48Z"
+          "checkedAt": "2026-12-25T02:14:52Z"
         },
         {
           "name": "国家器审中心 CMDE",
@@ -53,7 +53,7 @@
           "itemsCount": 0,
           "custom": false,
           "pending": false,
-          "checkedAt": "2026-12-24T02:18:48Z"
+          "checkedAt": "2026-12-25T02:14:52Z"
         },
         {
           "name": "CMDE 新闻动态",
@@ -65,19 +65,19 @@
           "itemsCount": 0,
           "custom": false,
           "pending": false,
-          "checkedAt": "2026-12-24T02:18:48Z"
+          "checkedAt": "2026-12-25T02:14:52Z"
         },
         {
           "name": "国家标准全文公开系统",
           "url": "https://openstd.samr.gov.cn/",
           "group": "cn",
-          "ok": false,
-          "httpStatus": null,
-          "error": "fetch failed",
+          "ok": true,
+          "httpStatus": 200,
+          "error": "",
           "itemsCount": 0,
           "custom": false,
           "pending": false,
-          "checkedAt": "2026-12-24T02:18:48Z"
+          "checkedAt": "2026-12-25T02:14:52Z"
         },
         {
           "name": "全国标准信息公共服务平台",
@@ -89,7 +89,7 @@
           "itemsCount": 26,
           "custom": false,
           "pending": false,
-          "checkedAt": "2026-12-24T02:18:48Z"
+          "checkedAt": "2026-12-25T02:14:52Z"
         }
       ],
       "items": [
@@ -156,7 +156,7 @@
           "itemsCount": 19,
           "custom": false,
           "pending": false,
-          "checkedAt": "2026-12-24T02:18:48Z"
+          "checkedAt": "2026-12-25T02:14:52Z"
         },
         {
           "name": "MDCG 指南",
@@ -168,7 +168,7 @@
           "itemsCount": 174,
           "custom": false,
           "pending": false,
-          "checkedAt": "2026-12-24T02:18:48Z"
+          "checkedAt": "2026-12-25T02:14:52Z"
         },
         {
           "name": "EC 医疗器械新闻",
@@ -180,19 +180,19 @@
           "itemsCount": 13,
           "custom": false,
           "pending": false,
-          "checkedAt": "2026-12-24T02:18:48Z"
+          "checkedAt": "2026-12-25T02:14:52Z"
         },
         {
           "name": "EUR-Lex 欧盟法规",
           "url": "https://eur-lex.europa.eu/",
           "group": "eu",
-          "ok": true,
-          "httpStatus": 200,
-          "error": "",
+          "ok": false,
+          "httpStatus": 202,
+          "error": "HTTP 202",
           "itemsCount": 0,
           "custom": false,
           "pending": false,
-          "checkedAt": "2026-12-24T02:18:48Z"
+          "checkedAt": "2026-12-25T02:14:52Z"
         },
         {
           "name": "EUDAMED",
@@ -204,7 +204,7 @@
           "itemsCount": 0,
           "custom": false,
           "pending": false,
-          "checkedAt": "2026-12-24T02:18:48Z"
+          "checkedAt": "2026-12-25T02:14:52Z"
         }
       ],
       "items": [
@@ -355,7 +355,7 @@
           "itemsCount": 0,
           "custom": false,
           "pending": false,
-          "checkedAt": "2026-12-24T02:18:48Z"
+          "checkedAt": "2026-12-25T02:14:52Z"
         },
         {
           "name": "WHO 医疗器械",
@@ -367,7 +367,7 @@
           "itemsCount": 53,
           "custom": false,
           "pending": false,
-          "checkedAt": "2026-12-24T02:18:48Z"
+          "checkedAt": "2026-12-25T02:14:52Z"
         },
         {
           "name": "ISO 标准",
@@ -379,7 +379,7 @@
           "itemsCount": 0,
           "custom": false,
           "pending": false,
-          "checkedAt": "2026-12-24T02:18:48Z"
+          "checkedAt": "2026-12-25T02:14:52Z"
         }
       ],
       "items": [
