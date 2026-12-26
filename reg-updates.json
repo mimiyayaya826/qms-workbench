@@ -1,9 +1,87 @@
 {
-  "version": 9,
-  "generatedAt": "2026-12-25T02:14:46Z",
+  "version": 10,
+  "generatedAt": "2026-12-26T02:05:37Z",
   "source": "人工核验基线 + GitHub Action 自动抓取",
   "note": "status: effective=生效 / revoked=作废 / revision=修订中 / draft=征求意见 / new=新发布。导入更新包（JSON/CSV/Excel）也会合并到核对列表。",
   "items": [
+    {
+      "id": "auto-8fe8cd7972",
+      "title": "MDCG 2026-1",
+      "jurisdiction": "🇪🇺 欧盟MDR/IVDR",
+      "category": "MDCG 指南",
+      "status": "new",
+      "effectiveDate": "",
+      "revokedDate": null,
+      "summary": "由 GitHub Action 自动抓取（EU MDCG），请点击官方来源人工核实标题、日期与状态。",
+      "url": "https://health.ec.europa.eu/document/download/56772d7d-ce71-4ce5-801e-a82f267e61f4_en?filename=mdcg_2026-1_en.pdf",
+      "module": "",
+      "source": "自动抓取"
+    },
+    {
+      "id": "auto-100ef306b2",
+      "title": "MDCG 2025-3",
+      "jurisdiction": "🇪🇺 欧盟MDR/IVDR",
+      "category": "MDCG 指南",
+      "status": "new",
+      "effectiveDate": "",
+      "revokedDate": null,
+      "summary": "由 GitHub Action 自动抓取（EU MDCG），请点击官方来源人工核实标题、日期与状态。",
+      "url": "https://health.ec.europa.eu/document/download/4467c367-be73-4673-aa68-b532222d6bf2_en?filename=mdcg_2025-3_en.xlsx",
+      "module": "",
+      "source": "自动抓取"
+    },
+    {
+      "id": "auto-633b72c235",
+      "title": "MDCG 2025-2",
+      "jurisdiction": "🇪🇺 欧盟MDR/IVDR",
+      "category": "MDCG 指南",
+      "status": "new",
+      "effectiveDate": "",
+      "revokedDate": null,
+      "summary": "由 GitHub Action 自动抓取（EU MDCG），请点击官方来源人工核实标题、日期与状态。",
+      "url": "https://health.ec.europa.eu/document/download/ff8d6bf6-785f-48e1-beaf-2cfe13f59fd7_en?filename=mdcg_2025-2_en.pdf",
+      "module": "",
+      "source": "自动抓取"
+    },
+    {
+      "id": "auto-26d2542814",
+      "title": "MDCG 2025-1",
+      "jurisdiction": "🇪🇺 欧盟MDR/IVDR",
+      "category": "MDCG 指南",
+      "status": "new",
+      "effectiveDate": "",
+      "revokedDate": null,
+      "summary": "由 GitHub Action 自动抓取（EU MDCG），请点击官方来源人工核实标题、日期与状态。",
+      "url": "https://health.ec.europa.eu/document/download/e2cb674e-73cb-4a2b-b0d3-76c70505b632_en?filename=mdcg_2025-1_en.docx",
+      "module": "",
+      "source": "自动抓取"
+    },
+    {
+      "id": "auto-1d6b562f70",
+      "title": "MDCG 2024-2 rev.1",
+      "jurisdiction": "🇪🇺 欧盟MDR/IVDR",
+      "category": "MDCG 指南",
+      "status": "new",
+      "effectiveDate": "",
+      "revokedDate": null,
+      "summary": "由 GitHub Action 自动抓取（EU MDCG），请点击官方来源人工核实标题、日期与状态。",
+      "url": "https://health.ec.europa.eu/document/download/de470384-e8be-45e7-a334-226757f8816d_en?filename=mdcg_2024-2_en.pdf",
+      "module": "",
+      "source": "自动抓取"
+    },
+    {
+      "id": "auto-2b59605407",
+      "title": "MDCG 2021-12 rev.2",
+      "jurisdiction": "🇪🇺 欧盟MDR/IVDR",
+      "category": "MDCG 指南",
+      "status": "new",
+      "effectiveDate": "",
+      "revokedDate": null,
+      "summary": "由 GitHub Action 自动抓取（EU MDCG），请点击官方来源人工核实标题、日期与状态。",
+      "url": "https://health.ec.europa.eu/document/download/d90b3f63-1d62-43e6-bf5f-fb32ea7c47a2_en?filename=mdcg_2021-12_en.pdf",
+      "module": "",
+      "source": "自动抓取"
+    },
     {
       "id": "auto-a7fc40d913",
       "title": "MDCG 2026-4 rev.1",
@@ -893,7 +971,7 @@
       "module": "mdr"
     }
   ],
-  "checkedAt": "2026-12-25T02:14:46Z",
+  "checkedAt": "2026-12-26T02:05:37Z",
   "autoReport": [
     "EU MDCG ✓ https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance_en（候选 244）",
     "  → EU MDCG 本次新增 6 条",
